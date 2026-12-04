@@ -2587,7 +2587,300 @@
   "policies": {
     "_combinedHtml": "<div class=\"policy-box wx\" style=\"border-left-color:#1e3a8a;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#1e3a8a;\">微信小游戏平台</h4>\n\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#e3f2fd;color:#0d47a1;border:1px solid #90caf9;font-size:11px;font-weight:700;margin-right:8px;\">新增 · 12/01</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">更新日志新增三条拉新能力，结算条款未变</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">新增①</b><b>红包拉新组件更新</b>：订阅消息、红包全场景配套资源上线</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">新增②</b><b>场景红包（预告）</b>：配置后微信内各个场景出现红包入口，用户点击启动游戏即可直接领取现金红包，用于带来新用户与回流用户；<b>目前为预告，未全量开放</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">新增③</b><b>邀请有礼组件</b>：开发者在 MP 后台配置礼包奖励，即可上线「游戏好礼天天抽」玩法，激励游戏内玩家主动邀请好友</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">另</b>更新日志顶部新增「MP-游戏能力地图」入口，可查看并接入更多游戏功能服务</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">性质</b>三条均为<b>拉新／裂变工具</b>，<b>不涉及分成与结算条款</b>；虚拟支付现金激励 60%、基础激励金 10% 未改动</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>可执行动作集中在获客端——有拉新预算的产品可先接「邀请有礼」，场景红包需等全量开放</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://developers.weixin.qq.com/minigame/introduction/release\" target=\"_blank\">微信开放文档 · 小游戏功能服务更新日志（2026-12-01）</a>／<a href=\"https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html\" target=\"_blank\">虚拟支付激励政策</a></div>\n  </div>\n\n  <div class=\"policy-box dy\" style=\"border-left-color:#f59e0b;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#e65100;\">抖音小游戏平台</h4>\n\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#fff3e0;color:#e65100;border:1px solid #ffcc80;font-size:11px;font-weight:700;margin-right:8px;\">在行 · 12/31 到期</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">任务金进入到期倒计时，剩余 27 天</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">施行期</b><b>2026-11-01 至 2026-12-31</b>，本周无新文件，1 月 1 日起无续期公告</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">分档</b>发行人／一口价商单：广告收入补 <b>20%</b>、符合减免版条件的内购结算基数补 <b>10%</b>；巨量引擎投广：IAA 按广告收入补 <b>5%</b>、IAP 按内购结算基数补 <b>5%</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">门槛</b>投广档要求上一半月结算周期内，发行人计划＋一口价商单的广告与内购（分成前）总收入 <b>≥1 万元</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">结算</b>IAA 任务金通常次日下发；IAP 任务金落在下一结算周期头 10 个工作日内（结算基数＝扣除支付渠道费后的内购额，苹果 12%、其他 1%）</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b><b>12 月是本期政策最后一个完整月</b>，投放排期与对账要在 12/31 前收口</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-task-reward-rules\" target=\"_blank\">抖音开放平台 · 小游戏任务金限时激励活动规则</a>／<a href=\"https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-settlement-guide\" target=\"_blank\">小游戏结算政策导览</a></div>\n  </div>\n\n  <div class=\"policy-box\" style=\"border-left-color:#4CAF50;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#2e7d32;\">版号批次（新增）</h4>\n\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#e8f5e9;color:#1b5e20;border:1px solid #a5d6a7;font-size:11px;font-weight:700;margin-right:8px;\">新增 · 11/30</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">11 月批次 212 款：205 国产 + 7 进口</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">数量</b><b>205 款国产 + 7 款进口 = 212 款</b>，另有 <b>14 款</b>涉及版号变更</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">重点国产</b>网易《雾海之下》、三七互娱《合合小世界》、哔哩哔哩《三国火凤燎原》、四三九九《团团大作战》、大梦龙途《大梦小镇》</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">进口</b>《彩虹岛：经典》《坎哩坎哩农场》《纪念碑谷3》《三国群英传：觉醒》</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>11 月批次落地，<b>12 月及之后的新品有号可上</b>；本批次以中重度与 IP 改编为主，小游戏侧可关注《合合小世界》《大梦小镇》的玩法迁移空间</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/\" target=\"_blank\">国家新闻出版署 · 游戏审批结果（2026-11-30）</a></div>\n  </div>\n\n  <div class=\"policy-box\" style=\"border-left-color:#dc2626;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#b71c1c;\">到期日历（本期新增）</h4>\n\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#ffebee;color:#b71c1c;border:1px solid #ef9a9a;font-size:11px;font-weight:700;margin-right:8px;\">时间节点 · 12/31</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">三条政策同在 12 月 31 日截止</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">抖音</b><b>小游戏任务金</b>：2026-11-01 至 <b>12-31</b>，剩 27 天，无续期公告</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">微信①</b><b>PC 激励</b>：2026 年度政策，统计期至 <b>12-31</b>；按每个 IAP 小游戏 PC 内购净流水的 <b>10%</b> 配置广告金额度，可与基础激励叠加</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">微信②</b><b>iOS 限时激励</b>：MAPP 计划内苹果内购流水，平台技术服务费限时减免，开发者可得扣苹果佣金后的全部剩余流水（约 <b>88%</b>，以苹果结算为准），截止 <b>12-31</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>三条同月到期，<b>12 月的投放消耗同时影响三笔额度的结算与考核</b>；微信 PC 激励按月自动考核（前一自然月 PC 现金直投消耗 ÷ PC 广告金额度 &gt; 20% 才把有效期从 3 个月延到 12 个月），<b>12 月直投不能停</b></div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html\" target=\"_blank\">微信小游戏虚拟支付激励政策（2026 年度，截止 12-31）</a>／抖音开放平台 · 小游戏任务金限时激励活动规则</div>\n  </div>"
   },
-  "marketing": {},
+  "marketing": {
+    "buyingIntel": [
+      {
+        "gameName": "我在古代有座城",
+        "period": "11 月底起量 · 数据窗口 11/24–12/02 · 畅销榜最好位次 微信 NO.6 / 抖音 NO.21",
+        "kpis": [
+          {
+            "v": "335",
+            "unit": "万",
+            "label": "全渠道日消耗"
+          },
+          {
+            "v": "≈31",
+            "unit": "元",
+            "label": "混合激活成本"
+          },
+          {
+            "v": "8–10",
+            "unit": "%",
+            "label": "首日 ROI"
+          },
+          {
+            "v": "14–31",
+            "unit": "%",
+            "label": "三日 ROI"
+          }
+        ],
+        "channelRows": [
+          {
+            "channel": "广点通",
+            "platform": "iOS",
+            "consume": "30",
+            "activate": "50",
+            "pay": "—",
+            "d1": "9%",
+            "d3": "17%"
+          },
+          {
+            "channel": "广点通",
+            "platform": "安卓",
+            "consume": "90",
+            "activate": "20",
+            "pay": "—",
+            "d1": "8%",
+            "d3": "14%"
+          },
+          {
+            "channel": "字节",
+            "platform": "iOS",
+            "consume": "105",
+            "activate": "54",
+            "pay": "369",
+            "d1": "9–10%",
+            "d3": "24–31%"
+          },
+          {
+            "channel": "字节",
+            "platform": "安卓",
+            "consume": "110",
+            "activate": "29",
+            "pay": "219",
+            "d1": "—",
+            "d3": "—"
+          }
+        ],
+        "structure": [
+          {
+            "k": "次留 / 三留（APP 整体）",
+            "v": "48% / 33%"
+          },
+          {
+            "k": "付费用户 次留 / 三留",
+            "v": "84% / 70%"
+          },
+          {
+            "k": "首日 LTV",
+            "v": "4.2"
+          },
+          {
+            "k": "开服节奏",
+            "v": "两天一个服"
+          }
+        ],
+        "structureNote": "留存与 LTV 为广点通口径（原文写作「次流 / 三流」，按次留 / 三留理解）；首日 LTV 4.2 仅与广点通 iOS 的 ROI 自洽。",
+        "wxRank": [
+          {
+            "d": "12/02",
+            "hot": "25",
+            "hotD": "↑5",
+            "sale": "8",
+            "saleD": "↓2"
+          },
+          {
+            "d": "12/01",
+            "hot": "30",
+            "hotD": "↑13",
+            "sale": "6",
+            "saleD": "↑2"
+          },
+          {
+            "d": "11/30",
+            "hot": "43",
+            "hotD": "↑15",
+            "sale": "8",
+            "saleD": "↑9"
+          },
+          {
+            "d": "11/29",
+            "hot": "58",
+            "hotD": "↓4",
+            "sale": "17",
+            "saleD": "↑6"
+          },
+          {
+            "d": "11/28",
+            "hot": "54",
+            "hotD": "↑1",
+            "sale": "23",
+            "saleD": "↓6"
+          },
+          {
+            "d": "11/27",
+            "hot": "55",
+            "hotD": "↑4",
+            "sale": "17",
+            "saleD": "↑20"
+          },
+          {
+            "d": "11/26",
+            "hot": "59",
+            "hotD": "↑16",
+            "sale": "37",
+            "saleD": "↑2"
+          },
+          {
+            "d": "11/25",
+            "hot": "75",
+            "hotD": "↑9",
+            "sale": "39",
+            "saleD": "↓15"
+          },
+          {
+            "d": "11/24",
+            "hot": "84",
+            "hotD": "",
+            "sale": "24",
+            "saleD": ""
+          }
+        ],
+        "dyRank": [
+          {
+            "d": "12/02",
+            "hot": "22",
+            "hotD": "↓1",
+            "sale": "21",
+            "saleD": "↑4",
+            "ng": "—",
+            "ngD": ""
+          },
+          {
+            "d": "12/01",
+            "hot": "21",
+            "hotD": "↑17",
+            "sale": "25",
+            "saleD": "↓3",
+            "ng": "1",
+            "ngD": "持平"
+          },
+          {
+            "d": "11/30",
+            "hot": "38",
+            "hotD": "↑15",
+            "sale": "22",
+            "saleD": "↑12",
+            "ng": "1",
+            "ngD": "持平"
+          },
+          {
+            "d": "11/29",
+            "hot": "53",
+            "hotD": "↑14",
+            "sale": "34",
+            "saleD": "↑12",
+            "ng": "1",
+            "ngD": "持平"
+          },
+          {
+            "d": "11/28",
+            "hot": "67",
+            "hotD": "",
+            "sale": "46",
+            "saleD": "↑44",
+            "ng": "1",
+            "ngD": "↑1"
+          },
+          {
+            "d": "11/27",
+            "hot": "—",
+            "hotD": "",
+            "sale": "90",
+            "saleD": "",
+            "ng": "2",
+            "ngD": "↑1"
+          },
+          {
+            "d": "11/26",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "3",
+            "ngD": "↑23"
+          },
+          {
+            "d": "11/25",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "26",
+            "ngD": "↑5"
+          },
+          {
+            "d": "11/24",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "31",
+            "ngD": "↑11"
+          },
+          {
+            "d": "11/23",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "42",
+            "ngD": "↑7"
+          },
+          {
+            "d": "11/22",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "49",
+            "ngD": "↑6"
+          },
+          {
+            "d": "11/21",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "55",
+            "ngD": "↓1"
+          },
+          {
+            "d": "11/20",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "54",
+            "ngD": "↓7"
+          },
+          {
+            "d": "11/19",
+            "hot": "—",
+            "hotD": "",
+            "sale": "—",
+            "saleD": "",
+            "ng": "47",
+            "ngD": ""
+          }
+        ],
+        "insights": [
+          "<b>首日就上 335 万 / 日，是头部量级打法，不是测试盘。</b>广点通 120 万（iOS 30 + 安卓 90）＋字节 215 万（iOS 105 + 安卓 110），四个平台包里没有一个在试水。",
+          "<b>安卓铺量、iOS 收钱。</b>安卓激活成本 20–29 元，iOS 50–54 元；但 iOS 三日回收 17%（广点通）与 24–31%（字节），明显高于安卓的 14%。量在安卓，回收在 iOS。",
+          "<b>字节的付费成本暴露了它的 iOS 依赖。</b>字节 iOS 付费成本 369 元、安卓 219 元，iOS 贵 68%；配上 iOS 三日 ROI 24–31%，字节这条线的收入贡献主要在 iOS 端。",
+          "<b>微信：人气榜先动，畅销榜跟随。</b>11/24 人气榜 84 → 12/02 第 25（爬 59 位），畅销榜同期 24 → 第 6（爬 18 位）。先买规模、再看付费转化，是典型的「先铺人、后收钱」。",
+          "<b>抖音：靠新游榜做冷启动，再切畅销榜。</b>11/19–11/27 在新游榜 47–90 位养量，11/28 登顶第 1 并连守 4 天，同日畅销榜从榜外直接进 46，5 天内到 21。新游榜是它进抖音的第一入口。",
+          "<b>两天一个服，是重运营的滚服模型。</b>首日 LTV 4.2 配 8–9% 首日 ROI，单服回收不足以打平，必须靠滚服拉长回收周期，不是单服长线产品。"
+        ],
+        "footnotes": [
+          "字节 iOS / 安卓日消耗存在两套口径：正文为 iOS 105 万、安卓 110 万，表格为 iOS 110 万、安卓 105 万。本模块按正文取值，合计 215 万不受影响，但单端占比会差约 5 万。",
+          "字节安卓未披露首日 / 三日 ROI，因此 14–31% 的三日 ROI 区间不可当作全渠道加权值。",
+          "首日 LTV 4.2 仅与广点通 iOS 的口径自洽，不要当全渠道均值使用。",
+          "消耗为日消耗口径，数据窗口 11/24–12/02，未做周末波动修正。"
+        ]
+      }
+    ]
+  },
   "trends": [
     {
       "title": "双端 #1 只合体了一周，抖音头部换手周期缩短到 7 天",
