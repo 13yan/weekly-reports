@@ -1,0 +1,2764 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>市场资讯观察周报 - 2026年第50周</title>
+<script src="https://cdn.bootcdn.net/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script>
+// CDN 备用：如果 BootCDN 也加载失败，尝试 jsdelivr
+if (typeof Chart === 'undefined') {
+  document.write('<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"><\/script>');
+}
+</script>
+<style>
+  /* ===== Reset & Base ===== */
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; background:#f5f7fa; color:#333; line-height:2.0; }
+  .container { max-width:1400px; margin:0 auto; padding:20px; }
+
+  /* ===== Header ===== */
+  .header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color:#fff; padding:40px; border-radius:16px; margin-bottom:24px; }
+  .header h1 { font-size:28px; margin-bottom:8px; }
+  .header .date { opacity:0.85; font-size:14px; }
+  .header .badge-row { display:flex; justify-content:flex-start; gap:10px; flex-wrap:wrap; margin:12px 0; }
+  .header .badge { display:inline-block; background:rgba(255,255,255,0.2); padding:4px 12px; border-radius:12px; font-size:12px; }
+  .header .stats { display:flex; justify-content:flex-start; gap:32px; flex-wrap:wrap; margin-top:16px; font-size:13px; }
+  .header .stats span { display:inline-flex; align-items:center; gap:6px; opacity:0.92; }
+
+  /* ===== Section ===== */
+  .section { background:#fff; border-radius:12px; padding:24px; margin-bottom:20px; box-shadow:0 1px 4px rgba(0,0,0,0.06); }
+  .section h2 { font-size:18px; color:#444; margin:24px 0 20px; padding-bottom:8px; border-bottom:2px solid #667eea; }
+  .section h3 { font-size:15px; color:#555; margin:24px 0 14px; padding-left:10px; border-left:3px solid #667eea; }
+  .section h4 { font-size:14px; color:#444; margin:20px 0 10px; }
+  .section p, .section li { font-size:13px; }
+
+  /* ===== Summary Card ===== */
+  .summary-card { background:#f0f4ff; border-left:4px solid #667eea; border-radius:8px; padding:16px 20px; margin:14px 0; font-size:13px; line-height:2.0; color:#444; }
+  .hl { color:#e74c3c; font-weight:700; }
+  .policy-box .hl { color:#e74c3c; font-weight:700; background:rgba(231,76,60,0.06); padding:1px 4px; border-radius:3px; }
+
+  /* ===== Tables ===== */
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th { background:#f0f2f5; padding:9px 8px; text-align:center; font-weight:600; color:#555; border-bottom:2px solid #dce0e8; white-space:nowrap; }
+  td { padding:7px 8px; border-bottom:1px solid #eee; text-align:center; vertical-align:middle; }
+  tbody tr:hover td { background:#f8f9ff; }
+  td:first-child { font-weight:700; color:#667eea; }
+  td:nth-child(2) { text-align:left; }
+  .company { color:#999; font-size:11px; max-width:150px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; display:inline-block; }
+
+  /* ===== Scrollable Table ===== */
+  .sim-scroll-wrap {
+    max-height: 420px; overflow-y: auto;
+    border: 1px solid #eef0f4; border-radius: 8px; margin-top: 10px;
+  }
+  .sim-scroll-wrap table { margin-top: 0 !important; }
+  .sim-scroll-wrap thead th { position: sticky; top: 0; z-index: 1; }
+  .sim-scroll-wrap .sim-more-row { display: none; }
+  .sim-scroll-wrap.expanded .sim-more-row { display: table-row; }
+
+  /* ===== Tags & Badges ===== */
+  .cross-tag { display:inline-block; padding:1px 5px; border-radius:3px; font-size:9px; background:#e8f8f5; color:#27ae60; margin-left:3px; font-weight:600; }
+  .tag { display:inline-block; padding:2px 8px; border-radius:4px; font-size:11px; }
+  .tag-iap { background:#fef3e2; color:#e67e22; }
+  .tag-iaa { background:#e8f8f5; color:#27ae60; }
+  .up { color:#e74c3c; font-weight:600; }
+  .down { color:#2ecc71; font-weight:600; }
+  .stable { color:#95a5a6; }
+  .new { color:#e67e22; font-weight:600; }
+  .dominate { color:#e67e22; font-weight:600; font-size:11px; }
+
+  /* ===== Dual Column ===== */
+  .dual-col { display:flex; gap:20px; }
+  .dual-col > div { flex:1; min-width:0; }
+  @media (max-width:860px) { .dual-col { flex-direction:column; } }
+
+  /* ===== Chart ===== */
+  .chart-row { display:flex; gap:20px; flex-wrap:wrap; margin:12px 0; }
+  .chart-row > * { min-width:300px; flex:1; }
+  .chart-box { background:#fafbfc; border:1px solid #eef0f4; border-radius:10px; padding:14px; text-align:center; }
+  .chart-box > strong { display:block; font-size:13px; color:#555; margin-bottom:8px; }
+  .chart-wrap { width:100%; height:300px; margin:6px auto; position:relative; }
+  .chart-wrap canvas { width:100% !important; height:100% !important; border-radius:8px; }
+
+  /* ===== Policy Box ===== */
+  .policy-box { background:#f8f9ff; border-left:4px solid #667eea; padding:14px 18px; border-radius:0 8px 8px 0; margin:10px 0; font-size:13px; }
+  .policy-box.wx { border-left-color:#27ae60; }
+  .policy-box.dy { border-left-color:#e67e22; }
+  .policy-box.apple { border-left-color:#8e44ad; }
+  .policy-box h4 { color:#667eea; margin-bottom:6px; font-size:14px; }
+  .policy-box.wx h4 { color:#27ae60; }
+  .policy-box.dy h4 { color:#e67e22; }
+  .policy-box.apple h4 { color:#8e44ad; }
+  .policy-box p + p { margin-top:4px; }
+  .policy-box ol { padding-left:20px; margin:6px 0; }
+  .policy-box ol li { font-size:13px; margin:4px 0; line-height:2.0; }
+  .policy-box a, .insight-box a { color:#1976d2; text-decoration:none; border-bottom:1px dashed rgba(25,118,210,0.45); font-weight:500; transition:all 0.15s; }
+  .policy-box a:hover, .insight-box a:hover { color:#0d47a1; border-bottom:1px solid #0d47a1; }
+
+  /* ===== Modal ===== */
+  .modal { display:none; position:fixed; z-index:1000; inset:0; background:rgba(0,0,0,0.4); backdrop-filter:blur(4px); }
+  .modal-content { position:absolute; left:5%; right:5%; top:5%; bottom:5%; background:#fff; max-width:1200px; margin:0 auto; border-radius:16px; display:flex; flex-direction:column; box-shadow:0 24px 48px -12px rgba(0,0,0,0.25); }
+  .modal-header { display:flex; justify-content:space-between; align-items:center; padding:14px 22px; border-bottom:1px solid #eef0f4; border-radius:16px 16px 0 0; flex-shrink:0; }
+  .modal-header h2 { font-size:17px; font-weight:600; color:#333; }
+  .modal-info { display:flex; gap:16px; flex-wrap:wrap; padding:8px 0 4px; font-size:12px; color:#888; }
+  .modal-info span { white-space:nowrap; }
+  .close-modal { font-size:28px; cursor:pointer; color:#999; line-height:1; padding:4px; background:none; border:none; border-radius:4px; width:32px; height:32px; display:flex; align-items:center; justify-content:center; transition:all 0.2s; }
+  .close-modal:hover { color:#e74c3c; background:#fef0f0; }
+  .modal-body { padding:8px 18px 18px; overflow-y:auto; flex:1; min-height:0; }
+  .modal-body table { font-size:13px; }
+  .modal-body th { padding:9px 10px; font-size:12px; letter-spacing:0.5px; }
+  .modal-body td { padding:8px 10px; }
+  .modal-body tbody tr:nth-child(even) td { background:#f8f9fc; }
+  .modal-body tbody tr:hover td { background:#eef1ff; }
+  .modal-body td:first-child { font-weight:700; font-size:14px; }
+  .modal-body td:nth-child(2) { text-align:left; }
+  .modal-body td:nth-child(3) { font-size:12px; }
+  .modal-body td:nth-child(4) { font-size:12px; color:#666; max-width:180px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .modal-body td:nth-child(5) { font-weight:600; }
+  /* 排名装饰 */
+  .rank-badge { display:inline-block; width:24px; height:24px; line-height:24px; border-radius:6px; text-align:center; font-weight:700; font-size:13px; }
+  .rank-1 { background:linear-gradient(135deg,#f9d423,#f83600); color:#fff; }
+  .rank-2 { background:linear-gradient(135deg,#bdc3c7,#8e9eab); color:#fff; }
+  .rank-3 { background:linear-gradient(135deg,#e8a87c,#d4956b); color:#fff; }
+  .rank-top10 { color:#667eea; }
+  /* 平台标签 */
+  .platform-tag { display:inline-block; padding:1px 6px; border-radius:3px; font-size:10px; font-weight:600; margin-left:4px; vertical-align:middle; }
+  .platform-tag.wx { background:#e8f8f5; color:#27ae60; }
+  .platform-tag.dy { background:#fef8e7; color:#e67e22; }
+
+  /* ===== Open Modal Buttons ===== */
+  .tab-buttons { display:flex; gap:12px; justify-content:center; margin-top:16px; flex-wrap:wrap; }
+  .open-modal-btn { background:linear-gradient(135deg, #667eea, #764ba2); border:none; padding:8px 24px; border-radius:20px; font-size:13px; font-weight:600; color:#fff; cursor:pointer; transition:all 0.2s; }
+  .open-modal-btn:hover { opacity:0.9; transform:translateY(-1px); }
+
+  /* ===== Insight / Note ===== */
+  .insight-box { padding:12px 16px; background:#f0f4ff; border-radius:8px; margin-top:14px; font-size:13px; line-height:2.0; }
+  .insight-box strong { color:#444; }
+
+  /* ===== Trend List ===== */
+  .trend-list { padding-left:20px; font-size:13px; }
+  .trend-list li { margin:8px 0; padding-left:16px; }
+  .trend-list li strong { color:#444; }
+
+  /* ===== Top20 Panel ===== */
+  .top20-panel h3 { margin-top:0; }
+
+  /* ===== Footer ===== */
+  footer { text-align:center; padding:20px; color:#999; font-size:12px; }
+  .back-to-index { display:inline-block; background:linear-gradient(135deg, #667eea, #764ba2); color:#fff; text-decoration:none; padding:8px 20px; border-radius:20px; font-size:13px; font-weight:600; margin-bottom:12px; transition:all 0.2s; }
+  .back-to-index:hover { opacity:0.9; transform:translateY(-1px); }
+
+  /* ===== Responsive ===== */
+  @media (max-width:768px) {
+    .dual-col { flex-direction:column; }
+    .dual-col > div { width:100%; }
+    .header { padding:24px; }
+    .header h1 { font-size:22px; }
+    .container { padding:12px; }
+    .section { padding:16px; }
+    .modal-content { left:0; right:0; top:0; bottom:0; border-radius:0; }
+    .stats { gap:16px; }
+    table { font-size:11px; }
+    th, td { padding:5px 4px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- ====== 头部 ====== -->
+<header class="header">
+  <h1>市场资讯观察周报</h1>
+  <div class="date">2026年12月11日 2026年第50周 | 数据来源：引力引擎（IAP 畅销榜 · 日榜口径） | 品类划分统一标准</div>
+  <div class="badge-row">
+    <span class="badge">微小畅销榜 Top100</span><span class="badge">抖小畅销榜 Top100</span><span class="badge">双平台同步监测</span>
+  </div>
+  <div class="stats">
+    <span>&#9673; 微信 100 款</span>
+    <span>&#9673; 抖音 100 款</span>
+    <span>&#9830; 跨平台 <span class="hl">48</span> 款</span>
+    <span>&#9776; 13 品类</span>
+  </div>
+</header>
+
+<!-- ====== 本周核心摘要 ====== -->
+<div class="section">
+  <h2>&#9733; 本周核心摘要</h2>
+  <div class="summary-card">
+    <strong>【市场格局】</strong>微信 Top100 覆盖 13 个品类，<span class="hl">卡牌RPG 22 款（+1）连续第二期居首</span>；模拟经营 18（持平）、塔防 11（−1）、MMO 10（+1）、放置RPG 9（+1）、棋牌 7（持平）、SLG/策略 5（−3）、益智 5（持平）、ARPG 5（−1）、消除 5（+2）、其他 1、合成消除 1、射击 1。抖音端：<span class="hl">塔防 18（+2）居首</span>、卡牌RPG 13（持平）、其他 12（+1）、模拟经营 10（−1）、益智 9（持平）、ARPG 10（持平）、放置RPG 8（−1）、SLG/策略 8（−1）、消除 5（持平）、MMO 3（+1）、棋牌 2（持平）、合成消除 1、射击 1（−1）。跨平台 <span class="hl">48 款（未归一 47，上期 46）</span>，双端 Top20 共同款 <span class="hl">10 款（上期 12）</span>——<b>腰部合流、头部换手</b>。<br>
+    <strong>【头部表现】</strong>微信 Top5：向僵尸开炮（#1，霸榜 6 天）、三国杀（#2，↑59，周 90→2）、三国：冰河时代（#3，↓1，周 1→3）、浪漫餐厅（#4，稳定，5→4）、向末日开炮（#5，↓2，4→5）；抖音 Top5：三国杀（#1，↑67，周 68→1）、造化仙府（#2，↓1，11→2）、疯狂水世界（#3，↓1，1→3）、时尚百货城（#4，↑9，9→4）、镇邪人（#5，↓1，3→5）。<span class="hl">《三国杀》同一周双端登顶</span>，微信 +88／抖音 +67，12/05 年终福利季（魔曹植＋大话西游联动＋充值双倍）时间窗吻合，属内容事件驱动。<br>
+    <strong>【品类聚焦·模拟经营】</strong>微信 4 席（18 款）／抖音 6 席（10 款），<span class="hl">双端合计 10 席，仍是席位第一</span>，领先第二名（卡牌RPG 7 席）3 席。席位从 13 退到 10，但两端最高位都提到 #4——<b>缩底有头、头部换人</b>：《我的花园世界》抖音 7→32（−25）退出 Top20，《时尚百货城》抖音 9→4 接位。备选品类卡牌RPG（7 席），增量来自《三国杀》双端空降与《我要去修行》微信 #6。<br>
+    <strong>【政策动态】</strong><b>本期唯一新增</b>：<span class="hl">12/09 微信上线「微信小游戏开发者助手」Skill</span>，自然语言打通创作→预览→试玩→提审→上线全链路，支持 VS Code 系列 IDE、WorkBuddy 与通用 Skill，<b>不改分成与结算条款</b>。抖音任务金<b>暂无新增</b>，11/01–12/31 在行、剩 20 天；版号 12 月批次<b>暂无</b>。到期日历：抖音任务金、微信 PC 激励、微信 iOS 限时激励同于 <b>12/31</b> 截止。<br>
+    <strong>【核心关注】</strong>双端「变化」列为<b>较昨日</b>：微信 <span class="hl">↑23／↓59／稳定 9／新进榜 8／霸榜 1</span>，抖音 <span class="hl">↑33／↓58／稳定 5／新进榜 4</span>；≥10 位筛出<b>微信升 7／降 6、抖音升 8／降 14</b>。周环比（vs 12/04，同样只看 ≥10 位）<b>微信 11 升／17 降、抖音 13 升／21 降</b>，两端仍降多于升。最大周升幅：<span class="hl">三国杀微信 +88／抖音 +67、蔚蓝远征抖音 +68</span>；最大周跌幅：心跳陷落、黎明特攻各 −54（抖音）。<b>日／周反向</b>：《欢乐战三国》抖音日 ↑22、周 −23；《家园防御战》抖音日 ↓34、周 +33。<br>
+    <strong>【竞品动态】</strong>本期形态是<b>内容事件驱动的双端共振</b>：<span class="hl">《三国杀》微信 90→2／抖音 68→1、《造化仙府》24→9／11→2</span> 两端同向；<span class="hl">《蔚蓝远征》抖音 87→19</span> 是新游单日冲榜；《我的花园世界》抖音 7→32 与《灵画师》双端回落形成对照。微信 16 款新面孔里《我要去修行》#6、《咸鱼之王》#8 进前十；抖音 11 款新面孔最高仅 #53，头部零席。重点游戏深度分析见下方章节。
+  </div>
+</div>
+
+<!-- ====== 一、双平台畅销榜 Top20 对比 ====== -->
+<div class="section">
+  <h2>&#8544; 一、双平台畅销榜 Top20 对比</h2>
+  <div class="dual-col">
+    
+    <div class="top20-panel">
+      <h3>微信小游戏 Top20</h3>
+      <table class="data-table">
+        <thead><tr><th>#</th><th>游戏</th><th>厂商</th><th>品类</th><th>变化</th></tr></thead>
+        <tbody>
+          
+            <tr>
+              <td class="rank">1</td>
+              <td>向僵尸开炮<span class="cross-tag">双</span></td>
+              <td class="company">海南盛昌网络科技有限公司</td>
+              <td>塔防</td>
+              <td><span class="dominate">霸榜6天</span></td>
+            </tr>
+            <tr>
+              <td class="rank">2</td>
+              <td>三国杀<span class="cross-tag">双</span></td>
+              <td class="company">杭州游卡网络技术有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="up">↑59</span></td>
+            </tr>
+            <tr>
+              <td class="rank">3</td>
+              <td>三国：冰河时代<span class="cross-tag">双</span></td>
+              <td class="company">欢游互动（北京）科技有限公司</td>
+              <td>SLG/策略</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">4</td>
+              <td>浪漫餐厅<span class="cross-tag">双</span></td>
+              <td class="company">北京柠檬微趣科技股份有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td class="rank">5</td>
+              <td>向末日开炮<span class="cross-tag">双</span></td>
+              <td class="company">海南易多量科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td class="rank">6</td>
+              <td>我要去修行</td>
+              <td class="company">厦门泡鲸网络科技有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">7</td>
+              <td>向往的生活<span class="cross-tag">双</span></td>
+              <td class="company">深圳市必凡娱乐科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td class="rank">8</td>
+              <td>咸鱼之王</td>
+              <td class="company">北京豪腾嘉科科技有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td class="rank">9</td>
+              <td>造化仙府<span class="cross-tag">双</span></td>
+              <td class="company">上海沛炫网络科技有限公司</td>
+              <td>放置RPG</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td class="rank">10</td>
+              <td>梦幻消除战<span class="cross-tag">双</span></td>
+              <td class="company">广州喜势网络科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td class="rank">11</td>
+              <td>无尽冬日<span class="cross-tag">双</span></td>
+              <td class="company">点点互动（北京）科技有限公司</td>
+              <td>SLG/策略</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td class="rank">12</td>
+              <td>甄嬛传：归来<span class="cross-tag">双</span></td>
+              <td class="company">深圳市拾光筑梦文化传媒有限公司</td>
+              <td>益智</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td class="rank">13</td>
+              <td>永远的蔚蓝星球<span class="cross-tag">双</span></td>
+              <td class="company">广州颂悦信息技术有限公司</td>
+              <td>塔防</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">14</td>
+              <td>疯狂水世界<span class="cross-tag">双</span></td>
+              <td class="company">益世界网络科技有限公司</td>
+              <td>SLG/策略</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">15</td>
+              <td>灵画师<span class="cross-tag">双</span></td>
+              <td class="company">广州光游网络科技有限公司</td>
+              <td>ARPG</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td class="rank">16</td>
+              <td>腾讯欢乐斗地主</td>
+              <td class="company">深圳市腾讯计算机系统有限公司</td>
+              <td>棋牌</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">17</td>
+              <td>青云诀之伏魔<span class="cross-tag">双</span></td>
+              <td class="company">海南元游信息技术有限公司</td>
+              <td>MMO</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td class="rank">18</td>
+              <td>我叫MT：崛起</td>
+              <td class="company">海南祺曜互动娱乐有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td class="rank">19</td>
+              <td>奔奔王国<span class="cross-tag">双</span></td>
+              <td class="company">福州点点松云网络有限公司</td>
+              <td>塔防</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">20</td>
+              <td>工匠小能手<span class="cross-tag">双</span></td>
+              <td class="company">深圳市飞鸟与鱼科技开发有限公司</td>
+              <td>益智</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+    
+    <div class="top20-panel">
+      <h3>抖音小游戏 Top20</h3>
+      <table class="data-table">
+        <thead><tr><th>#</th><th>游戏</th><th>厂商</th><th>品类</th><th>变化</th></tr></thead>
+        <tbody>
+          
+            <tr>
+              <td class="rank">1</td>
+              <td>三国杀<span class="cross-tag">双</span></td>
+              <td class="company">杭州游卡网络技术有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="up">↑67</span></td>
+            </tr>
+            <tr>
+              <td class="rank">2</td>
+              <td>造化仙府<span class="cross-tag">双</span></td>
+              <td class="company">上海沛炫网络科技有限公司</td>
+              <td>放置RPG</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">3</td>
+              <td>疯狂水世界<span class="cross-tag">双</span></td>
+              <td class="company">益世界网络科技有限公司</td>
+              <td>SLG/策略</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">4</td>
+              <td>时尚百货城<span class="cross-tag">双</span></td>
+              <td class="company">深圳市爱的番茄科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="up">↑9</span></td>
+            </tr>
+            <tr>
+              <td class="rank">5</td>
+              <td>镇邪人<span class="cross-tag">双</span></td>
+              <td class="company">安徽雷虎网络科技有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">6</td>
+              <td>向僵尸开炮<span class="cross-tag">双</span></td>
+              <td class="company">海南盛昌网络科技有限公司</td>
+              <td>塔防</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td class="rank">7</td>
+              <td>向往的生活<span class="cross-tag">双</span></td>
+              <td class="company">深圳市必凡娱乐科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td class="rank">8</td>
+              <td>肥鹅美食街<span class="cross-tag">双</span></td>
+              <td class="company">北京豪腾创想科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td class="rank">9</td>
+              <td>浪漫餐厅<span class="cross-tag">双</span></td>
+              <td class="company">北京柠檬曲奇科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">10</td>
+              <td>梦幻消除战<span class="cross-tag">双</span></td>
+              <td class="company">广州喜势网络科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">11</td>
+              <td>我在古代有座城</td>
+              <td class="company">安徽盈趣网络科技有限公司</td>
+              <td>模拟经营</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td class="rank">12</td>
+              <td>甄嬛传：归来<span class="cross-tag">双</span></td>
+              <td class="company">深圳市拾光筑梦文化传媒有限公司</td>
+              <td>益智</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td class="rank">13</td>
+              <td>灵画师<span class="cross-tag">双</span></td>
+              <td class="company">广州光游网络科技有限公司</td>
+              <td>ARPG</td>
+              <td><span class="down">↓10</span></td>
+            </tr>
+            <tr>
+              <td class="rank">14</td>
+              <td>四季合合<span class="cross-tag">双</span></td>
+              <td class="company">青岛蓝飞互娱科技股份有限公司</td>
+              <td>合成消除</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td class="rank">15</td>
+              <td>狱国争霸</td>
+              <td class="company">北京智诚互娱科技有限公司</td>
+              <td>SLG/策略</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td class="rank">16</td>
+              <td>三国：冰河时代<span class="cross-tag">双</span></td>
+              <td class="company">欢游互动（北京）科技有限公司</td>
+              <td>SLG/策略</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td class="rank">17</td>
+              <td>跃动小子<span class="cross-tag">双</span></td>
+              <td class="company">柏项网络科技（上海）有限公司</td>
+              <td>放置RPG</td>
+              <td><span class="up">↑4</span></td>
+            </tr>
+            <tr>
+              <td class="rank">18</td>
+              <td>梦回甄嬛传<span class="cross-tag">双</span></td>
+              <td class="company">广州擎迅网络科技有限公司</td>
+              <td>卡牌RPG</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td class="rank">19</td>
+              <td>蔚蓝远征</td>
+              <td class="company">广州游伦网络科技有限公司</td>
+              <td>塔防</td>
+              <td><span class="up">↑67</span></td>
+            </tr>
+            <tr>
+              <td class="rank">20</td>
+              <td>超能下蛋鸭</td>
+              <td class="company">世熠网络科技（上海）有限公司</td>
+              <td>放置RPG</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+    <div class="insight-box">
+    <strong>头部格局发现：</strong>
+    双平台共同 Top20：向僵尸开炮、三国杀、三国：冰河时代、浪漫餐厅、向往的生活、造化仙府、梦幻消除战、甄嬛传：归来、疯狂水世界、灵画师，共 10 款（上期 12 款，−2）。微信 Top20 中模拟经营 4 席、卡牌RPG 4 席、塔防 3 席、SLG/策略 3 席、益智 2 席、放置RPG 1 席、ARPG 1 席、棋牌 1 席、MMO 1 席；抖音 Top20 中模拟经营 6 席、卡牌RPG 3 席、放置RPG 3 席、SLG/策略 3 席、塔防 2 席、益智 1 席、ARPG 1 席、合成消除 1 席。<b>40 个席位全部落到明确品类，「其他」归零</b>。<br>
+    <b>★ 席位变化有两处：模拟经营 13→10、卡牌RPG 5→7。</b>模拟经营减少的 3 席全部来自<span class="hl">《我的花园世界》抖音 7→32</span>与<span class="hl">《我在古代有座城》微信 11→掉出百强</span>；卡牌RPG 增量来自《三国杀》双端 #2／#1 与《我要去修行》微信 #6。<b>卡牌RPG 款数微信 21→22、抖音 13→13，供给没扩张，是位次上移。</b><br>
+    <b>★ 腰部合流、头部换手。</b>跨平台款数 <b>46→48（+2，未归一 47）</b>，双端 Top20 共同款 <b>12→10（−2）</b>。同时在两端上榜的产品更多了，但同时挤进两端头部的更少了——一版通投对腰部更划算，头部要按端单独排期。<br>
+    <b>★ 三国杀双端登顶，是内容事件不是买量单点。</b>微信 90→2（+88）、抖音 68→1（+67），两端同为杭州游卡；12/05 年终福利季启动，抖音平台描述称内容场景带流水占比超 30%。<br>
+    <b>⚠️ 口径提示</b>：两端「变化」列是<b>较昨日</b>，不是周环比。最典型反向读数是<span class="hl">《欢乐战三国》抖音日 ↑22、周环比 −23（16→39）</span>；《家园防御战》抖音日 ↓34、周环比 +33（97→64）方向完全相反。判断趋势用周环比，判断昨天做了什么才用单日。
+  </div>
+</div>
+
+<!-- ====== 二、聚焦品类（模拟经营） · 双平台深度对比 ====== -->
+<div class="section">
+  <h2>&#9733; 二、模拟经营品类 · 双平台深度对比（本期选型由本周双端榜单数据推导）</h2>
+  <div class="insight-box" style="background:#f0f7ff;border-left-color:#2563eb;">
+    <strong>选型依据：</strong>把 13 个品类按「双平台 Top20 席位合计」排序，<span class="hl">模拟经营以微信 4 席 + 抖音 6 席 = 10 席居首</span>，卡牌RPG 7 席第二（4+3），SLG/策略 6 席第三（3+3），塔防 5 席、放置RPG 4 席、益智 3 席随后。<b>第一名领先 3 席，按规则选第一，不做轮换。</b><br>
+    <span style="color:#6b7280;">（备选／本周第二优选是<b>卡牌RPG</b>：7 席，本期增量最显著——三国杀双端空降与《我要去修行》微信 #6。模拟经营赢在席位厚度，卡牌RPG 赢在头部高度。）</span><br>
+    <span style="color:#b71c1c;">⚠️ <b>本章结论对归类敏感，必读</b>：《疯狂水世界》官方定位为"模拟经营＋SLG"双属性，本报告按既定口径归入 <b>SLG/策略</b>。若改归模拟经营，则模拟经营双端 Top20 变为 <b>11 席</b>（微信 4／抖音 7）、SLG 5 席——"席位第一"不变，但第一章抖音 Top5 的品类表述要改。另《蔚蓝远征》平台描述只写"休闲合成"，按玩法归<b>塔防</b>。</span>
+  </div>
+  
+    <h3>双平台模拟经营上榜概况</h3>
+    <table class="data-table">
+      <thead><tr><th>平台</th><th>上榜数</th><th>Top20内</th><th>Top50内</th><th>头部代表（Top10）</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><strong>微信小游戏</strong></td>
+          <td>18款</td>
+          <td>4款</td>
+          <td>8款</td>
+          <td>浪漫餐厅#4、向末日开炮#5、向往的生活#7、梦幻消除战#10</td>
+        </tr>
+        <tr>
+          <td><strong>抖音小游戏</strong></td>
+          <td>10款</td>
+          <td>6款</td>
+          <td>9款</td>
+          <td>时尚百货城#4、向往的生活#7、肥鹅美食街#8、浪漫餐厅#9、梦幻消除战#10</td>
+        </tr>
+      </tbody>
+    </table>
+  
+    <h3>模拟经营游戏双平台排名对比</h3>
+    <div class="sim-scroll-wrap">
+    <table class="data-table sim-detail">
+      <thead><tr><th>游戏名</th><th>厂商</th><th>榜单分类</th><th>微信排名</th><th>抖音排名</th><th>双平台差异</th></tr></thead>
+      <tbody>
+        
+            <tr>
+              <td>浪漫餐厅</td>
+              <td class="company">北京柠檬微趣科技股份有限公司</td>
+              <td>休闲 · 3名 益智</td>
+              <td>#4</td>
+              <td>#9</td>
+              <td>微信领先5位</td>
+            </tr>
+            <tr>
+              <td>时尚百货城</td>
+              <td class="company">深圳市爱的番茄科技有限公司</td>
+              <td>休闲 · 24名 模拟经营</td>
+              <td>#52</td>
+              <td>#4</td>
+              <td>抖音领先48位</td>
+            </tr>
+            <tr>
+              <td>向末日开炮</td>
+              <td class="company">海南易多量科技有限公司</td>
+              <td>休闲 · 4名 模拟经营</td>
+              <td>#5</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr>
+              <td>向往的生活</td>
+              <td class="company">深圳市必凡娱乐科技有限公司</td>
+              <td>休闲 · 5名 模拟经营</td>
+              <td>#7</td>
+              <td>#7</td>
+              <td>排名接近</td>
+            </tr>
+            <tr>
+              <td>肥鹅美食街</td>
+              <td class="company">北京豪腾创想科技有限公司</td>
+              <td>休闲 · 17名 模拟经营</td>
+              <td>#28</td>
+              <td>#8</td>
+              <td>抖音领先20位</td>
+            </tr>
+            <tr>
+              <td>梦幻消除战</td>
+              <td class="company">广州喜势网络科技有限公司</td>
+              <td>休闲 · 7名 模拟经营</td>
+              <td>#10</td>
+              <td>#10</td>
+              <td>排名接近</td>
+            </tr>
+            <tr>
+              <td>我在古代有座城</td>
+              <td class="company">安徽盈趣网络科技有限公司</td>
+              <td>开局一间破医馆，救活一个算一个</td>
+              <td>未上榜</td>
+              <td>#11</td>
+              <td>仅抖音</td>
+            </tr>
+            <tr>
+              <td>我的花园世界</td>
+              <td class="company">厦门麟贝互娱科技有限公司</td>
+              <td>休闲 · 12名 模拟经营</td>
+              <td>#21</td>
+              <td>#32</td>
+              <td>微信领先11位</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>空格之境</td>
+              <td class="company">江西启游互动科技有限公司</td>
+              <td>休闲 · 14名 模拟经营</td>
+              <td>#24</td>
+              <td>#27</td>
+              <td>微信领先3位</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>秘密花园HD</td>
+              <td class="company">深圳天苻科技有限公司</td>
+              <td>休闲 · 22名 模拟经营</td>
+              <td>#44</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>时光大爆炸</td>
+              <td class="company">安徽盈趣网络科技有限公司</td>
+              <td>《时光大爆炸》是一款带有模拟经营玩法的角色扮演类游戏。</td>
+              <td>未上榜</td>
+              <td>#46</td>
+              <td>仅抖音</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>奇幻果园</td>
+              <td class="company">杭州锦泽文化创意有限公司</td>
+              <td>休闲 · 25名 模拟经营</td>
+              <td>#53</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>QQ经典农场</td>
+              <td class="company">深圳市腾讯计算机系统有限公司</td>
+              <td>休闲 · 26名 模拟经营</td>
+              <td>#56</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>海盗来了</td>
+              <td class="company">北京豪腾创想科技有限公司</td>
+              <td>休闲 · 27名 模拟经营 +2</td>
+              <td>#57</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>肥鹅健身房</td>
+              <td class="company">北京豪腾创想科技有限公司</td>
+              <td>休闲 · 29名 模拟经营</td>
+              <td>#61</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>改装大作战</td>
+              <td class="company">深圳市必凡娱乐科技有限公司</td>
+              <td>休闲 · 32名 模拟经营</td>
+              <td>#65</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>杜拉拉升职记</td>
+              <td class="company">苏州沁游网络科技有限公司</td>
+              <td>正版都市职场养成手游</td>
+              <td>未上榜</td>
+              <td>#72</td>
+              <td>仅抖音</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>去有梦的小岛</td>
+              <td class="company">深圳市必凡娱乐科技有限公司</td>
+              <td>休闲 · 35名 模拟经营</td>
+              <td>#79</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>无尽火线</td>
+              <td class="company">奇迹互动（北京）科技有限公司</td>
+              <td>休闲 · 42名 模拟经营</td>
+              <td>#95</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>小岛有晴天</td>
+              <td class="company">武汉达友网络科技有限公司</td>
+              <td>休闲 · 43名 模拟经营</td>
+              <td>#96</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+            <tr class="sim-more-row">
+              <td>叫我大掌柜</td>
+              <td class="company">海南尚轩网络科技有限公司</td>
+              <td>休闲 · 44名 模拟经营</td>
+              <td>#99</td>
+              <td>未上榜</td>
+              <td>仅微信</td>
+            </tr>
+      </tbody>
+    </table>
+    </div>
+    <button class="sim-toggle-btn" onclick="this.previousElementSibling.classList.toggle('expanded');this.textContent=this.previousElementSibling.classList.contains('expanded')?'收起完整表格 ↑':'展开全部 ↓'" style="display:block;width:100%;padding:8px;margin-top:6px;border:1px dashed #dce0e8;border-radius:6px;background:#f8f9ff;color:#667eea;font-size:12px;cursor:pointer;text-align:center;">展开全部 ↓</button>
+  <div class="insight-box">
+    <strong>结论：</strong>模拟经营仍是<strong>双端 Top20 席位第一的品类，但本期是"缩底有头、头部换人"</strong>。微信 <span class="hl">18 款</span>、Top20 占 <span class="hl">4 席</span>（浪漫餐厅 #4、向末日开炮 #5、向往的生活 #7、梦幻消除战 #10）；抖音 <span class="hl">10 款</span>、Top20 占 <span class="hl">6 席</span>（时尚百货城 #4、向往的生活 #7、肥鹅美食街 #8、浪漫餐厅 #9、梦幻消除战 #10、我在古代有座城 #11）。<span class="hl">双端合计 10 席居第一，领先第二名（卡牌RPG 7 席）3 席</span>。<br>
+    ①<b>席位掉落来自两款头部产品</b>：《我的花园世界》抖音 7→32（−25）、微信 19→21，退出双端 Top20；《我在古代有座城》微信 11→掉出百强，抖音仍在 #11。三席净减少，但两端最高位都提到 #4。<br>
+    ②<b>两端重合 3 款</b>：向往的生活、浪漫餐厅、梦幻消除战；《空格之境》微信 #24、抖音 #27，仍在边缘徘徊。<br>
+    ③<b>款数与席位同降</b>：微信 18 款（持平）、抖音 10 款（−1），合计 28 款；同周《造化仙府》抖音 11→2 很抢眼，但它归<b>放置RPG</b>，不计入本品类。<br>
+    <b>组合策略</b>：模拟经营继续做底仓，但"能出爆款"的假设要换成"头部轮换"——判断品类是否起势，要看下周是否有产品连续两周站住前五。位次弹性仍优先 SLG/策略（6 席、双端 3+3）。<b>⚠️ 归类敏感</b>：《疯狂水世界》改归模拟经营则为 11 席（微信 4／抖音 7）、SLG 5 席，"席位第一"不变。
+  </div>
+</div>
+
+<!-- ====== 三、畅销榜 Top100 品类分布全景 ====== -->
+<div class="section">
+  <h2>&#8545; 三、畅销榜 Top100 品类分布全景</h2>
+  <div class="dual-col">
+    <div class="chart-box"><strong>微信 Top100 品类分布</strong><div class="chart-wrap" style="height:320px;"><canvas id="wxPie"></canvas></div></div>
+    <div class="chart-box"><strong>抖音 Top100 品类分布</strong><div class="chart-wrap" style="height:320px;"><canvas id="dyPie"></canvas></div></div>
+  </div>
+  <div class="chart-box" style="margin-top:16px;"><strong>双平台品类数量对比</strong><div class="chart-wrap" style="height:320px;"><canvas id="barChart"></canvas></div></div>
+  <div class="insight-box" style="margin-top:14px;">
+    <strong>品类结构结论：</strong>
+    微信端：<span class="hl">卡牌RPG 22 款（+1）连续第二期第一</span>，模拟经营 18 款（持平）第二，塔防 11 款（−1）第三，MMO 10 款（+1）、放置RPG 9 款（+1）、棋牌 7 款（持平）、SLG/策略 5 款（−3）、益智 5 款（持平）、ARPG 5 款（−1）、消除 5 款（+2）、其他 1、合成消除 1、射击 1。前四类合计 61 款。<br>
+    抖音端：塔防 18 款居首（+2）、卡牌RPG 13 款（持平）、其他 12 款（+1）、模拟经营 10 款（−1）、ARPG 10 款（持平）、益智 9 款（持平）、放置RPG 8 款（−1）、SLG/策略 8 款（−1）、消除 5 款（持平）、MMO 3 款（+1）、棋牌 2 款（持平）、合成消除 1 款、射击 1 款（−1）。<br>
+    <span class="hl">本期两端最本质的变化：微信的 SLG/策略退潮、抖音的塔防加厚</span>——微信 SLG/策略 8→5（<b>−3</b>）、ARPG 6→5（−1）、塔防 12→11（−1），同时卡牌RPG 21→22（+1）、消除 3→5（+2）、MMO 9→10（+1）；抖音塔防 16→18（<b>+2</b>）、其他 11→12（+1）、MMO 2→3（+1），模拟经营 11→10（−1）、放置RPG 9→8（−1）、SLG/策略 9→8（−1）、射击 2→1（−1）。<b>两端同向加厚的品类没有出现</b>——这与"跨平台覆盖扩张、头部重合收窄"的盘面一致：腰部各端自行轮换。<b>跨平台 48 款（未归一 47，上期 46）、Top20 共同款 10 款（上期 12）</b>。
+  </div>
+  <div class="tab-buttons">
+    <button class="open-modal-btn" onclick="openModal('wx')">&#9776; 微信畅销榜 Top100</button>
+    <button class="open-modal-btn" onclick="openModal('dy')">&#9776; 抖音畅销榜 Top100</button>
+  </div>
+</div>
+
+<!-- ====== Top100 弹窗 ====== -->
+<div class="modal" id="modal-wx">
+  <div class="modal-content">
+    <div class="modal-header"><h2>微信畅销榜 Top100</h2><button class="close-modal" onclick="closeModal('wx')">&times;</button></div>
+    <div class="modal-body">
+    <div class="modal-info">
+      <span>共 <strong>100</strong> 款</span>
+      <span>品类 <strong>13</strong> 个</span>
+      <span>跨平台 <strong>48</strong> 款</span>
+      <span style="color:#e74c3c;">↑上升 <strong>23</strong></span>
+      <span style="color:#2ecc71;">↓下降 <strong>59</strong></span>
+      <span style="color:#e67e22;">新进榜 <strong>8</strong></span>
+    </div>
+    <div class="table-scroll" style="max-height:calc(100vh - 280px);">
+      <table>
+        <thead><tr><th>排名</th><th>游戏名称</th><th>品类</th><th>发行公司</th><th>变化</th></tr></thead>
+        <tbody>
+          
+            <tr>
+              <td><span class="rank-badge rank-1">1</span></td>
+              <td>向僵尸开炮<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="海南盛昌网络科技有限公司">海南盛昌网络科技有限公司</td>
+              <td><span class="dominate">霸榜6天</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge rank-2">2</span></td>
+              <td>三国杀<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="杭州游卡网络技术有限公司">杭州游卡网络技术有限公司</td>
+              <td><span class="up">↑59</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge rank-3">3</span></td>
+              <td>三国：冰河时代<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="欢游互动（北京）科技有限公司">欢游互动（北京）科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">4</span></td>
+              <td>浪漫餐厅<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="北京柠檬微趣科技股份有限公司">北京柠檬微趣科技股份有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">5</span></td>
+              <td>向末日开炮<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="海南易多量科技有限公司">海南易多量科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">6</span></td>
+              <td>我要去修行<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="厦门泡鲸网络科技有限公司">厦门泡鲸网络科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">7</span></td>
+              <td>向往的生活<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市必凡娱乐科技有限公司">深圳市必凡娱乐科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">8</span></td>
+              <td>咸鱼之王<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="北京豪腾嘉科科技有限公司">北京豪腾嘉科科技有限公司</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">9</span></td>
+              <td>造化仙府<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="上海沛炫网络科技有限公司">上海沛炫网络科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">10</span></td>
+              <td>梦幻消除战<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="广州喜势网络科技有限公司">广州喜势网络科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>无尽冬日<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="点点互动（北京）科技有限公司">点点互动（北京）科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>甄嬛传：归来<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="深圳市拾光筑梦文化传媒有限公司">深圳市拾光筑梦文化传媒有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>永远的蔚蓝星球<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="广州颂悦信息技术有限公司">广州颂悦信息技术有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>疯狂水世界<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="益世界网络科技有限公司">益世界网络科技有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>灵画师<span class="cross-tag">双</span></td>
+              <td>ARPG</td>
+              <td title="广州光游网络科技有限公司">广州光游网络科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>腾讯欢乐斗地主<span class="platform-tag wx">微</span></td>
+              <td>棋牌</td>
+              <td title="深圳市腾讯计算机系统有限公司">深圳市腾讯计算机系统有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>青云诀之伏魔<span class="cross-tag">双</span></td>
+              <td>MMO</td>
+              <td title="海南元游信息技术有限公司">海南元游信息技术有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>我叫MT：崛起<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="海南祺曜互动娱乐有限公司">海南祺曜互动娱乐有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>奔奔王国<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="福州点点松云网络有限公司">福州点点松云网络有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>工匠小能手<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="深圳市飞鸟与鱼科技开发有限公司">深圳市飞鸟与鱼科技开发有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>21</td>
+              <td>我的花园世界<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="厦门麟贝互娱科技有限公司">厦门麟贝互娱科技有限公司</td>
+              <td><span class="down">↓7</span></td>
+            </tr>
+            <tr>
+              <td>22</td>
+              <td>跃动小子<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="波克科技集团有限公司">波克科技集团有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>佣兵小镇<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="成都天象互动文化传播有限公司">成都天象互动文化传播有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>24</td>
+              <td>空格之境<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="江西启游互动科技有限公司">江西启游互动科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>25</td>
+              <td>保卫向日葵<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="深圳市一起梦游科技有限公司">深圳市一起梦游科技有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>26</td>
+              <td>神器传说<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="深圳全民互动科技有限公司">深圳全民互动科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>27</td>
+              <td>王者征途<span class="cross-tag">双</span></td>
+              <td>MMO</td>
+              <td title="上海巨人统平网络科技有限公司">上海巨人统平网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>28</td>
+              <td>肥鹅美食街<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="北京豪腾创想科技有限公司">北京豪腾创想科技有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>29</td>
+              <td>四季合合<span class="cross-tag">双</span></td>
+              <td>合成消除</td>
+              <td title="青岛蓝飞互娱科技股份有限公司">青岛蓝飞互娱科技股份有限公司</td>
+              <td><span class="up">↑19</span></td>
+            </tr>
+            <tr>
+              <td>30</td>
+              <td>武侠大明星<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="海南盛昌网络科技有限公司">海南盛昌网络科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>31</td>
+              <td>道友来挖宝<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="深圳雷霆信息技术有限公司">深圳雷霆信息技术有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>32</td>
+              <td>永夜起源<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州招崭信息科技有限公司">广州招崭信息科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>33</td>
+              <td>寻道大千<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="三七互娱网络科技集团股份有限公司">三七互娱网络科技集团股份有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>34</td>
+              <td>开心消消乐<span class="platform-tag wx">微</span></td>
+              <td>消除</td>
+              <td title="乐元素科技(北京)股份有限公司">乐元素科技(北京)股份有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>35</td>
+              <td>原始征途<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="巨人网络集团股份有限公司">巨人网络集团股份有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>36</td>
+              <td>天龙八部荣耀版<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="成都初心互动科技有限公司">成都初心互动科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>37</td>
+              <td>欢乐战三国<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="深圳市奥创互娱科技有限公司">深圳市奥创互娱科技有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>38</td>
+              <td>刀鸣之巅<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="杭州悦妙网络科技有限公司">杭州悦妙网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>39</td>
+              <td>天命行者<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州大蓝网络科技有限公司">广州大蓝网络科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>40</td>
+              <td>西游灵兽纪<span class="platform-tag wx">微</span></td>
+              <td>ARPG</td>
+              <td title="广州信跃网络技术有限公司">广州信跃网络技术有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>41</td>
+              <td>镇魂街：破晓<span class="platform-tag wx">微</span></td>
+              <td>放置RPG</td>
+              <td title="广州八九游网络科技有限公司（贪玩）">广州八九游网络科技有限公司（贪玩）</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>42</td>
+              <td>雀神广东麻将<span class="platform-tag wx">微</span></td>
+              <td>棋牌</td>
+              <td title="上海锋兮网络科技有限公司">上海锋兮网络科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>43</td>
+              <td>机智逃脱<span class="platform-tag wx">微</span></td>
+              <td>益智</td>
+              <td title="深圳市安立讯科技有限公司">深圳市安立讯科技有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>44</td>
+              <td>秘密花园HD<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="深圳天苻科技有限公司">深圳天苻科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>45</td>
+              <td>大话西游归来<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="上海以尚网络技术有限公司">上海以尚网络技术有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>46</td>
+              <td>大王请上阵<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="深圳市悦莱顺网络科技有限公司">深圳市悦莱顺网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>47</td>
+              <td>仙剑奇侠传：新的开始<span class="platform-tag wx">微</span></td>
+              <td>放置RPG</td>
+              <td title="恺英网络股份有限公司">恺英网络股份有限公司</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td>48</td>
+              <td>镇邪人<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="安徽雷虎网络科技有限公司">安徽雷虎网络科技有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>49</td>
+              <td>梦回甄嬛传<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州擎迅网络科技有限公司">广州擎迅网络科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>50</td>
+              <td>百炼英雄<span class="cross-tag">双</span></td>
+              <td>ARPG</td>
+              <td title="深圳市九九互动科技有限公司">深圳市九九互动科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>51</td>
+              <td>指尖无双<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="福州蓝琥珀网络科技有限公司">福州蓝琥珀网络科技有限公司</td>
+              <td><span class="up">↑18</span></td>
+            </tr>
+            <tr>
+              <td>52</td>
+              <td>时尚百货城<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市爱的番茄科技有限公司">深圳市爱的番茄科技有限公司</td>
+              <td><span class="up">↑10</span></td>
+            </tr>
+            <tr>
+              <td>53</td>
+              <td>奇幻果园<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="杭州锦泽文化创意有限公司">杭州锦泽文化创意有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>54</td>
+              <td>斗破苍穹：斗帝之路<span class="cross-tag">双</span></td>
+              <td>MMO</td>
+              <td title="安徽雷虎网络科技有限公司">安徽雷虎网络科技有限公司</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td>55</td>
+              <td>精英军团<span class="platform-tag wx">微</span></td>
+              <td>塔防</td>
+              <td title="杭州叙炽网络科技有限公司">杭州叙炽网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>56</td>
+              <td>QQ经典农场<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市腾讯计算机系统有限公司">深圳市腾讯计算机系统有限公司</td>
+              <td><span class="down">↓13</span></td>
+            </tr>
+            <tr>
+              <td>57</td>
+              <td>海盗来了<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="北京豪腾创想科技有限公司">北京豪腾创想科技有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>58</td>
+              <td>仙临九界<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="深圳盟趣科技有限公司">深圳盟趣科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>59</td>
+              <td>下方了<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="深圳飞鱼星空科技有限公司">深圳飞鱼星空科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>60</td>
+              <td>次神光之觉醒<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="在线途游（北京）科技有限公司">在线途游（北京）科技有限公司</td>
+              <td><span class="down">↓9</span></td>
+            </tr>
+            <tr>
+              <td>61</td>
+              <td>肥鹅健身房<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="北京豪腾创想科技有限公司">北京豪腾创想科技有限公司</td>
+              <td><span class="down">↓7</span></td>
+            </tr>
+            <tr>
+              <td>62</td>
+              <td>梦幻西游网页版<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="上海以尚网络技术有限公司">上海以尚网络技术有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>63</td>
+              <td>小镇派对<span class="platform-tag wx">微</span></td>
+              <td>消除</td>
+              <td title="上海趣滋滋网络科技有限公司">上海趣滋滋网络科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>64</td>
+              <td>勇者乱斗<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="杭州电梦网络科技有限公司">杭州电梦网络科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>65</td>
+              <td>改装大作战<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市必凡娱乐科技有限公司">深圳市必凡娱乐科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>66</td>
+              <td>星途天城<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州春芒网络科技有限公司">广州春芒网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>67</td>
+              <td>天境传说<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="海南狐影网络科技有限公司">海南狐影网络科技有限公司</td>
+              <td><span class="up">↑26</span></td>
+            </tr>
+            <tr>
+              <td>68</td>
+              <td>城主别慌张<span class="platform-tag wx">微</span></td>
+              <td>ARPG</td>
+              <td title="广州冠游信息科技有限公司">广州冠游信息科技有限公司</td>
+              <td><span class="up">↑18</span></td>
+            </tr>
+            <tr>
+              <td>69</td>
+              <td>生存33天<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="广州三七网络科技有限公司">广州三七网络科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>70</td>
+              <td>大荒玄奇<span class="platform-tag wx">微</span></td>
+              <td>消除</td>
+              <td title="广州鑫量网络科技有限公司">广州鑫量网络科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>71</td>
+              <td>剑网1：归来<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="珠海西山居世游科技有限公司">珠海西山居世游科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>72</td>
+              <td>模拟城市：我是市长<span class="platform-tag wx">微</span></td>
+              <td>其他</td>
+              <td title="北京北纬通信科技股份有限公司">北京北纬通信科技股份有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>73</td>
+              <td>三国志幻想大陆<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州龙畅网络科技有限公司">广州龙畅网络科技有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>74</td>
+              <td>塔塔冒险队<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="上海莉莉丝计算机技术有限公司">上海莉莉丝计算机技术有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>75</td>
+              <td>微乐四川麻将<span class="platform-tag wx">微</span></td>
+              <td>棋牌</td>
+              <td title="家乡互动(厦门)网络科技有限公司">家乡互动(厦门)网络科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>76</td>
+              <td>掼蛋<span class="cross-tag">双</span></td>
+              <td>棋牌</td>
+              <td title="杭州边锋网络技术有限公司">杭州边锋网络技术有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>77</td>
+              <td>口袋奇兵<span class="platform-tag wx">微</span></td>
+              <td>SLG/策略</td>
+              <td title="北京江娱互动科技有限公司">北京江娱互动科技有限公司</td>
+              <td><span class="up">↑6</span></td>
+            </tr>
+            <tr>
+              <td>78</td>
+              <td>暴走植物园<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="海南椰路信息科技有限公司">海南椰路信息科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>79</td>
+              <td>去有梦的小岛<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市必凡娱乐科技有限公司">深圳市必凡娱乐科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>80</td>
+              <td>雷霆战机：集结<span class="platform-tag wx">微</span></td>
+              <td>射击</td>
+              <td title="北京爱乐游文化发展有限公司">北京爱乐游文化发展有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>81</td>
+              <td>英雄没有闪<span class="cross-tag">双</span></td>
+              <td>ARPG</td>
+              <td title="广州盈心网络科技有限公司">广州盈心网络科技有限公司</td>
+              <td><span class="up">↑9</span></td>
+            </tr>
+            <tr>
+              <td>82</td>
+              <td>冲突小队<span class="platform-tag wx">微</span></td>
+              <td>放置RPG</td>
+              <td title="上饶市如玩信息技术有限公司">上饶市如玩信息技术有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>83</td>
+              <td>欢乐麻将<span class="platform-tag wx">微</span></td>
+              <td>棋牌</td>
+              <td title="深圳市腾讯计算机系统有限公司">深圳市腾讯计算机系统有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>84</td>
+              <td>羊了个羊：星球<span class="cross-tag">双</span></td>
+              <td>消除</td>
+              <td title="北京简游科技有限公司">北京简游科技有限公司</td>
+              <td><span class="up">↑14</span></td>
+            </tr>
+            <tr>
+              <td>85</td>
+              <td>财神十三张<span class="platform-tag wx">微</span></td>
+              <td>棋牌</td>
+              <td title="厦门游成互动网络科技有限公司">厦门游成互动网络科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>86</td>
+              <td>英雄杀<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="深圳市腾讯计算机系统有限公司">深圳市腾讯计算机系统有限公司</td>
+              <td><span class="down">↓19</span></td>
+            </tr>
+            <tr>
+              <td>87</td>
+              <td>灵石防线<span class="platform-tag wx">微</span></td>
+              <td>塔防</td>
+              <td title="上海宠智信息科技有限公司">上海宠智信息科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>88</td>
+              <td>正中靶心2<span class="platform-tag wx">微</span></td>
+              <td>塔防</td>
+              <td title="北京金海部落文化有限公司">北京金海部落文化有限公司</td>
+              <td><span class="down">↓10</span></td>
+            </tr>
+            <tr>
+              <td>89</td>
+              <td>绝世仙王<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="上海风派网络科技有限公司">上海风派网络科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>90</td>
+              <td>新弹弹堂<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="深圳第七大道科技有限公司">深圳第七大道科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>91</td>
+              <td>彩色消除<span class="platform-tag wx">微</span></td>
+              <td>消除</td>
+              <td title="深圳市掌娱趣科技有限公司">深圳市掌娱趣科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>92</td>
+              <td>我的防线<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="杭州烈酷科技有限公司">杭州烈酷科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>93</td>
+              <td>最强斗王<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广西天牛信息技术有限公司">广西天牛信息技术有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>94</td>
+              <td>王城荣耀<span class="platform-tag wx">微</span></td>
+              <td>MMO</td>
+              <td title="广州琛翊信息科技有限公司">广州琛翊信息科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>95</td>
+              <td>无尽火线<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="奇迹互动（北京）科技有限公司">奇迹互动（北京）科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>96</td>
+              <td>小岛有晴天<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="武汉达友网络科技有限公司">武汉达友网络科技有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>97</td>
+              <td>王者舰队<span class="platform-tag wx">微</span></td>
+              <td>卡牌RPG</td>
+              <td title="北京赫德时代科技有限公司">北京赫德时代科技有限公司</td>
+              <td><span class="down">↓15</span></td>
+            </tr>
+            <tr>
+              <td>98</td>
+              <td>微乐捉鸡麻将<span class="platform-tag wx">微</span></td>
+              <td>棋牌</td>
+              <td title="家乡互动(厦门)网络科技有限公司">家乡互动(厦门)网络科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>99</td>
+              <td>叫我大掌柜<span class="platform-tag wx">微</span></td>
+              <td>模拟经营</td>
+              <td title="海南尚轩网络科技有限公司">海南尚轩网络科技有限公司</td>
+              <td><span class="down">↓18</span></td>
+            </tr>
+            <tr>
+              <td>100</td>
+              <td>俱乐大玩家<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="海南临游科技有限公司">海南临游科技有限公司</td>
+              <td><span class="down">↓12</span></td>
+            </tr>
+        </tbody>
+      </table>
+    </div></div>
+  </div>
+</div>
+<div class="modal" id="modal-dy">
+  <div class="modal-content">
+    <div class="modal-header"><h2>抖音畅销榜 Top100</h2><button class="close-modal" onclick="closeModal('dy')">&times;</button></div>
+    <div class="modal-body">
+    <div class="modal-info">
+      <span>共 <strong>100</strong> 款</span>
+      <span>品类 <strong>13</strong> 个</span>
+      <span>跨平台 <strong>48</strong> 款</span>
+      <span style="color:#e74c3c;">↑上升 <strong>33</strong></span>
+      <span style="color:#2ecc71;">↓下降 <strong>58</strong></span>
+      <span style="color:#e67e22;">新进榜 <strong>4</strong></span>
+    </div>
+    <div class="table-scroll" style="max-height:calc(100vh - 280px);">
+      <table>
+        <thead><tr><th>排名</th><th>游戏名称</th><th>品类</th><th>发行公司</th><th>变化</th></tr></thead>
+        <tbody>
+          
+            <tr>
+              <td><span class="rank-badge rank-1">1</span></td>
+              <td>三国杀<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="杭州游卡网络技术有限公司">杭州游卡网络技术有限公司</td>
+              <td><span class="up">↑67</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge rank-2">2</span></td>
+              <td>造化仙府<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="上海沛炫网络科技有限公司">上海沛炫网络科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-badge rank-3">3</span></td>
+              <td>疯狂水世界<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="益世界网络科技有限公司">益世界网络科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">4</span></td>
+              <td>时尚百货城<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市爱的番茄科技有限公司">深圳市爱的番茄科技有限公司</td>
+              <td><span class="up">↑9</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">5</span></td>
+              <td>镇邪人<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="安徽雷虎网络科技有限公司">安徽雷虎网络科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">6</span></td>
+              <td>向僵尸开炮<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="海南盛昌网络科技有限公司">海南盛昌网络科技有限公司</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">7</span></td>
+              <td>向往的生活<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="深圳市必凡娱乐科技有限公司">深圳市必凡娱乐科技有限公司</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">8</span></td>
+              <td>肥鹅美食街<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="北京豪腾创想科技有限公司">北京豪腾创想科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">9</span></td>
+              <td>浪漫餐厅<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="北京柠檬曲奇科技有限公司">北京柠檬曲奇科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td><span class="rank-top10">10</span></td>
+              <td>梦幻消除战<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="广州喜势网络科技有限公司">广州喜势网络科技有限公司</td>
+              <td><span class="up">↑1</span></td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td>我在古代有座城<span class="platform-tag dy">抖</span></td>
+              <td>模拟经营</td>
+              <td title="安徽盈趣网络科技有限公司">安徽盈趣网络科技有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>12</td>
+              <td>甄嬛传：归来<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="深圳市拾光筑梦文化传媒有限公司">深圳市拾光筑梦文化传媒有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>13</td>
+              <td>灵画师<span class="cross-tag">双</span></td>
+              <td>ARPG</td>
+              <td title="广州光游网络科技有限公司">广州光游网络科技有限公司</td>
+              <td><span class="down">↓10</span></td>
+            </tr>
+            <tr>
+              <td>14</td>
+              <td>四季合合<span class="cross-tag">双</span></td>
+              <td>合成消除</td>
+              <td title="青岛蓝飞互娱科技股份有限公司">青岛蓝飞互娱科技股份有限公司</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>狱国争霸<span class="platform-tag dy">抖</span></td>
+              <td>SLG/策略</td>
+              <td title="北京智诚互娱科技有限公司">北京智诚互娱科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>16</td>
+              <td>三国：冰河时代<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="欢游互动（北京）科技有限公司">欢游互动（北京）科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>17</td>
+              <td>跃动小子<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="柏项网络科技（上海）有限公司">柏项网络科技（上海）有限公司</td>
+              <td><span class="up">↑4</span></td>
+            </tr>
+            <tr>
+              <td>18</td>
+              <td>梦回甄嬛传<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州擎迅网络科技有限公司">广州擎迅网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>19</td>
+              <td>蔚蓝远征<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="广州游伦网络科技有限公司">广州游伦网络科技有限公司</td>
+              <td><span class="up">↑67</span></td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>超能下蛋鸭<span class="platform-tag dy">抖</span></td>
+              <td>放置RPG</td>
+              <td title="世熠网络科技（上海）有限公司">世熠网络科技（上海）有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>21</td>
+              <td>烈焰觉醒<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="杭州悦妙网络科技有限公司">杭州悦妙网络科技有限公司</td>
+              <td><span class="down">↓7</span></td>
+            </tr>
+            <tr>
+              <td>22</td>
+              <td>不服来通关<span class="platform-tag dy">抖</span></td>
+              <td>益智</td>
+              <td title="长沙游品科技有限公司">长沙游品科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>23</td>
+              <td>奔奔王国<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="福州点点松禾科技有限公司">福州点点松禾科技有限公司</td>
+              <td><span class="up">↑9</span></td>
+            </tr>
+            <tr>
+              <td>24</td>
+              <td>英雄大对决<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="重庆煌秀信息技术有限公司">重庆煌秀信息技术有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>25</td>
+              <td>指尖快消<span class="platform-tag dy">抖</span></td>
+              <td>消除</td>
+              <td title="厦门营火科技有限公司">厦门营火科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>26</td>
+              <td>生存33天<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="广州龙畅网络科技有限公司">广州龙畅网络科技有限公司</td>
+              <td><span class="up">↑37</span></td>
+            </tr>
+            <tr>
+              <td>27</td>
+              <td>空格之境<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="江西启游互动科技有限公司">江西启游互动科技有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>28</td>
+              <td>无尽冬日<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="上海青笛科技有限公司">上海青笛科技有限公司</td>
+              <td><span class="up">↑5</span></td>
+            </tr>
+            <tr>
+              <td>29</td>
+              <td>羊了个羊：星球<span class="cross-tag">双</span></td>
+              <td>消除</td>
+              <td title="北京简游科技有限公司天津分公司">北京简游科技有限公司天津分公司</td>
+              <td><span class="up">↑6</span></td>
+            </tr>
+            <tr>
+              <td>30</td>
+              <td>俱乐大玩家<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="海南临游科技有限公司">海南临游科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>31</td>
+              <td>永远的蔚蓝星球<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="广州颂悦信息技术有限公司">广州颂悦信息技术有限公司</td>
+              <td><span class="down">↓11</span></td>
+            </tr>
+            <tr>
+              <td>32</td>
+              <td>我的花园世界<span class="cross-tag">双</span></td>
+              <td>模拟经营</td>
+              <td title="海南途趣科技有限公司">海南途趣科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>33</td>
+              <td>赵云与阿斗<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="北京蜜獾兄弟科技有限公司">北京蜜獾兄弟科技有限公司</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td>34</td>
+              <td>永夜起源<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="海南书慕网络科技有限公司">海南书慕网络科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>35</td>
+              <td>勇者乱斗<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="杭州电梦网络科技有限公司">杭州电梦网络科技有限公司</td>
+              <td><span class="down">↓18</span></td>
+            </tr>
+            <tr>
+              <td>36</td>
+              <td>暴走植物园<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="海南椰路信息科技有限公司">海南椰路信息科技有限公司</td>
+              <td><span class="up">↑7</span></td>
+            </tr>
+            <tr>
+              <td>37</td>
+              <td>多乐升级<span class="platform-tag dy">抖</span></td>
+              <td>棋牌</td>
+              <td title="北京蓝色创想网络科技有限责任公司">北京蓝色创想网络科技有限责任公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>38</td>
+              <td>次神光之觉醒<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="北京雪境科技有限公司">北京雪境科技有限公司</td>
+              <td><span class="down">↓14</span></td>
+            </tr>
+            <tr>
+              <td>39</td>
+              <td>欢乐战三国<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="海南哎呦互娱网络科技有限公司">海南哎呦互娱网络科技有限公司</td>
+              <td><span class="up">↑22</span></td>
+            </tr>
+            <tr>
+              <td>40</td>
+              <td>开心找不停<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="广州池骋网络科技有限公司">广州池骋网络科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>41</td>
+              <td>斗破苍穹：斗帝之路<span class="cross-tag">双</span></td>
+              <td>MMO</td>
+              <td title="安徽雷虎网络科技有限公司">安徽雷虎网络科技有限公司</td>
+              <td><span class="up">↑4</span></td>
+            </tr>
+            <tr>
+              <td>42</td>
+              <td>指尖幻影<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="海南异界科技有限公司">海南异界科技有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>43</td>
+              <td>我的防线<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="杭州烈酷科技有限公司">杭州烈酷科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>44</td>
+              <td>英雄没有闪<span class="cross-tag">双</span></td>
+              <td>ARPG</td>
+              <td title="广州盈心网络科技有限公司">广州盈心网络科技有限公司</td>
+              <td><span class="up">↑9</span></td>
+            </tr>
+            <tr>
+              <td>45</td>
+              <td>吃碰大消除<span class="platform-tag dy">抖</span></td>
+              <td>消除</td>
+              <td title="厦门登游科技有限公司">厦门登游科技有限公司</td>
+              <td><span class="down">↓7</span></td>
+            </tr>
+            <tr>
+              <td>46</td>
+              <td>时光大爆炸<span class="platform-tag dy">抖</span></td>
+              <td>模拟经营</td>
+              <td title="安徽盈趣网络科技有限公司">安徽盈趣网络科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>47</td>
+              <td>阿皮大冒险<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="北京豪腾创想科技有限公司">北京豪腾创想科技有限公司</td>
+              <td><span class="down">↓8</span></td>
+            </tr>
+            <tr>
+              <td>48</td>
+              <td>神器传说<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="深圳市拾光筑梦文化传媒有限公司">深圳市拾光筑梦文化传媒有限公司</td>
+              <td><span class="down">↓25</span></td>
+            </tr>
+            <tr>
+              <td>49</td>
+              <td>下方了<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="深圳飞鱼星空科技有限公司">深圳飞鱼星空科技有限公司</td>
+              <td><span class="down">↓7</span></td>
+            </tr>
+            <tr>
+              <td>50</td>
+              <td>手机反恐特别行动<span class="platform-tag dy">抖</span></td>
+              <td>射击</td>
+              <td title="成都疾风劲趣科技有限公司">成都疾风劲趣科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>51</td>
+              <td>真消不过你<span class="platform-tag dy">抖</span></td>
+              <td>益智</td>
+              <td title="广州小贝科技有限公司">广州小贝科技有限公司</td>
+              <td><span class="up">↑13</span></td>
+            </tr>
+            <tr>
+              <td>52</td>
+              <td>悟空别走<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="湖南中昱智云物联科技有限公司">湖南中昱智云物联科技有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>53</td>
+              <td>保卫向日葵<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="深圳市一起梦游科技有限公司">深圳市一起梦游科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>54</td>
+              <td>向末日开炮<span class="cross-tag">双</span></td>
+              <td>SLG/策略</td>
+              <td title="海南游椰科技有限公司">海南游椰科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>55</td>
+              <td>王者征途<span class="cross-tag">双</span></td>
+              <td>MMO</td>
+              <td title="上海巨人统平网络科技有限公司">上海巨人统平网络科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>56</td>
+              <td>武侠大明星<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="海南临游科技有限公司">海南临游科技有限公司</td>
+              <td><span class="down">↓9</span></td>
+            </tr>
+            <tr>
+              <td>57</td>
+              <td>就你眼神好<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="北京起跃文化有限公司">北京起跃文化有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>58</td>
+              <td>占城大师<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="武汉多趣信息技术有限公司">武汉多趣信息技术有限公司</td>
+              <td><span class="down">↓8</span></td>
+            </tr>
+            <tr>
+              <td>59</td>
+              <td>工匠小能手<span class="cross-tag">双</span></td>
+              <td>益智</td>
+              <td title="深圳市统掌科技有限公司">深圳市统掌科技有限公司</td>
+              <td><span class="down">↓13</span></td>
+            </tr>
+            <tr>
+              <td>60</td>
+              <td>妖怪金手指<span class="platform-tag dy">抖</span></td>
+              <td>卡牌RPG</td>
+              <td title="霍尔果斯天翔信息技术有限公司">霍尔果斯天翔信息技术有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+            <tr>
+              <td>61</td>
+              <td>抓大鹅<span class="platform-tag dy">抖</span></td>
+              <td>消除</td>
+              <td title="青岛蓝飞互娱科技股份有限公司">青岛蓝飞互娱科技股份有限公司</td>
+              <td><span class="up">↑6</span></td>
+            </tr>
+            <tr>
+              <td>62</td>
+              <td>最强斗王<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广西天牛信息技术有限公司">广西天牛信息技术有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>63</td>
+              <td>幻想仙灵<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="广州熠游网络科技有限公司">广州熠游网络科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>64</td>
+              <td>家园防御战<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="长沙市创艺工场数码技术有限公司">长沙市创艺工场数码技术有限公司</td>
+              <td><span class="down">↓34</span></td>
+            </tr>
+            <tr>
+              <td>65</td>
+              <td>天命行者<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州大蓝网络科技有限公司">广州大蓝网络科技有限公司</td>
+              <td><span class="up">↑6</span></td>
+            </tr>
+            <tr>
+              <td>66</td>
+              <td>这关难不难<span class="platform-tag dy">抖</span></td>
+              <td>益智</td>
+              <td title="海南麦豆信息科技有限公司">海南麦豆信息科技有限公司</td>
+              <td><span class="up">↑12</span></td>
+            </tr>
+            <tr>
+              <td>67</td>
+              <td>看谁先上车<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="长沙四五互娱网络科技有限公司">长沙四五互娱网络科技有限公司</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td>68</td>
+              <td>掼蛋<span class="cross-tag">双</span></td>
+              <td>棋牌</td>
+              <td title="杭州边锋网络技术有限公司">杭州边锋网络技术有限公司</td>
+              <td><span class="up">↑2</span></td>
+            </tr>
+            <tr>
+              <td>69</td>
+              <td>佣兵小镇<span class="cross-tag">双</span></td>
+              <td>卡牌RPG</td>
+              <td title="成都爱奇艺影视文化有限公司">成都爱奇艺影视文化有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>70</td>
+              <td>指尖王国<span class="platform-tag dy">抖</span></td>
+              <td>SLG/策略</td>
+              <td title="深圳市掌娱趣科技有限公司">深圳市掌娱趣科技有限公司</td>
+              <td><span class="down">↓11</span></td>
+            </tr>
+            <tr>
+              <td>71</td>
+              <td>斗罗大陆：传承<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="广州盈心网络科技有限公司">广州盈心网络科技有限公司</td>
+              <td><span class="down">↓15</span></td>
+            </tr>
+            <tr>
+              <td>72</td>
+              <td>杜拉拉升职记<span class="platform-tag dy">抖</span></td>
+              <td>模拟经营</td>
+              <td title="苏州沁游网络科技有限公司">苏州沁游网络科技有限公司</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td>73</td>
+              <td>三界降妖录<span class="platform-tag dy">抖</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州联动网络科技有限公司">广州联动网络科技有限公司</td>
+              <td><span class="down">↓8</span></td>
+            </tr>
+            <tr>
+              <td>74</td>
+              <td>董小姐的十段恋爱<span class="platform-tag dy">抖</span></td>
+              <td>益智</td>
+              <td title="海南顺福科技有限公司">海南顺福科技有限公司</td>
+              <td><span class="up">↑17</span></td>
+            </tr>
+            <tr>
+              <td>75</td>
+              <td>大话西游：归来<span class="platform-tag dy">抖</span></td>
+              <td>放置RPG</td>
+              <td title="杭州网易雷火科技有限公司">杭州网易雷火科技有限公司</td>
+              <td><span class="down">↓9</span></td>
+            </tr>
+            <tr>
+              <td>76</td>
+              <td>勇者突围<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="广州轻游信息科技有限公司">广州轻游信息科技有限公司</td>
+              <td><span class="up">↑20</span></td>
+            </tr>
+            <tr>
+              <td>77</td>
+              <td>青云诀之伏魔<span class="cross-tag">双</span></td>
+              <td>MMO</td>
+              <td title="海南青时信息技术有限公司">海南青时信息技术有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>78</td>
+              <td>遗弃之地<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="北京智诚互娱科技有限公司">北京智诚互娱科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>79</td>
+              <td>再闯这一关<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="广州小贝科技有限公司">广州小贝科技有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>80</td>
+              <td>道友来挖宝<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="深圳雷霆信息技术有限公司">深圳雷霆信息技术有限公司</td>
+              <td><span class="down">↓18</span></td>
+            </tr>
+            <tr>
+              <td>81</td>
+              <td>兽化三国<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="厦门游力信息科技有限公司">厦门游力信息科技有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>82</td>
+              <td>心跳陷落<span class="platform-tag dy">抖</span></td>
+              <td>卡牌RPG</td>
+              <td title="苏州沁游网络科技有限公司天璇分公司">苏州沁游网络科技有限公司天璇分公司</td>
+              <td><span class="up">↑6</span></td>
+            </tr>
+            <tr>
+              <td>83</td>
+              <td>战影破穹<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="杭州悦忻网络科技有限公司">杭州悦忻网络科技有限公司</td>
+              <td><span class="down">↓10</span></td>
+            </tr>
+            <tr>
+              <td>84</td>
+              <td>三国大冒险<span class="platform-tag dy">抖</span></td>
+              <td>卡牌RPG</td>
+              <td title="广州天纵信息技术有限公司">广州天纵信息技术有限公司</td>
+              <td><span class="down">↓10</span></td>
+            </tr>
+            <tr>
+              <td>85</td>
+              <td>小人上车<span class="platform-tag dy">抖</span></td>
+              <td>消除</td>
+              <td title="长沙指色科技有限公司">长沙指色科技有限公司</td>
+              <td><span class="down">↓8</span></td>
+            </tr>
+            <tr>
+              <td>86</td>
+              <td>忍者冒险团<span class="platform-tag dy">抖</span></td>
+              <td>卡牌RPG</td>
+              <td title="海口见多识广科技有限公司">海口见多识广科技有限公司</td>
+              <td><span class="down">↓3</span></td>
+            </tr>
+            <tr>
+              <td>87</td>
+              <td>黎明特攻<span class="platform-tag dy">抖</span></td>
+              <td>SLG/策略</td>
+              <td title="海南悦神网络科技有限公司">海南悦神网络科技有限公司</td>
+              <td><span class="up">↑6</span></td>
+            </tr>
+            <tr>
+              <td>88</td>
+              <td>战将传说<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="杭州悦昭网络科技有限公司">杭州悦昭网络科技有限公司</td>
+              <td><span class="down">↓12</span></td>
+            </tr>
+            <tr>
+              <td>89</td>
+              <td>传奇之业<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="杭州悦昭网络科技有限公司">杭州悦昭网络科技有限公司</td>
+              <td><span class="down">↓7</span></td>
+            </tr>
+            <tr>
+              <td>90</td>
+              <td>斗阵序列<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="成都游徕科技有限公司">成都游徕科技有限公司</td>
+              <td><span class="down">↓6</span></td>
+            </tr>
+            <tr>
+              <td>91</td>
+              <td>一路狂飙<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="世熠网络科技（上海）有限公司">世熠网络科技（上海）有限公司</td>
+              <td><span class="up">↑8</span></td>
+            </tr>
+            <tr>
+              <td>92</td>
+              <td>塔塔冒险队<span class="cross-tag">双</span></td>
+              <td>塔防</td>
+              <td title="上海莉莉丝计算机技术有限公司">上海莉莉丝计算机技术有限公司</td>
+              <td><span class="stable">─ 稳定</span></td>
+            </tr>
+            <tr>
+              <td>93</td>
+              <td>百炼英雄<span class="cross-tag">双</span></td>
+              <td>ARPG</td>
+              <td title="深圳市九九互动科技有限公司">深圳市九九互动科技有限公司</td>
+              <td><span class="down">↓4</span></td>
+            </tr>
+            <tr>
+              <td>94</td>
+              <td>我要当城主<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="广西天牛信息技术有限公司">广西天牛信息技术有限公司</td>
+              <td><span class="new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>95</td>
+              <td>梦仙灵<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="广州信跃网络技术有限公司">广州信跃网络技术有限公司</td>
+              <td><span class="down">↓14</span></td>
+            </tr>
+            <tr>
+              <td>96</td>
+              <td>梦幻西游网页版<span class="cross-tag">双</span></td>
+              <td>放置RPG</td>
+              <td title="广州网易计算机系统有限公司">广州网易计算机系统有限公司</td>
+              <td><span class="down">↓1</span></td>
+            </tr>
+            <tr>
+              <td>97</td>
+              <td>奇遇小队<span class="platform-tag dy">抖</span></td>
+              <td>塔防</td>
+              <td title="福州市仓山区零六零六网络科技有限公司">福州市仓山区零六零六网络科技有限公司</td>
+              <td><span class="up">↑3</span></td>
+            </tr>
+            <tr>
+              <td>98</td>
+              <td>战龙之怒<span class="platform-tag dy">抖</span></td>
+              <td>ARPG</td>
+              <td title="杭州悦玩互娱网络科技有限公司">杭州悦玩互娱网络科技有限公司</td>
+              <td><span class="down">↓8</span></td>
+            </tr>
+            <tr>
+              <td>99</td>
+              <td>救救我鸭<span class="platform-tag dy">抖</span></td>
+              <td>益智</td>
+              <td title="北京起跃文化有限公司">北京起跃文化有限公司</td>
+              <td><span class="down">↓5</span></td>
+            </tr>
+            <tr>
+              <td>100</td>
+              <td>这局有点秀<span class="platform-tag dy">抖</span></td>
+              <td>其他</td>
+              <td title="广州池骋网络科技有限公司">广州池骋网络科技有限公司</td>
+              <td><span class="down">↓2</span></td>
+            </tr>
+        </tbody>
+      </table>
+    </div></div>
+  </div>
+</div>
+
+<!-- ====== 四、本周大幅上升游戏（≥10位） ====== -->
+<div class="section">
+  <h2>&#9733; 四、本周大幅上升游戏（≥10位）</h2>
+  <div class="table-scroll">
+  
+    <table class="data-table movers-table">
+      <thead><tr><th>游戏</th><th>平台</th><th>品类</th><th>上升</th><th>公司</th><th>看点</th></thead>
+      <tbody>
+        
+          <tr>
+            <td>三国杀</td>
+            <td>抖音</td>
+            <td>卡牌RPG</td>
+            <td><span class="up">↑67</span></td>
+            <td class="company">杭州游卡网络技术有限公司</td>
+            <td>卡牌RPG（杭州游卡），微信 #2（单日 <b>↑59</b>、<b>周环比 +88</b>，90→2）／抖音 #1（↑67、周 +67）——<b>12/05 年终福利季驱动的双端登顶</b>，两端同为杭州游卡</td>
+          </tr>
+          <tr>
+            <td>蔚蓝远征</td>
+            <td>抖音</td>
+            <td>塔防</td>
+            <td><span class="up">↑67</span></td>
+            <td class="company">广州游伦网络科技有限公司</td>
+            <td>塔防（广州游伦），抖音 #19（单日 <b>↑67</b>、<b>周环比 +68</b>，87→19）——<b>12/01 新游，单日上量与周线几乎重合</b>，微信未上榜</td>
+          </tr>
+          <tr>
+            <td>三国杀</td>
+            <td>微信</td>
+            <td>卡牌RPG</td>
+            <td><span class="up">↑59</span></td>
+            <td class="company">杭州游卡网络技术有限公司</td>
+            <td>卡牌RPG（杭州游卡），微信 #2（单日 <b>↑59</b>、<b>周环比 +88</b>，90→2）／抖音 #1（↑67、周 +67）——<b>12/05 年终福利季驱动的双端登顶</b>，两端同为杭州游卡</td>
+          </tr>
+          <tr>
+            <td>生存33天</td>
+            <td>抖音</td>
+            <td>SLG/策略</td>
+            <td><span class="up">↑37</span></td>
+            <td class="company">广州龙畅网络科技有限公司</td>
+            <td>SLG/策略（广州龙畅），抖音 #26（单日 ↑37、<b>周环比 +14</b>，40→26）／微信 98→69（+29）——<b>两端同向，日幅大于周幅</b></td>
+          </tr>
+          <tr>
+            <td>天境传说</td>
+            <td>微信</td>
+            <td>卡牌RPG</td>
+            <td><span class="up">↑26</span></td>
+            <td class="company">海南狐影网络科技有限公司</td>
+            <td>卡牌RPG（海南狐影），微信 #67（单日 ↑26、<b>周环比 +10</b>，77→67）——日／周同向，刚进中腰部</td>
+          </tr>
+          <tr>
+            <td>欢乐战三国</td>
+            <td>抖音</td>
+            <td>卡牌RPG</td>
+            <td><span class="up">↑22</span></td>
+            <td class="company">海南哎呦互娱网络科技有限公司</td>
+            <td>卡牌RPG（抖音端海南哎呦），抖音 #39（单日 <b>↑22</b>、<b>周环比 −23</b>，16→39）／微信 16→37（−21）——<b>典型日涨周跌</b>，两端周线同向下行</td>
+          </tr>
+          <tr>
+            <td>勇者突围</td>
+            <td>抖音</td>
+            <td>ARPG</td>
+            <td><span class="up">↑20</span></td>
+            <td class="company">广州轻游信息科技有限公司</td>
+            <td>ARPG（广州轻游），抖音 #76（单日 ↑20、<b>周环比 +12</b>，88→76）——日／周同向，平台描述 DAU 增长迅猛</td>
+          </tr>
+          <tr>
+            <td>四季合合</td>
+            <td>微信</td>
+            <td>合成消除</td>
+            <td><span class="up">↑19</span></td>
+            <td class="company">青岛蓝飞互娱科技股份有限公司</td>
+            <td>合成消除（青岛蓝飞），微信 #29（单日 ↑19、周环比 0）——日内回抽回到原位，周线未动</td>
+          </tr>
+          <tr>
+            <td>指尖无双</td>
+            <td>微信</td>
+            <td>卡牌RPG</td>
+            <td><span class="up">↑18</span></td>
+            <td class="company">福州蓝琥珀网络科技有限公司</td>
+            <td>卡牌RPG（福州蓝琥珀），微信 #51（单日 ↑18、周环比 0）——日内回抽回到原位，周线未动</td>
+          </tr>
+          <tr>
+            <td>城主别慌张</td>
+            <td>微信</td>
+            <td>ARPG</td>
+            <td><span class="up">↑18</span></td>
+            <td class="company">广州冠游信息科技有限公司</td>
+            <td>ARPG（广州冠游），微信 #68（单日 ↑18、<b>周环比 +14</b>，82→68）——日／周同向，卡在腰部中段</td>
+          </tr>
+          <tr>
+            <td>董小姐的十段恋爱</td>
+            <td>抖音</td>
+            <td>益智</td>
+            <td><span class="up">↑17</span></td>
+            <td class="company">海南顺福科技有限公司</td>
+            <td>益智（海南顺福），抖音 #74（单日 ↑17、本周新面孔无周环比基准）——找茬类产品，新进百强</td>
+          </tr>
+          <tr>
+            <td>羊了个羊：星球</td>
+            <td>微信</td>
+            <td>消除</td>
+            <td><span class="up">↑14</span></td>
+            <td class="company">北京简游科技有限公司</td>
+            <td>消除（北京简游），微信 #84（单日 ↑14、本周新面孔无周环比基准）——新进百强，仍在榜尾区</td>
+          </tr>
+          <tr>
+            <td>真消不过你</td>
+            <td>抖音</td>
+            <td>益智</td>
+            <td><span class="up">↑13</span></td>
+            <td class="company">广州小贝科技有限公司</td>
+            <td>益智（广州小贝），抖音 #51（单日 ↑13、<b>周环比 +23</b>，74→51）——日／周同向，周线幅度更大</td>
+          </tr>
+          <tr>
+            <td>这关难不难</td>
+            <td>抖音</td>
+            <td>益智</td>
+            <td><span class="up">↑12</span></td>
+            <td class="company">海南麦豆信息科技有限公司</td>
+            <td>益智（海南麦豆），抖音 #66（单日 ↑12、本周新面孔无周环比基准）——解压休闲新品，新进百强</td>
+          </tr>
+          <tr>
+            <td>时尚百货城</td>
+            <td>微信</td>
+            <td>模拟经营</td>
+            <td><span class="up">↑10</span></td>
+            <td class="company">深圳市爱的番茄科技有限公司</td>
+            <td>模拟经营（深圳爱的番茄），微信 #52（单日 ↑10、周环比 +4）／抖音 #4（↑9、周 +5）——<b>两端同向，抖音端已进 Top5</b></td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="insight-box">
+    <strong>结论：</strong>本期<b>双端「变化」列均正常生成</b>（口径：<b>较昨日</b>，不是周环比）：微信 <b>↑23／↓59／稳定 9／新进榜 8／霸榜 1</b>，抖音 <b>↑33／↓58／稳定 5／新进榜 4</b>；波动 ≥10 位的 <b>微信升 7／降 6、抖音升 8／降 14</b>——<span class="hl">两端都是下降端更重</span>，抖音尤甚。<br>
+    <b>★ 升幅端</b>：微信《三国杀》<b>↑59（#2）</b>、《天境传说》↑26（#67）、《四季合合》↑19（#29）、《指尖无双》↑18（#51）；抖音《三国杀》<b>↑67（#1）</b>、《蔚蓝远征》<b>↑67（#19）</b>、《生存33天》↑37（#26）、《欢乐战三国》↑22（#39）。<b>三国杀两端单日升幅就是周线升幅</b>（微信 +88／抖音 +67），属事件驱动的真实上量。<br>
+    <b>★ 口径区分</b>：平台「新进榜」标签微信 <b>8 款</b>、抖音 <b>4 款</b>；按两期名单逐款比对，<b>本周实际新出现在 Top100 的是微信 16 款、抖音 11 款</b>。<span class="hl">不可把「新进榜 8 款」说成「本周新增 8 款」</span>。<br>
+    <b>★ 周环比补充（本报告自算，与单日不可混用）</b>：微信 <b>11 升／17 降</b>——升幅前列三国杀 +88（90→2）、生存33天 +29（98→69）、佣兵小镇 +26（49→23）；抖音 <b>13 升／21 降</b>——蔚蓝远征 +68（87→19）、三国杀 +67（68→1）、我的防线 +48（91→43）。<span class="hl">日／周反向的两款</span>：《欢乐战三国》抖音日 ↑22、周 −23（16→39），《我的花园世界》抖音日 ↑10、周 −25（7→32）——都是当天回抽没改整周下行。
+  </div>
+</div>
+
+<!-- ====== 四B、本周大幅下降游戏（≤-10位） ====== -->
+<div class="section">
+  <h2>&#9733; 四B、本周大幅下降游戏（≤-10位）</h2>
+  <div class="table-scroll">
+  
+    <table class="data-table movers-table">
+      <thead><tr><th>游戏</th><th>平台</th><th>品类</th><th>下降</th><th>公司</th><th>看点</th></thead>
+      <tbody>
+        
+          <tr>
+            <td>家园防御战</td>
+            <td>抖音</td>
+            <td>塔防</td>
+            <td><span class="down">↓34</span></td>
+            <td class="company">长沙市创艺工场数码技术有限公司</td>
+            <td>塔防（长沙创艺工场），抖音 #64（单日 <b>↓34</b>、<b>周环比 +33</b>，97→64）——<b>本期最极端的日跌周涨</b></td>
+          </tr>
+          <tr>
+            <td>神器传说</td>
+            <td>抖音</td>
+            <td>放置RPG</td>
+            <td><span class="down">↓25</span></td>
+            <td class="company">深圳市拾光筑梦文化传媒有限公司</td>
+            <td>放置RPG（深圳拾光筑梦），抖音 #48（单日 ↓25、周环比 −2）——周线基本持平，近两日集中回吐</td>
+          </tr>
+          <tr>
+            <td>英雄杀</td>
+            <td>微信</td>
+            <td>卡牌RPG</td>
+            <td><span class="down">↓19</span></td>
+            <td class="company">深圳市腾讯计算机系统有限公司</td>
+            <td>卡牌RPG（腾讯），微信 #86（单日 ↓19、<b>周环比 −34</b>，52→86）——<b>本期微信端最大周跌幅之一</b>，日／周同向回落</td>
+          </tr>
+          <tr>
+            <td>叫我大掌柜</td>
+            <td>微信</td>
+            <td>模拟经营</td>
+            <td><span class="down">↓18</span></td>
+            <td class="company">海南尚轩网络科技有限公司</td>
+            <td>模拟经营（海南尚轩），微信 #99（单日 ↓18、<b>周环比 −19</b>，80→99）——日／周同向，逼近榜尾</td>
+          </tr>
+          <tr>
+            <td>勇者乱斗</td>
+            <td>抖音</td>
+            <td>益智</td>
+            <td><span class="down">↓18</span></td>
+            <td class="company">杭州电梦网络科技有限公司</td>
+            <td>益智（杭州电梦），抖音 #35（单日 ↓18、周环比 +1）——日跌周平，单日回落未改周线</td>
+          </tr>
+          <tr>
+            <td>道友来挖宝</td>
+            <td>抖音</td>
+            <td>放置RPG</td>
+            <td><span class="down">↓18</span></td>
+            <td class="company">深圳雷霆信息技术有限公司</td>
+            <td>放置RPG（深圳雷霆），抖音 #80（单日 ↓18、<b>周环比 −15</b>，65→80）——日／周同向回落</td>
+          </tr>
+          <tr>
+            <td>王者舰队</td>
+            <td>微信</td>
+            <td>卡牌RPG</td>
+            <td><span class="down">↓15</span></td>
+            <td class="company">北京赫德时代科技有限公司</td>
+            <td>卡牌RPG（北京赫德），微信 #97（单日 ↓15、周环比 −2）——周线基本持平，近两日集中回落</td>
+          </tr>
+          <tr>
+            <td>斗罗大陆：传承</td>
+            <td>抖音</td>
+            <td>ARPG</td>
+            <td><span class="down">↓15</span></td>
+            <td class="company">广州盈心网络科技有限公司</td>
+            <td>放置RPG（广州盈心），抖音 #71（单日 ↓15、<b>周环比 −11</b>，60→71）——日／周同向回落</td>
+          </tr>
+          <tr>
+            <td>次神光之觉醒</td>
+            <td>抖音</td>
+            <td>放置RPG</td>
+            <td><span class="down">↓14</span></td>
+            <td class="company">北京雪境科技有限公司</td>
+            <td>卡牌RPG（北京雪境），抖音 #38（单日 ↓14、<b>周环比 −18</b>，20→38）／微信 41→60（−19）——<b>两端同向回落</b></td>
+          </tr>
+          <tr>
+            <td>梦仙灵</td>
+            <td>抖音</td>
+            <td>ARPG</td>
+            <td><span class="down">↓14</span></td>
+            <td class="company">广州信跃网络技术有限公司</td>
+            <td>ARPG（广州信跃），抖音 #95（单日 ↓14、<b>周环比 −15</b>，80→95）——日／周同向，逼近榜尾</td>
+          </tr>
+          <tr>
+            <td>QQ经典农场</td>
+            <td>微信</td>
+            <td>模拟经营</td>
+            <td><span class="down">↓13</span></td>
+            <td class="company">深圳市腾讯计算机系统有限公司</td>
+            <td>模拟经营（腾讯），微信 #56（单日 ↓13、周环比 −6）——日跌快于周线，仍在腰部</td>
+          </tr>
+          <tr>
+            <td>工匠小能手</td>
+            <td>抖音</td>
+            <td>益智</td>
+            <td><span class="down">↓13</span></td>
+            <td class="company">深圳市统掌科技有限公司</td>
+            <td>模拟经营（深圳统掌），抖音 #59（单日 ↓13、周环比 +5）——<b>日跌周涨</b>，周线仍上行</td>
+          </tr>
+          <tr>
+            <td>俱乐大玩家</td>
+            <td>微信</td>
+            <td>益智</td>
+            <td><span class="down">↓12</span></td>
+            <td class="company">海南临游科技有限公司</td>
+            <td>益智（海南临游），微信 #100（单日 ↓12、本周新面孔无周环比基准）——新进百强即到榜尾</td>
+          </tr>
+          <tr>
+            <td>战将传说</td>
+            <td>抖音</td>
+            <td>其他</td>
+            <td><span class="down">↓12</span></td>
+            <td class="company">杭州悦昭网络科技有限公司</td>
+            <td>ARPG（杭州悦昭），抖音 #88（单日 ↓12、本周新面孔无周环比基准）——新进百强即回落</td>
+          </tr>
+          <tr>
+            <td>永远的蔚蓝星球</td>
+            <td>抖音</td>
+            <td>塔防</td>
+            <td><span class="down">↓11</span></td>
+            <td class="company">广州颂悦信息技术有限公司</td>
+            <td>塔防（广州颂悦），抖音 #31（单日 ↓11、周环比 +6，37→31）——<b>日跌周涨</b>，周线仍在上行</td>
+          </tr>
+          <tr>
+            <td>指尖王国</td>
+            <td>抖音</td>
+            <td>SLG/策略</td>
+            <td><span class="down">↓11</span></td>
+            <td class="company">深圳市掌娱趣科技有限公司</td>
+            <td>SLG/策略（深圳掌娱趣），抖音 #70（单日 ↓11、<b>周环比 −18</b>，52→70）——日／周同向回落</td>
+          </tr>
+          <tr>
+            <td>正中靶心2</td>
+            <td>微信</td>
+            <td>塔防</td>
+            <td><span class="down">↓10</span></td>
+            <td class="company">北京金海部落文化有限公司</td>
+            <td>塔防（北京金海部落），微信 #88（单日 ↓10、<b>周环比 −26</b>，62→88）——日／周同向，已到榜尾</td>
+          </tr>
+          <tr>
+            <td>灵画师</td>
+            <td>抖音</td>
+            <td>ARPG</td>
+            <td><span class="down">↓10</span></td>
+            <td class="company">广州光游网络科技有限公司</td>
+            <td>ARPG（广州光游），抖音 #13（单日 ↓10、<b>周环比 −11</b>，2→13）／微信 3→15（−12）——<b>双端同步回落，跌幅几乎相等</b></td>
+          </tr>
+          <tr>
+            <td>战影破穹</td>
+            <td>抖音</td>
+            <td>其他</td>
+            <td><span class="down">↓10</span></td>
+            <td class="company">杭州悦忻网络科技有限公司</td>
+            <td>ARPG（杭州悦忻），抖音 #83（单日 ↓10、周环比 0）——周线持平，近两日回落</td>
+          </tr>
+          <tr>
+            <td>三国大冒险</td>
+            <td>抖音</td>
+            <td>卡牌RPG</td>
+            <td><span class="down">↓10</span></td>
+            <td class="company">广州天纵信息技术有限公司</td>
+            <td>卡牌RPG（广州天纵），抖音 #84（单日 ↓10、<b>周环比 −15</b>，69→84）——日／周同向</td>
+          </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="insight-box" style="background:#fef2f2;border-left-color:#dc2626;">
+    <strong>结论：</strong>本期下降取同一口径（<b>较昨日</b>，|位移| ≥10）：<b>微信 6 款／抖音 14 款</b>。微信领跌 <span class="hl">《英雄杀》↓19（#86，周 −34）</span>、《叫我大掌柜》↓18（#99）、《王者舰队》↓15（#97）、《QQ经典农场》↓13（#56）；抖音领跌 <span class="hl">《家园防御战》↓34（#64，周 +33）</span>、《神器传说》↓25（#48）、《勇者乱斗》↓18（#35）、《道友来挖宝》↓18（#80）。<br>
+    <b>★ 周环比补充（更能看出真实动能）</b>：<span class="hl">《心跳陷落》抖音 28→82（−54）、《黎明特攻》33→87（−54）、《杜拉拉升职记》21→72（−51）</span>是抖音端最大三处退潮；其后《我的花园世界》7→32（−25）、《欢乐战三国》16→39（−23）；微信端《英雄杀》52→86（−34）、《镇魂街：破晓》12→41（−29）、《三国志幻想大陆》47→73（−26）。<br>
+    <b>★ 两种反向读数必须分清</b>：《家园防御战》抖音日 ↓34 但周 +33（97→64），是<b>日跌周涨</b>；《欢乐战三国》抖音日 ↑22 但周 −23（16→39），是<b>日涨周跌</b>。两者只差一个观察窗口，结论相反。<br>
+    <b>★ 新进榜口径</b>：微信"新进榜（较昨日）"8 款、抖音 4 款；本周新面孔（vs 12/04）分别 16 款、11 款。微信新面孔最高 <b>#6《我要去修行》</b>、#8《咸鱼之王》，抖音新面孔最高仅 #53《保卫向日葵》，头部零席。
+  </div>
+</div>
+
+<!-- ====== 五、平台政策与市场动态 ====== -->
+<div class="section">
+  <h2>&#9733; 五、平台政策与市场动态</h2>
+
+  <div class="policy-box wx" style="border-left-color:#1e3a8a;">
+    <h4 style="margin:0 0 4px;font-size:15px;color:#1e3a8a;">微信小游戏平台</h4>
+    <div style="margin:14px 0 4px;">
+      <span style="display:inline-block;padding:1px 8px;border-radius:3px;background:#e3f2fd;color:#0d47a1;border:1px solid #90caf9;font-size:11px;font-weight:700;margin-right:8px;">本期新增 · 12/09</span>
+      <span style="font-weight:700;font-size:14px;color:#212121;">「微信小游戏开发者助手」Skill 上线，打通创作到上线全链路</span>
+    </div>
+    <div style="font-size:13px;line-height:1.95;color:#37474f;">
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">生效</b>2026-12-09 官方公众号发布，产品文档已上线</div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">变化</b>自然语言完成创作→预览→试玩→反馈迭代→上线→长线运营；本地预览、真机预览、开发版上传、国内提审与出海本地化/接口扫描均在工具内；备案、资质审核与版本提审可并行推进</div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">范围</b>支持 VS Code 系列 IDE、WorkBuddy 与通用 Skill（如 Claude Code、Cursor）；项目需含 game.json 与 game.js</div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">影响</b>不改变分成与结算口径；影响的是开发到上线的周转时间与上架供给量</div>
+    </div>
+    <div style="font-size:11px;color:#78909c;margin-top:6px;">来源：<a href="https://mp.weixin.qq.com/s?__biz=MzU0ODg0NDM4NA==&mid=2247497128&idx=1&sn=2b2ddb8b2c5dcbf0432c2e1e2c5d1a10" target="_blank">微信官方公众号「做个小游戏」· Skill 已就绪（2026-12-09）</a>／<a href="https://gamemp.weixin.qq.com/doc/minigame-helper/guide/install.html" target="_blank">小游戏开发者助手 · 官方产品文档</a></div>
+  </div>
+
+  <div class="policy-box dy" style="border-left-color:#f59e0b;">
+    <h4 style="margin:0 0 4px;font-size:15px;color:#e65100;">抖音小游戏平台</h4>
+    <div style="margin:14px 0 4px;">
+      <span style="display:inline-block;padding:1px 8px;border-radius:3px;background:#fff3e0;color:#e65100;border:1px solid #ffcc80;font-size:11px;font-weight:700;margin-right:8px;">暂无新增 · 在行</span>
+      <span style="font-weight:700;font-size:14px;color:#212121;">任务金 12/31 到期，剩 20 天</span>
+    </div>
+    <div style="font-size:13px;line-height:1.95;color:#37474f;">
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">状态</b>官方规则页本周无修订，施行期仍为<b>2026-11-01 至 2026-12-31</b></div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">条款</b>发行人／一口价：广告收入补 <b>20%</b>、符合减免版条件的内购结算基数补 <b>10%</b>；投广场景 IAA <b>5%</b>／IAP <b>5%</b></div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">门槛</b>投广档需上一半月周期发行人＋一口价广告与内购（分成前）总收入 <b>≥1 万元</b></div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">影响</b>12 月是政策最后一个完整月，投放排期与对账需在 12/31 前收口</div>
+    </div>
+    <div style="font-size:11px;color:#78909c;margin-top:6px;">来源：<a href="https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-task-reward-rules" target="_blank">抖音开放平台 · 小游戏任务金限时激励活动规则</a></div>
+  </div>
+
+  <div class="policy-box" style="border-left-color:#4CAF50;">
+    <h4 style="margin:0 0 4px;font-size:15px;color:#2e7d32;">版号批次（暂无新版号）</h4>
+    <div style="margin:14px 0 4px;">
+      <span style="display:inline-block;padding:1px 8px;border-radius:3px;background:#e8f5e9;color:#1b5e20;border:1px solid #a5d6a7;font-size:11px;font-weight:700;margin-right:8px;">暂无 · 12 月批次未发布</span>
+      <span style="font-weight:700;font-size:14px;color:#212121;">本期无新增审批信息</span>
+    </div>
+    <div style="font-size:13px;line-height:1.95;color:#37474f;">
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">节点</b>11 月批次于 11/30 公布，本周官方渠道未见 12 月批次</div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">影响</b>12 月新品仍按已获批版号排期，无新增号源可用</div>
+    </div>
+    <div style="font-size:11px;color:#78909c;margin-top:6px;">来源：<a href="https://www.nppa.gov.cn/bsfw/jggs/yxspjg/gcwlyxspxx/" target="_blank">国家新闻出版署 · 游戏审批结果</a></div>
+  </div>
+
+  <div class="policy-box" style="border-left-color:#dc2626;">
+    <h4 style="margin:0 0 4px;font-size:15px;color:#b71c1c;">到期日历</h4>
+    <div style="margin:14px 0 4px;">
+      <span style="display:inline-block;padding:1px 8px;border-radius:3px;background:#ffebee;color:#b71c1c;border:1px solid #ef9a9a;font-size:11px;font-weight:700;margin-right:8px;">时间节点 · 12/31</span>
+      <span style="font-weight:700;font-size:14px;color:#212121;">三项激励同在 12 月 31 日截止，剩 20 天</span>
+    </div>
+    <div style="font-size:13px;line-height:1.95;color:#37474f;">
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">抖音</b><b>小游戏任务金</b>：2026-11-01 至 <b>12-31</b></div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">微信①</b><b>PC 激励</b>：2026 年度政策，统计期至 <b>12-31</b>；PC 内购净流水的 <b>10%</b> 配置为广告金额度</div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">微信②</b><b>iOS 限时激励</b>：MAPP 计划内苹果内购流水，技术服务费限时减免，约 <b>88%</b>（以苹果结算为准），截止 <b>12-31</b></div>
+      <div><b style="display:inline-block;width:66px;color:#546e7a;">影响</b>12 月的投放消耗同时影响三笔额度的结算与考核；PC 激励按月考核，月度直投不能停</div>
+    </div>
+    <div style="font-size:11px;color:#78909c;margin-top:6px;">来源：<a href="https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html" target="_blank">微信小游戏虚拟支付激励政策</a>／<a href="https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-task-reward-rules" target="_blank">抖音开放平台 · 任务金规则</a></div>
+  </div>
+
+</div>
+
+<!-- ====== 六、本周趋势观察 ====== -->
+<div class="section">
+  <h2>&#9733; 六、本周趋势观察</h2>
+  <ol class="trend-list">
+    <li><strong>老 IP 的内容事件，比新游更能快速改变双端头部。</strong><span class="hl">《三国杀》微信 90→2、抖音 68→1</span>，驱动来自 12/05 年终福利季（新武将＋电影联动＋充值双倍），不属于买量侧单点变化。对照《造化仙府》双端稳步上行、《蔚蓝远征》单日冲榜，本期头部上量至少有三种机制，不能混用同一套归因。</li>
+    <li><strong>腰部合流、头部换手，是两个相反的方向。</strong>跨平台款数 <span class="hl">46→48（+2）</span>，双端 Top20 共同款 <span class="hl">12→10（−2）</span>。同时在两端上榜的产品更多了，但同时挤进两端头部的更少了。一版通投对腰部更划算；头部要按端单独排期——抖音 Top5 本周换了 3 个位次，微信 Top5 只换了顺序。</li>
+    <li><strong>模拟经营从"宽底无头"变成"缩底有头"。</strong>席位 <span class="hl">13→10</span>、款数 29→28，但两端最高位都到 #4。《我的花园世界》退出后，接位的是《时尚百货城》等不同细分玩法产品。席位下降不等于品类退潮，判断品类要看"谁在顶头部"。</li>
+    <li><strong>卡牌RPG 的席位增长靠头部空降，不是供给扩张。</strong>双端 Top20 席位 <span class="hl">5→7</span>，增量来自《三国杀》双端 #2／#1 与《我要去修行》微信 #6；款数微信 21→22、抖音 13→13，供给几乎没变。下周要看是否有第二、第三款跟进，才能判断品类真起势。</li>
+    <li><strong>上线工具的新变量：供给端会被 AI 助手进一步放大。</strong>12/09 官方 Skill 把预览、提审、备案串成对话式流程，直接降低上架门槛。结合微信 16 款、抖音 11 款新面孔，以及抖音新面孔无一进 Top20 的事实：<b>新增供给在变多，但头部席位并没有因此变松</b>。后续观察重点是"新面孔的头部命中率"，不是上架总数。</li>
+  </ol>
+</div>
+
+<!-- ====== 页脚 ====== -->
+<footer>
+  <!-- 底部留空 -->
+  市场资讯观察周报 · 数据来源：<b>引力引擎（IAP 畅销榜 · 日榜口径）</b> · 品类统一划分<br>
+  ⚠️ 口径提示：本期榜单按<b>日榜</b>取数；「变化」列表示<b>较昨日</b>、不是周环比——本期最典型的一组反向读数是《欢乐战三国》抖音日榜 ↑22、周环比 16→39（<b>−23</b>）。升跌章节另附<b>自算的周环比口径</b>（12/04 榜 vs 12/11 榜），两者不可混用。<br>
+  ⚠️ 数据状态：双端均采用 <b>14:31 后收盘快照</b>，各 100 条；本期为单次收盘抓取，未做双次逐行比对。<br>
+  ⚠️ 品类口径：<b>《疯狂水世界》官方定位"模拟经营＋SLG"</b>，本报告按 SLG 归入 SLG/策略；若按商店主标签计入模拟经营，则双端 Top20 模拟经营由 <b>10 席升至 11 席</b>（微信 4／抖音 7）、SLG 5 席——"席位第一"不变。《蔚蓝远征》平台描述只写"休闲合成"，按玩法归<b>塔防</b>。另统一归口：《三国：冰河时代》归 SLG/策略，《甄嬛传：归来》《我叫MT：崛起》《镇魂街：破晓》《我要去修行》归卡牌RPG，《梦回甄嬛传》《工匠小能手》《不服来通关》《俱乐大玩家》归益智，《我在古代有座城》《向末日开炮》归模拟经营。<br>
+  ⚠️ 名称口径：微信《次神：光之觉醒》与抖音同名款、《异窟冒险》与抖音《地宫大爆破》已归一计数，跨平台 <b>48 款（未归一 47 款）</b>；《大话西游归来》（微信，上海以尚）与《大话西游：归来》（抖音，网易雷火）发行主体不同，不作合并。<br>
+  ⚠️ 数据口径：<b>汇总数据为非去重人数</b>（同一用户可能多渠道、多次充值）；微信端 5 款平台显示「--」的公司（《我要去修行》《镇魂街：破晓》《星途天城》《灵石防线》《王城荣耀》）已按国家新闻出版署版号运营单位／公开发行信息补齐，<b>非平台原始披露</b>；抖音端 0 款。<br>
+  报告生成时间：2026年12月11日 | 品类标准：SLG/策略、模拟经营、塔防、ARPG、卡牌RPG、放置RPG、MMO、消除、棋牌、合成消除、射击、动作、益智
+</footer>
+
+</div>
+
+<!-- ====== Chart.js 图表 ====== -->
+<script>
+// ===== 弹窗控制 =====
+function openModal(type) {
+  document.getElementById('modal-' + type).style.display = 'block';
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(type) {
+  document.getElementById('modal-' + type).style.display = 'none';
+  document.body.style.overflow = '';
+}
+// 点击遮罩关闭
+document.addEventListener('click', function(e) {
+  if (e.target.classList.contains('modal')) {
+    e.target.style.display = 'none';
+    document.body.style.overflow = '';
+  }
+});
+
+// ===== Chart.js 图表 =====
+
+// 自定义插件：饼图数据标签（百分比+数量）
+const pieLabelsPlugin = {
+  id: 'pieLabels',
+  afterDraw(chart) {
+    const { ctx, chartArea: { width, height } } = chart;
+    const meta = chart.getDatasetMeta(0);
+    if (!meta || meta.hidden) return;
+    const total = meta.total;
+    meta.data.forEach((arc, i) => {
+      const angle = (arc.startAngle + arc.endAngle) / 2;
+      const r = (arc.outerRadius + arc.innerRadius) / 2 * 1.15;
+      const x = arc.x + Math.cos(angle) * r;
+      const y = arc.y + Math.sin(angle) * r;
+      const pct = ((chart.data.datasets[0].data[i] / total) * 100).toFixed(1);
+      ctx.save();
+      ctx.font = 'bold 9px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
+      ctx.fillStyle = '#333';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(pct + '%', x, y);
+      ctx.restore();
+    });
+  }
+};
+
+// 自定义插件：柱状图数值标签
+const barLabelsPlugin = {
+  id: 'barLabels',
+  afterDraw(chart) {
+    const { ctx } = chart;
+    chart.data.datasets.forEach((dataset, dsIdx) => {
+      const meta = chart.getDatasetMeta(dsIdx);
+      if (!meta || meta.hidden) return;
+      ctx.save();
+      ctx.font = 'bold 10px -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'bottom';
+      ctx.fillStyle = dsIdx === 0 ? '#667eea' : '#27ae60';
+      meta.data.forEach((bar, i) => {
+        const val = dataset.data[i];
+        if (val === 0) return;
+        ctx.fillText(val, bar.x, bar.y - 4);
+      });
+      ctx.restore();
+    });
+  }
+};
+
+// 微信品类饼图
+new Chart(document.getElementById('wxPie'), {
+  type: 'pie',
+  plugins: [pieLabelsPlugin],
+  data: {
+    labels: ["塔防","卡牌RPG","SLG/策略","模拟经营","放置RPG","益智","ARPG","棋牌","MMO","合成消除","消除","其他","射击"],
+    datasets: [{
+      data: [11,22,5,18,9,5,5,7,10,1,5,1,1],
+      backgroundColor: ['#667eea','#27ae60','#e67e22','#e74c3c','#8e44ad','#e91e63','#00bcd4','#ff9800','#8bc34a','#3f51b5','#009688','#9c27b0','#03a9f4','#f44336','#cddc39','#7c4dff']
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    animation: { animateScale: true, animateRotate: true, duration: 800 },
+    plugins: {
+      legend: { position: 'right', labels: { boxWidth: 12, font: { size: 12 }, padding: 14, usePointStyle: true } },
+      tooltip: {
+        callbacks: {
+          label(ctx) {
+            const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+            const pct = ((ctx.raw / total) * 100).toFixed(1);
+            return ' ' + ctx.label + ': ' + ctx.raw + '款 (' + pct + '%)';
+          }
+        }
+      }
+    }
+  }
+});
+
+// 抖音品类饼图
+new Chart(document.getElementById('dyPie'), {
+  type: 'pie',
+  plugins: [pieLabelsPlugin],
+  data: {
+    labels: ["卡牌RPG","放置RPG","SLG/策略","模拟经营","塔防","益智","ARPG","合成消除","消除","其他","棋牌","MMO","射击"],
+    datasets: [{
+      data: [13,8,8,10,18,9,10,1,5,12,2,3,1],
+      backgroundColor: ['#667eea','#27ae60','#e67e22','#e74c3c','#8e44ad','#e91e63','#00bcd4','#ff9800','#8bc34a','#3f51b5','#009688','#9c27b0','#03a9f4','#f44336','#cddc39','#7c4dff']
+    }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    animation: { animateScale: true, animateRotate: true, duration: 800 },
+    plugins: {
+      legend: { position: 'right', labels: { boxWidth: 12, font: { size: 12 }, padding: 14, usePointStyle: true } },
+      tooltip: {
+        callbacks: {
+          label(ctx) {
+            const total = ctx.dataset.data.reduce((a, b) => a + b, 0);
+            const pct = ((ctx.raw / total) * 100).toFixed(1);
+            return ' ' + ctx.label + ': ' + ctx.raw + '款 (' + pct + '%)';
+          }
+        }
+      }
+    }
+  }
+});
+
+// 双平台品类对比柱状图
+new Chart(document.getElementById('barChart'), {
+  type: 'bar',
+  plugins: [barLabelsPlugin],
+  data: {
+    labels: ["卡牌RPG","塔防","模拟经营","放置RPG","ARPG","益智","SLG/策略","MMO","其他","消除","棋牌","合成消除","射击"],
+    datasets: [
+      { label: '微信', data: [22,11,18,9,5,5,5,10,1,5,7,1,1], backgroundColor: '#667eea', borderRadius: 4, maxBarThickness: 36 },
+      { label: '抖音', data: [13,18,10,8,10,9,8,3,12,5,2,1,1], backgroundColor: '#27ae60', borderRadius: 4, maxBarThickness: 36 }
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    animation: { duration: 800 },
+    plugins: {
+      legend: { position: 'top', labels: { usePointStyle: true, font: { size: 12 }, padding: 16 } },
+      tooltip: {
+        callbacks: {
+          label(ctx) { return ' ' + ctx.dataset.label + ': ' + ctx.raw + '款'; }
+        }
+      }
+    },
+    scales: {
+      x: { ticks: { font: { size: 11 } }, grid: { display: false } },
+      y: { beginAtZero: true, title: { display: true, text: '上榜数量（款）', font: { size: 12 } }, ticks: { stepSize: 2, font: { size: 11 } } }
+    }
+  }
+});
+</script>
+
+</body>
+</html>
