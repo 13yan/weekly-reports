@@ -1,0 +1,2888 @@
+{
+  "version": 1,
+  "week": {
+    "label": "2026年第51周",
+    "date": "2026-12-18",
+    "weekNumber": 51
+  },
+  "summary": {
+    "core": "<strong>【市场格局】</strong>微信 Top100 覆盖 13 个品类，<b>卡牌RPG 22 款（持平）连续第三期第一</b>；模拟经营 20（+2）、塔防 9（−2）、MMO 9（−1）、放置RPG 9、ARPG 7（+2）、棋牌 7、SLG/策略 6（+1）、益智 5、消除 3（−2）、其他 1、合成消除 1、射击 1。抖音端：卡牌RPG 15（+2）居首、塔防 14（−4）、其他 14（+2）、模拟经营 11（+1）、益智 10（+1）、ARPG 10、放置RPG 9（+1）、SLG/策略 6（−2）、消除 5、MMO 2（−1）、棋牌 2、合成消除 1、射击 1。跨平台 <b>48 款（未归一 47，上期 48）</b>，双端 Top20 共同款 <b>8 款（上期 10，−2）</b>——腰部稳住、头部继续收窄。<br><strong>【头部表现】</strong>微信 Top5：向僵尸开炮 #1（霸榜 13 天）、三国：冰河时代 #2（↑1，周 3→2）、浪漫餐厅 #3（↑3）、灵画师 #4（稳定，周 15→4）、向往的生活 #5（↑3）；抖音 Top5：疯狂水世界 #1（↑2，周 3→1）、我在古代有座城 #2（↑2，周 11→2）、灵画师 #3（↓2，周 13→3）、肥鹅美食街 #4（↓2）、向往的生活 #5（↑4）。<b>三国杀双端退潮</b>（微信 2→26、抖音 1→10），<b>灵画师双端同周进前三</b>（微信 15→4、抖音 13→3）。<br><strong>【模拟经营聚焦】</strong>双端 Top20 席位第一：微信 20 款占 <b>6 席</b>（浪漫餐厅 #3、向往的生活 #5、向末日开炮 #8、花札物语 #11、梦幻消除战 #16、我的花园世界 #18），抖音 11 款占 <b>7 席</b>（我在古代有座城 #2、肥鹅美食街 #4、向往的生活 #5、浪漫餐厅 #6、梦幻消除战 #14、时尚百货城 #15、空格之境 #19），合计 <b>13 席</b>、领先第二名（SLG/策略 6 席）7 席。席位 10→13、款数 28→31，是本期唯一两端同向加厚的品类，两端最高位回到微信 #3／抖音 #2。备选品类 SLG/策略 6 席。<br><strong>【政策动态】</strong><b>本期唯一新增</b>：微信视频号短视频 CPS 创作者分成激励 12/16 生效至 2027-06-30，激励对象由\"开发者加热金\"改为\"创作者现金分成\"，IAA 新进分成 +25%、IAP +40%，开发者无需操作、平台自动生效；加热与直播 CPS 维持原状。抖音任务金<b>暂无新增</b>，11/01–12/31 在行、剩 13 天；版号 12 月批次<b>暂无</b>。到期日历：抖音任务金、微信 PC 激励、微信 iOS 限时激励同于 <b>12/31</b> 截止（剩 13 天）。<br><strong>【核心关注】</strong>双端「变化」列为较昨日：微信 <b>↑21／↓58／稳定 8／新进榜 12／霸榜 1</b>，抖音 <b>↑41／↓43／稳定 4／新进榜 12</b>；≥10 位筛出微信升 4／降 9、抖音升 9／降 20。周环比（vs 12/11，同样只看 ≥10 位）<b>微信 15 升／12 降、抖音 16 升／12 降</b>，两端均由上期净流出转为净流入。最大周升幅抖音武侠大明星 +34、道友来挖宝 +32、百炼英雄 +31；最大周跌幅佣兵小镇 −38（微信）、最强斗王 −38（抖音）。<b>日／周反向</b>：《我的防线》抖音日 ↑45、周 −11；《武侠大明星》抖音日 ↓15、周 +34。<br><strong>【竞品动态】</strong>本期是<b>事件退潮与腰部放量并存</b>：《三国杀》微信 2→26／抖音 1→10 双端回落，验证内容事件峰值不可持续；《灵画师》15→4／13→3、《我在古代有座城》微信新进 #23／抖音 11→2 双端上行；《疯狂水世界》抖音重回 #1 但微信仅 #15，跨端背离。新面孔微信 10 款（最高 #11《花札物语》）、抖音 14 款（最高 #23《闯了一关》），两端均进 #25 以内但<b>无一进 Top20</b>。",
+    "highlight": "本期三条主线：①<b>三国杀双端退潮</b>——微信 2→26（−24）、抖音 1→10（−9），12/05 年终福利季结束后首个完整周即回落，验证内容事件峰值不可持续；②<b>模拟经营席位扩张＋头部回归</b>——席位 10→13、款数 28→31，两端最高位回到微信 #3（浪漫餐厅）／抖音 #2（我在古代有座城），是本期唯一两端同向加厚的品类；③<b>灵画师双端同周进前三</b>（微信 15→4、抖音 13→3），唯一两端同时上行的头部。此外：跨平台 48 款持平（未归一 47）、Top20 共同款 10→8，腰部稳住、头部继续收窄；最大周跌幅佣兵小镇 −38（微信）、最强斗王 −38（抖音）。政策侧本期唯一新增为 12/16 生效的微信视频号短视频 CPS 创作者分成激励（IAA +25%、IAP +40%），抖音任务金与版号均无新增，三项激励同于 12/31 截止（剩 13 天）。",
+    "keyEvents": [
+      "【微信 · 本期新增】12/14 官方文档更新、12/16 生效视频号短视频 CPS 创作者分成激励新方案，施行至 2027-06-30：仅调整短视频 CPS（自然量）通路，激励对象由\"开发者加热金\"改为\"创作者现金分成\"，开发者无需操作、平台自动生效；IAA 新进分成 30%→55%（整体 55%~70%，+25%）、回流 0→25%，IAP 新进 30%→70%（整体 70%~85%，+40%）、回流 0→40%；新增\"新进流水／回流流水\"定义，回流分成需开发者配置比例才可享受；加热与直播 CPS 激励维持原状",
+      "【抖音 · 暂无新增 · 在行】任务金施行期 2026-11-01 至 2026-12-31，官方规则页本周无修订；发行人／一口价广告收入补 20%、内购结算基数补 10%，投广 IAA／IAP 各补 5%，投广档需上一半月周期发行人＋一口价总收入 ≥1 万元。12 月是政策最后一个完整月，投放与对账需在 12/31 前收口",
+      "【版号 · 暂无】12 月批次未发布，本期无新增审批信息；11 月批次已于 11/30 公布，12 月新品仍按已获批版号排期",
+      "【到期日历 · 剩 13 天】三项激励同为 12/31 截止：抖音小游戏任务金（11/01–12/31）、微信小游戏 PC 激励（2026 年度，PC 内购净流水的 10% 配置广告金额度）、微信小游戏 iOS 限时激励（MAPP 计划内苹果内购流水，技术服务费限时减免，约 88%，以苹果结算为准）。12 月投放同时影响三笔额度的结算与考核，PC 激励按月考核，月度直投不能停"
+    ],
+    "coreConcerns": [
+      "口径风险（本期最易误读）：双端「变化」列表示较昨日、不是周环比——《我的防线》抖音日 ↑45、周环比 43→54（−11），《武侠大明星》抖音日 ↓15、周环比 56→22（+34），方向完全相反。另：平台「新进榜」≠本周新面孔，微信标签 12 款但实际新出现 10 款、抖音标签 12 款但实际新出现 14 款",
+      "事件退潮与单端背离并存：《三国杀》微信 2→26／抖音 1→10 双端同步退潮；《疯狂水世界》抖音 3→1 冲顶但微信 14→15 原地踏步。解读单周涨跌必须分端",
+      "品类归类风险：《疯狂水世界》官方定位\"模拟经营＋SLG\"复合，本报告按 SLG 归入 SLG/策略；若改归模拟经营，则双端 Top20 模拟经营由 13 席升至 14 席（微信 6／抖音 8）、SLG 5 席——席位第一不变。《蔚蓝远征》按玩法归塔防，本期已掉出抖音百强",
+      "数据状态：双端均为收盘快照、各 100 条；本期为单次收盘抓取，未做双次逐行比对。微信 5 款平台显示「--」的公司已按版号运营单位／公开发行信息补齐并标注，非平台原始披露；抖音端 0 款",
+      "头部稳定性：微信 #1 仍是《向僵尸开炮》（霸榜 13 天），抖音 #1 由《三国杀》换成《疯狂水世界》（3→1）；《灵画师》双端同周进前三（微信 15→4、抖音 13→3），与《三国杀》的事件退潮形成对照。判断品类起势不能看单周头部，要看能否连续两周站住"
+    ]
+  },
+  "stats": {
+    "wxCount": 100,
+    "dyCount": 100,
+    "crossPlatform": 48,
+    "categories": 13,
+    "wxTop5": [
+      "向僵尸开炮",
+      "三国：冰河时代",
+      "浪漫餐厅",
+      "灵画师",
+      "向往的生活"
+    ],
+    "dyTop5": [
+      "疯狂水世界",
+      "我在古代有座城",
+      "灵画师",
+      "肥鹅美食街",
+      "向往的生活"
+    ]
+  },
+  "top20": {
+    "wx": [
+      {
+        "rank": 1,
+        "name": "向僵尸开炮",
+        "category": "塔防",
+        "change": "霸榜13天",
+        "changeValue": 0,
+        "company": "海南盛昌网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 2,
+        "name": "三国：冰河时代",
+        "category": "SLG/策略",
+        "change": "稳定",
+        "changeValue": 0,
+        "company": "欢游互动（北京）科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 3,
+        "name": "浪漫餐厅",
+        "category": "模拟经营",
+        "change": "↑3",
+        "changeValue": 3,
+        "company": "北京柠檬微趣科技股份有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 4,
+        "name": "灵画师",
+        "category": "ARPG",
+        "change": "稳定",
+        "changeValue": 0,
+        "company": "广州光游网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 5,
+        "name": "向往的生活",
+        "category": "模拟经营",
+        "change": "↑3",
+        "changeValue": 3,
+        "company": "深圳市必凡娱乐科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 6,
+        "name": "我要去修行",
+        "category": "卡牌RPG",
+        "change": "↓3",
+        "changeValue": -3,
+        "company": "厦门泡鲸网络科技有限公司",
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 7,
+        "name": "武侠大明星",
+        "category": "塔防",
+        "change": "稳定",
+        "changeValue": 0,
+        "company": "海南盛昌网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 8,
+        "name": "向末日开炮",
+        "category": "模拟经营",
+        "change": "↓3",
+        "changeValue": -3,
+        "company": "海南易多量科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 9,
+        "name": "甄嬛传：归来",
+        "category": "益智",
+        "change": "↑1",
+        "changeValue": 1,
+        "company": "深圳市拾光筑梦文化传媒有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 10,
+        "name": "无尽冬日",
+        "category": "SLG/策略",
+        "change": "↓1",
+        "changeValue": -1,
+        "company": "点点互动（北京）科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 11,
+        "name": "花札物语",
+        "category": "模拟经营",
+        "change": "新进榜",
+        "changeValue": 999,
+        "company": "深圳彩苻科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 12,
+        "name": "永远的蔚蓝星球",
+        "category": "塔防",
+        "change": "↓1",
+        "changeValue": -1,
+        "company": "广州颂悦信息技术有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 13,
+        "name": "道友来挖宝",
+        "category": "放置RPG",
+        "change": "↑3",
+        "changeValue": 3,
+        "company": "深圳雷霆信息技术有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 14,
+        "name": "工匠小能手",
+        "category": "益智",
+        "change": "↑5",
+        "changeValue": 5,
+        "company": "深圳市飞鸟与鱼科技开发有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 15,
+        "name": "疯狂水世界",
+        "category": "SLG/策略",
+        "change": "↑2",
+        "changeValue": 2,
+        "company": "益世界网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 16,
+        "name": "梦幻消除战",
+        "category": "模拟经营",
+        "change": "↑2",
+        "changeValue": 2,
+        "company": "广州喜势网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 17,
+        "name": "腾讯欢乐斗地主",
+        "category": "棋牌",
+        "change": "↓2",
+        "changeValue": -2,
+        "company": "深圳市腾讯计算机系统有限公司",
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 18,
+        "name": "我的花园世界",
+        "category": "模拟经营",
+        "change": "↓6",
+        "changeValue": -6,
+        "company": "厦门麟贝互娱科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 19,
+        "name": "奔奔王国",
+        "category": "塔防",
+        "change": "↓6",
+        "changeValue": -6,
+        "company": "福州点点松云网络有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 20,
+        "name": "青云诀之伏魔",
+        "category": "MMO",
+        "change": "↓6",
+        "changeValue": -6,
+        "company": "海南元游信息技术有限公司",
+        "isCrossPlatform": true
+      }
+    ],
+    "dy": [
+      {
+        "rank": 1,
+        "name": "疯狂水世界",
+        "category": "SLG/策略",
+        "change": "↑2",
+        "changeValue": 2,
+        "company": "益世界网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 2,
+        "name": "我在古代有座城",
+        "category": "模拟经营",
+        "change": "↑2",
+        "changeValue": 2,
+        "company": "安徽盈趣网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 3,
+        "name": "灵画师",
+        "category": "ARPG",
+        "change": "↓2",
+        "changeValue": -2,
+        "company": "广州光游网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 4,
+        "name": "肥鹅美食街",
+        "category": "模拟经营",
+        "change": "↓2",
+        "changeValue": -2,
+        "company": "北京豪腾创想科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 5,
+        "name": "向往的生活",
+        "category": "模拟经营",
+        "change": "↑4",
+        "changeValue": 4,
+        "company": "深圳市必凡娱乐科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 6,
+        "name": "浪漫餐厅",
+        "category": "模拟经营",
+        "change": "↑6",
+        "changeValue": 6,
+        "company": "北京柠檬曲奇科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 7,
+        "name": "造化仙府",
+        "category": "放置RPG",
+        "change": "↑3",
+        "changeValue": 3,
+        "company": "上海沛炫网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 8,
+        "name": "甄嬛传：归来",
+        "category": "益智",
+        "change": "稳定",
+        "changeValue": 0,
+        "company": "深圳市拾光筑梦文化传媒有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 9,
+        "name": "俱乐大玩家",
+        "category": "益智",
+        "change": "↑29",
+        "changeValue": 29,
+        "company": "海南临游科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 10,
+        "name": "三国杀",
+        "category": "卡牌RPG",
+        "change": "↑4",
+        "changeValue": 4,
+        "company": "杭州游卡网络技术有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 11,
+        "name": "梦回甄嬛传",
+        "category": "卡牌RPG",
+        "change": "↑4",
+        "changeValue": 4,
+        "company": "广州擎迅网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 12,
+        "name": "镇邪人",
+        "category": "卡牌RPG",
+        "change": "↓1",
+        "changeValue": -1,
+        "company": "安徽雷虎网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 13,
+        "name": "狱国争霸",
+        "category": "SLG/策略",
+        "change": "↓7",
+        "changeValue": -7,
+        "company": "北京智诚互娱科技有限公司",
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 14,
+        "name": "梦幻消除战",
+        "category": "模拟经营",
+        "change": "↓1",
+        "changeValue": -1,
+        "company": "广州喜势网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 15,
+        "name": "时尚百货城",
+        "category": "模拟经营",
+        "change": "↑1",
+        "changeValue": 1,
+        "company": "深圳市爱的番茄科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 16,
+        "name": "三国：冰河时代",
+        "category": "SLG/策略",
+        "change": "↑1",
+        "changeValue": 1,
+        "company": "欢游互动（北京）科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 17,
+        "name": "向僵尸开炮",
+        "category": "塔防",
+        "change": "↓12",
+        "changeValue": -12,
+        "company": "海南盛昌网络科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 18,
+        "name": "次神光之觉醒",
+        "category": "放置RPG",
+        "change": "↑5",
+        "changeValue": 5,
+        "company": "北京雪境科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 19,
+        "name": "空格之境",
+        "category": "模拟经营",
+        "change": "↑9",
+        "changeValue": 9,
+        "company": "江西启游互动科技有限公司",
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 20,
+        "name": "跃动小子",
+        "category": "放置RPG",
+        "change": "↓2",
+        "changeValue": -2,
+        "company": "柏项网络科技（上海）有限公司",
+        "isCrossPlatform": true
+      }
+    ]
+  },
+  "top100": {
+    "wx": [
+      {
+        "rank": 1,
+        "name": "向僵尸开炮",
+        "category": "塔防",
+        "company": "海南盛昌网络科技有限公司",
+        "change": "霸榜13天",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 2,
+        "name": "三国：冰河时代",
+        "category": "SLG/策略",
+        "company": "欢游互动（北京）科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 3,
+        "name": "浪漫餐厅",
+        "category": "模拟经营",
+        "company": "北京柠檬微趣科技股份有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 4,
+        "name": "灵画师",
+        "category": "ARPG",
+        "company": "广州光游网络科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 5,
+        "name": "向往的生活",
+        "category": "模拟经营",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 6,
+        "name": "我要去修行",
+        "category": "卡牌RPG",
+        "company": "厦门泡鲸网络科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 7,
+        "name": "武侠大明星",
+        "category": "塔防",
+        "company": "海南盛昌网络科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 8,
+        "name": "向末日开炮",
+        "category": "模拟经营",
+        "company": "海南易多量科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 9,
+        "name": "甄嬛传：归来",
+        "category": "益智",
+        "company": "深圳市拾光筑梦文化传媒有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 10,
+        "name": "无尽冬日",
+        "category": "SLG/策略",
+        "company": "点点互动（北京）科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 11,
+        "name": "花札物语",
+        "category": "模拟经营",
+        "company": "深圳彩苻科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 12,
+        "name": "永远的蔚蓝星球",
+        "category": "塔防",
+        "company": "广州颂悦信息技术有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 13,
+        "name": "道友来挖宝",
+        "category": "放置RPG",
+        "company": "深圳雷霆信息技术有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 14,
+        "name": "工匠小能手",
+        "category": "益智",
+        "company": "深圳市飞鸟与鱼科技开发有限公司",
+        "change": "↑5",
+        "changeValue": 5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 15,
+        "name": "疯狂水世界",
+        "category": "SLG/策略",
+        "company": "益世界网络科技有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 16,
+        "name": "梦幻消除战",
+        "category": "模拟经营",
+        "company": "广州喜势网络科技有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 17,
+        "name": "腾讯欢乐斗地主",
+        "category": "棋牌",
+        "company": "深圳市腾讯计算机系统有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 18,
+        "name": "我的花园世界",
+        "category": "模拟经营",
+        "company": "厦门麟贝互娱科技有限公司",
+        "change": "↓6",
+        "changeValue": -6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 19,
+        "name": "奔奔王国",
+        "category": "塔防",
+        "company": "福州点点松云网络有限公司",
+        "change": "↓6",
+        "changeValue": -6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 20,
+        "name": "青云诀之伏魔",
+        "category": "MMO",
+        "company": "海南元游信息技术有限公司",
+        "change": "↓6",
+        "changeValue": -6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 21,
+        "name": "肥鹅美食街",
+        "category": "模拟经营",
+        "company": "北京豪腾创想科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 22,
+        "name": "我叫MT：崛起",
+        "category": "卡牌RPG",
+        "company": "海南祺曜互动娱乐有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 23,
+        "name": "我在古代有座城",
+        "category": "模拟经营",
+        "company": "安徽盈趣网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 24,
+        "name": "空格之境",
+        "category": "模拟经营",
+        "company": "江西启游互动科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 25,
+        "name": "造化仙府",
+        "category": "放置RPG",
+        "company": "上海沛炫网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 26,
+        "name": "三国杀",
+        "category": "卡牌RPG",
+        "company": "杭州游卡网络技术有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 27,
+        "name": "跃动小子",
+        "category": "放置RPG",
+        "company": "波克科技集团有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 28,
+        "name": "保卫向日葵",
+        "category": "塔防",
+        "company": "深圳市一起梦游科技有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 29,
+        "name": "天龙八部荣耀版",
+        "category": "MMO",
+        "company": "成都初心互动科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 30,
+        "name": "神器传说",
+        "category": "放置RPG",
+        "company": "深圳全民互动科技有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 31,
+        "name": "奇幻果园",
+        "category": "模拟经营",
+        "company": "杭州锦泽文化创意有限公司",
+        "change": "↑19",
+        "changeValue": 19,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 32,
+        "name": "开心消消乐",
+        "category": "消除",
+        "company": "乐元素科技(北京)股份有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 33,
+        "name": "机智逃脱",
+        "category": "益智",
+        "company": "深圳市安立讯科技有限公司",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 34,
+        "name": "欢乐战三国",
+        "category": "卡牌RPG",
+        "company": "深圳市奥创互娱科技有限公司",
+        "change": "↑6",
+        "changeValue": 6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 35,
+        "name": "原始征途",
+        "category": "MMO",
+        "company": "巨人网络集团股份有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 36,
+        "name": "寻道大千",
+        "category": "卡牌RPG",
+        "company": "三七互娱网络科技集团股份有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 37,
+        "name": "梦回甄嬛传",
+        "category": "卡牌RPG",
+        "company": "广州擎迅网络科技有限公司",
+        "change": "↑7",
+        "changeValue": 7,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 38,
+        "name": "西游灵兽纪",
+        "category": "ARPG",
+        "company": "广州信跃网络技术有限公司",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 39,
+        "name": "天命行者",
+        "category": "卡牌RPG",
+        "company": "广州大蓝网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 40,
+        "name": "斗破苍穹：斗帝之路",
+        "category": "MMO",
+        "company": "安徽雷虎网络科技有限公司",
+        "change": "↓8",
+        "changeValue": -8,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 41,
+        "name": "四季合合",
+        "category": "合成消除",
+        "company": "青岛蓝飞互娱科技股份有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 42,
+        "name": "QQ经典农场",
+        "category": "模拟经营",
+        "company": "深圳市腾讯计算机系统有限公司",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 43,
+        "name": "雀神广东麻将",
+        "category": "棋牌",
+        "company": "上海锋兮网络科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 44,
+        "name": "永夜起源",
+        "category": "卡牌RPG",
+        "company": "广州招崭信息科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 45,
+        "name": "大话西游归来",
+        "category": "MMO",
+        "company": "上海以尚网络技术有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 46,
+        "name": "次神光之觉醒",
+        "category": "放置RPG",
+        "company": "在线途游（北京）科技有限公司",
+        "change": "↑5",
+        "changeValue": 5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 47,
+        "name": "精英军团",
+        "category": "塔防",
+        "company": "杭州叙炽网络科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 48,
+        "name": "塔防精灵",
+        "category": "SLG/策略",
+        "company": "广州米娅信息科技有限公司",
+        "change": "↓13",
+        "changeValue": -13,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 49,
+        "name": "大王请上阵",
+        "category": "卡牌RPG",
+        "company": "深圳市悦莱顺网络科技有限公司",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 50,
+        "name": "百炼英雄",
+        "category": "ARPG",
+        "company": "深圳市九九互动科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 51,
+        "name": "秘密花园HD",
+        "category": "模拟经营",
+        "company": "深圳天苻科技有限公司",
+        "change": "↑17",
+        "changeValue": 17,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 52,
+        "name": "王者征途",
+        "category": "MMO",
+        "company": "上海巨人统平网络科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 53,
+        "name": "镇邪人",
+        "category": "卡牌RPG",
+        "company": "安徽雷虎网络科技有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 54,
+        "name": "塔塔冒险队",
+        "category": "卡牌RPG",
+        "company": "上海莉莉丝计算机技术有限公司",
+        "change": "↑19",
+        "changeValue": 19,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 55,
+        "name": "勇者乱斗",
+        "category": "益智",
+        "company": "杭州电梦网络科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 56,
+        "name": "镇魂街：破晓",
+        "category": "放置RPG",
+        "company": "广州八九游网络科技有限公司（贪玩）",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 57,
+        "name": "口袋奇兵",
+        "category": "SLG/策略",
+        "company": "北京江娱互动科技有限公司",
+        "change": "↑7",
+        "changeValue": 7,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 58,
+        "name": "海盗来了",
+        "category": "模拟经营",
+        "company": "北京豪腾创想科技有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 59,
+        "name": "仙临九界",
+        "category": "卡牌RPG",
+        "company": "深圳盟趣科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 60,
+        "name": "指尖无双",
+        "category": "卡牌RPG",
+        "company": "福州蓝琥珀网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 61,
+        "name": "佣兵小镇",
+        "category": "卡牌RPG",
+        "company": "成都天象互动文化传播有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 62,
+        "name": "肥鹅健身房",
+        "category": "模拟经营",
+        "company": "北京豪腾创想科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 63,
+        "name": "梦幻西游网页版",
+        "category": "放置RPG",
+        "company": "上海以尚网络技术有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 64,
+        "name": "时尚百货城",
+        "category": "模拟经营",
+        "company": "深圳市爱的番茄科技有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 65,
+        "name": "小镇派对",
+        "category": "消除",
+        "company": "上海趣滋滋网络科技有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 66,
+        "name": "下方了",
+        "category": "塔防",
+        "company": "深圳飞鱼星空科技有限公司",
+        "change": "↓6",
+        "changeValue": -6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 67,
+        "name": "星途天城",
+        "category": "卡牌RPG",
+        "company": "广州春芒网络科技有限公司",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 68,
+        "name": "俱乐大玩家",
+        "category": "益智",
+        "company": "海南临游科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 69,
+        "name": "英雄没有闪",
+        "category": "ARPG",
+        "company": "广州盈心网络科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 70,
+        "name": "剑侠世界：起源",
+        "category": "ARPG",
+        "company": "成都西山居世游科技有限公司",
+        "change": "↓15",
+        "changeValue": -15,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 71,
+        "name": "英雄杀",
+        "category": "卡牌RPG",
+        "company": "深圳市腾讯计算机系统有限公司",
+        "change": "↓14",
+        "changeValue": -14,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 72,
+        "name": "改装大作战",
+        "category": "模拟经营",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 73,
+        "name": "三国志幻想大陆",
+        "category": "卡牌RPG",
+        "company": "广州龙畅网络科技有限公司",
+        "change": "↑18",
+        "changeValue": 18,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 74,
+        "name": "新弹弹堂",
+        "category": "卡牌RPG",
+        "company": "深圳第七大道科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 75,
+        "name": "无限轮回",
+        "category": "ARPG",
+        "company": "海南易多量科技有限公司",
+        "change": "↓10",
+        "changeValue": -10,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 76,
+        "name": "雷霆战机：集结",
+        "category": "射击",
+        "company": "北京爱乐游文化发展有限公司",
+        "change": "↓14",
+        "changeValue": -14,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 77,
+        "name": "模拟城市：我是市长",
+        "category": "其他",
+        "company": "北京北纬通信科技股份有限公司",
+        "change": "↓6",
+        "changeValue": -6,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 78,
+        "name": "暴走植物园",
+        "category": "塔防",
+        "company": "海南椰路信息科技有限公司",
+        "change": "↓8",
+        "changeValue": -8,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 79,
+        "name": "微乐四川麻将",
+        "category": "棋牌",
+        "company": "家乡互动(厦门)网络科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 80,
+        "name": "这城有良田",
+        "category": "模拟经营",
+        "company": "上海益玩网络科技有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 81,
+        "name": "剑网1：归来",
+        "category": "MMO",
+        "company": "珠海西山居世游科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 82,
+        "name": "城主别慌张",
+        "category": "ARPG",
+        "company": "广州冠游信息科技有限公司",
+        "change": "↓10",
+        "changeValue": -10,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 83,
+        "name": "去有梦的小岛",
+        "category": "模拟经营",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 84,
+        "name": "仙剑奇侠传：新的开始",
+        "category": "放置RPG",
+        "company": "恺英网络股份有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 85,
+        "name": "掼蛋",
+        "category": "棋牌",
+        "company": "杭州边锋网络技术有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 86,
+        "name": "欢乐麻将",
+        "category": "棋牌",
+        "company": "深圳市腾讯计算机系统有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 87,
+        "name": "绝世仙王",
+        "category": "MMO",
+        "company": "上海风派网络科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 88,
+        "name": "财神十三张",
+        "category": "棋牌",
+        "company": "厦门游成互动网络科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 89,
+        "name": "冲突小队",
+        "category": "放置RPG",
+        "company": "上饶市如玩信息技术有限公司",
+        "change": "↓8",
+        "changeValue": -8,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 90,
+        "name": "正中靶心2",
+        "category": "塔防",
+        "company": "北京金海部落文化有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 91,
+        "name": "小岛有晴天",
+        "category": "模拟经营",
+        "company": "武汉达友网络科技有限公司",
+        "change": "↓8",
+        "changeValue": -8,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 92,
+        "name": "美职篮篮球世界",
+        "category": "模拟经营",
+        "company": "深圳市柚游信息技术有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 93,
+        "name": "暗影弓将",
+        "category": "卡牌RPG",
+        "company": "山东中星网络科技股份有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 94,
+        "name": "王城荣耀",
+        "category": "MMO",
+        "company": "广州琛翊信息科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 95,
+        "name": "彩色消除",
+        "category": "消除",
+        "company": "深圳市掌娱趣科技有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 96,
+        "name": "指尖王国",
+        "category": "SLG/策略",
+        "company": "深圳市掌娱趣科技有限公司",
+        "change": "↓19",
+        "changeValue": -19,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 97,
+        "name": "王者舰队",
+        "category": "卡牌RPG",
+        "company": "北京赫德时代科技有限公司",
+        "change": "↓19",
+        "changeValue": -19,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 98,
+        "name": "心跳陷落",
+        "category": "卡牌RPG",
+        "company": "苏州沁游网络科技有限公司",
+        "change": "↓18",
+        "changeValue": -18,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 99,
+        "name": "天境传说",
+        "category": "卡牌RPG",
+        "company": "海南狐影网络科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 100,
+        "name": "微乐捉鸡麻将",
+        "category": "棋牌",
+        "company": "家乡互动(厦门)网络科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": false
+      }
+    ],
+    "dy": [
+      {
+        "rank": 1,
+        "name": "疯狂水世界",
+        "category": "SLG/策略",
+        "company": "益世界网络科技有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 2,
+        "name": "我在古代有座城",
+        "category": "模拟经营",
+        "company": "安徽盈趣网络科技有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 3,
+        "name": "灵画师",
+        "category": "ARPG",
+        "company": "广州光游网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 4,
+        "name": "肥鹅美食街",
+        "category": "模拟经营",
+        "company": "北京豪腾创想科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 5,
+        "name": "向往的生活",
+        "category": "模拟经营",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 6,
+        "name": "浪漫餐厅",
+        "category": "模拟经营",
+        "company": "北京柠檬曲奇科技有限公司",
+        "change": "↑6",
+        "changeValue": 6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 7,
+        "name": "造化仙府",
+        "category": "放置RPG",
+        "company": "上海沛炫网络科技有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 8,
+        "name": "甄嬛传：归来",
+        "category": "益智",
+        "company": "深圳市拾光筑梦文化传媒有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 9,
+        "name": "俱乐大玩家",
+        "category": "益智",
+        "company": "海南临游科技有限公司",
+        "change": "↑29",
+        "changeValue": 29,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 10,
+        "name": "三国杀",
+        "category": "卡牌RPG",
+        "company": "杭州游卡网络技术有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 11,
+        "name": "梦回甄嬛传",
+        "category": "卡牌RPG",
+        "company": "广州擎迅网络科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 12,
+        "name": "镇邪人",
+        "category": "卡牌RPG",
+        "company": "安徽雷虎网络科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 13,
+        "name": "狱国争霸",
+        "category": "SLG/策略",
+        "company": "北京智诚互娱科技有限公司",
+        "change": "↓7",
+        "changeValue": -7,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 14,
+        "name": "梦幻消除战",
+        "category": "模拟经营",
+        "company": "广州喜势网络科技有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 15,
+        "name": "时尚百货城",
+        "category": "模拟经营",
+        "company": "深圳市爱的番茄科技有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 16,
+        "name": "三国：冰河时代",
+        "category": "SLG/策略",
+        "company": "欢游互动（北京）科技有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 17,
+        "name": "向僵尸开炮",
+        "category": "塔防",
+        "company": "海南盛昌网络科技有限公司",
+        "change": "↓12",
+        "changeValue": -12,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 18,
+        "name": "次神光之觉醒",
+        "category": "放置RPG",
+        "company": "北京雪境科技有限公司",
+        "change": "↑5",
+        "changeValue": 5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 19,
+        "name": "空格之境",
+        "category": "模拟经营",
+        "company": "江西启游互动科技有限公司",
+        "change": "↑9",
+        "changeValue": 9,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 20,
+        "name": "跃动小子",
+        "category": "放置RPG",
+        "company": "柏项网络科技（上海）有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 21,
+        "name": "勇者乱斗",
+        "category": "益智",
+        "company": "杭州电梦网络科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 22,
+        "name": "武侠大明星",
+        "category": "塔防",
+        "company": "海南临游科技有限公司",
+        "change": "↓15",
+        "changeValue": -15,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 23,
+        "name": "闯了一关",
+        "category": "益智",
+        "company": "武汉千勋科技有限公司",
+        "change": "↑22",
+        "changeValue": 22,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 24,
+        "name": "指尖幻影",
+        "category": "塔防",
+        "company": "海南异界科技有限公司",
+        "change": "↑7",
+        "changeValue": 7,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 25,
+        "name": "四季合合",
+        "category": "合成消除",
+        "company": "青岛蓝飞互娱科技股份有限公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 26,
+        "name": "花札物语",
+        "category": "模拟经营",
+        "company": "深圳市灵星网络科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 27,
+        "name": "我的花园世界",
+        "category": "模拟经营",
+        "company": "海南途趣科技有限公司",
+        "change": "↓6",
+        "changeValue": -6,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 28,
+        "name": "不服来通关",
+        "category": "益智",
+        "company": "长沙游品科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 29,
+        "name": "永远的蔚蓝星球",
+        "category": "塔防",
+        "company": "广州颂悦信息技术有限公司",
+        "change": "↓9",
+        "changeValue": -9,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 30,
+        "name": "超能下蛋鸭",
+        "category": "放置RPG",
+        "company": "世熠网络科技（上海）有限公司",
+        "change": "↓11",
+        "changeValue": -11,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 31,
+        "name": "英雄大对决",
+        "category": "塔防",
+        "company": "重庆煌秀信息技术有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 32,
+        "name": "英雄没有闪",
+        "category": "ARPG",
+        "company": "广州盈心网络科技有限公司",
+        "change": "↑54",
+        "changeValue": 54,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 33,
+        "name": "无尽冬日",
+        "category": "SLG/策略",
+        "company": "上海青笛科技有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 34,
+        "name": "指尖快消",
+        "category": "消除",
+        "company": "厦门营火科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 35,
+        "name": "羊了个羊：星球",
+        "category": "消除",
+        "company": "北京简游科技有限公司天津分公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 36,
+        "name": "烈焰觉醒",
+        "category": "ARPG",
+        "company": "杭州悦妙网络科技有限公司",
+        "change": "↓7",
+        "changeValue": -7,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 37,
+        "name": "奔奔王国",
+        "category": "塔防",
+        "company": "福州点点松禾科技有限公司",
+        "change": "↓10",
+        "changeValue": -10,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 38,
+        "name": "斗破苍穹：斗帝之路",
+        "category": "MMO",
+        "company": "安徽雷虎网络科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 39,
+        "name": "开心找不停",
+        "category": "其他",
+        "company": "广州池骋网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 40,
+        "name": "多乐升级",
+        "category": "棋牌",
+        "company": "北京蓝色创想网络科技有限责任公司",
+        "change": "↓1",
+        "changeValue": -1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 41,
+        "name": "欢乐战三国",
+        "category": "卡牌RPG",
+        "company": "海南哎呦互娱网络科技有限公司",
+        "change": "↑7",
+        "changeValue": 7,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 42,
+        "name": "赵云与阿斗",
+        "category": "其他",
+        "company": "北京蜜獾兄弟科技有限公司",
+        "change": "↓12",
+        "changeValue": -12,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 43,
+        "name": "工匠小能手",
+        "category": "益智",
+        "company": "深圳市统掌科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 44,
+        "name": "真消不过你",
+        "category": "益智",
+        "company": "广州小贝科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 45,
+        "name": "暴走植物园",
+        "category": "塔防",
+        "company": "海南椰路信息科技有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 46,
+        "name": "吃碰大消除",
+        "category": "消除",
+        "company": "厦门登游科技有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 47,
+        "name": "神器传说",
+        "category": "放置RPG",
+        "company": "深圳市拾光筑梦文化传媒有限公司",
+        "change": "↓14",
+        "changeValue": -14,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 48,
+        "name": "道友来挖宝",
+        "category": "放置RPG",
+        "company": "深圳雷霆信息技术有限公司",
+        "change": "↑2",
+        "changeValue": 2,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 49,
+        "name": "再闯这一关",
+        "category": "其他",
+        "company": "广州小贝科技有限公司",
+        "change": "↑5",
+        "changeValue": 5,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 50,
+        "name": "阿皮大冒险",
+        "category": "其他",
+        "company": "北京豪腾创想科技有限公司",
+        "change": "↓10",
+        "changeValue": -10,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 51,
+        "name": "保卫向日葵",
+        "category": "塔防",
+        "company": "深圳市一起梦游科技有限公司",
+        "change": "↑36",
+        "changeValue": 36,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 52,
+        "name": "妖怪金手指",
+        "category": "卡牌RPG",
+        "company": "霍尔果斯天翔信息技术有限公司",
+        "change": "↓30",
+        "changeValue": -30,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 53,
+        "name": "幻想仙灵",
+        "category": "ARPG",
+        "company": "广州熠游网络科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 54,
+        "name": "我的防线",
+        "category": "塔防",
+        "company": "杭州烈酷科技有限公司",
+        "change": "↑45",
+        "changeValue": 45,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 55,
+        "name": "时光大爆炸",
+        "category": "模拟经营",
+        "company": "安徽盈趣网络科技有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 56,
+        "name": "西游除妖",
+        "category": "卡牌RPG",
+        "company": "广州大蓝网络科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 57,
+        "name": "下方了",
+        "category": "塔防",
+        "company": "深圳飞鱼星空科技有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 58,
+        "name": "指尖王国",
+        "category": "SLG/策略",
+        "company": "深圳市掌娱趣科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 59,
+        "name": "永夜起源",
+        "category": "卡牌RPG",
+        "company": "海南书慕网络科技有限公司",
+        "change": "↓10",
+        "changeValue": -10,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 60,
+        "name": "就你眼神好",
+        "category": "其他",
+        "company": "北京起跃文化有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 61,
+        "name": "这关难不难",
+        "category": "益智",
+        "company": "海南麦豆信息科技有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 62,
+        "name": "百炼英雄",
+        "category": "ARPG",
+        "company": "深圳市九九互动科技有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 63,
+        "name": "向末日开炮",
+        "category": "SLG/策略",
+        "company": "海南游椰科技有限公司",
+        "change": "↓10",
+        "changeValue": -10,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 64,
+        "name": "悟空别走",
+        "category": "其他",
+        "company": "湖南中昱智云物联科技有限公司",
+        "change": "↓3",
+        "changeValue": -3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 65,
+        "name": "动脑闯万关",
+        "category": "益智",
+        "company": "广州宝莉科技有限公司",
+        "change": "↑13",
+        "changeValue": 13,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 66,
+        "name": "手机反恐特别行动",
+        "category": "射击",
+        "company": "成都疾风劲趣科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 67,
+        "name": "占城大师",
+        "category": "塔防",
+        "company": "武汉多趣信息技术有限公司",
+        "change": "↓4",
+        "changeValue": -4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 68,
+        "name": "抓大鹅",
+        "category": "消除",
+        "company": "青岛蓝飞互娱科技股份有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 69,
+        "name": "塔塔冒险队",
+        "category": "塔防",
+        "company": "上海莉莉丝计算机技术有限公司",
+        "change": "↑25",
+        "changeValue": 25,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 70,
+        "name": "杜拉拉升职记",
+        "category": "模拟经营",
+        "company": "苏州沁游网络科技有限公司",
+        "change": "↑9",
+        "changeValue": 9,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 71,
+        "name": "消除我最猛",
+        "category": "其他",
+        "company": "海南乐果互娱科技有限公司",
+        "change": "↑19",
+        "changeValue": 19,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 72,
+        "name": "青云诀之伏魔",
+        "category": "MMO",
+        "company": "海南青时信息技术有限公司",
+        "change": "↑1",
+        "changeValue": 1,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 73,
+        "name": "天命行者",
+        "category": "卡牌RPG",
+        "company": "广州大蓝网络科技有限公司",
+        "change": "↓14",
+        "changeValue": -14,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 74,
+        "name": "掼蛋",
+        "category": "棋牌",
+        "company": "杭州边锋网络技术有限公司",
+        "change": "↓5",
+        "changeValue": -5,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 75,
+        "name": "斗阵序列",
+        "category": "塔防",
+        "company": "成都游徕科技有限公司",
+        "change": "↓8",
+        "changeValue": -8,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 76,
+        "name": "看谁先上车",
+        "category": "其他",
+        "company": "长沙四五互娱网络科技有限公司",
+        "change": "↓2",
+        "changeValue": -2,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 77,
+        "name": "斗罗大陆：传承",
+        "category": "ARPG",
+        "company": "广州盈心网络科技有限公司",
+        "change": "↑19",
+        "changeValue": 19,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 78,
+        "name": "勇者突围",
+        "category": "ARPG",
+        "company": "广州轻游信息科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 79,
+        "name": "大话西游：归来",
+        "category": "放置RPG",
+        "company": "杭州网易雷火科技有限公司",
+        "change": "↓17",
+        "changeValue": -17,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 80,
+        "name": "三界降妖录",
+        "category": "卡牌RPG",
+        "company": "广州联动网络科技有限公司",
+        "change": "↑4",
+        "changeValue": 4,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 81,
+        "name": "第七大道新弹弹堂",
+        "category": "卡牌RPG",
+        "company": "深圳第七大道科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 82,
+        "name": "三国大冒险",
+        "category": "卡牌RPG",
+        "company": "广州天纵信息技术有限公司",
+        "change": "↑3",
+        "changeValue": 3,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 83,
+        "name": "战龙之怒",
+        "category": "ARPG",
+        "company": "杭州悦玩互娱网络科技有限公司",
+        "change": "↓12",
+        "changeValue": -12,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 84,
+        "name": "又消麻了",
+        "category": "消除",
+        "company": "海南麦豆信息科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 85,
+        "name": "心跳陷落",
+        "category": "卡牌RPG",
+        "company": "苏州沁游网络科技有限公司天璇分公司",
+        "change": "↓13",
+        "changeValue": -13,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 86,
+        "name": "极限萌怪",
+        "category": "卡牌RPG",
+        "company": "霍尔果斯天翔信息技术有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 87,
+        "name": "单挑排球",
+        "category": "其他",
+        "company": "武汉爱物极物科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 88,
+        "name": "战影破穹",
+        "category": "其他",
+        "company": "杭州悦忻网络科技有限公司",
+        "change": "↓22",
+        "changeValue": -22,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 89,
+        "name": "无限轮回",
+        "category": "ARPG",
+        "company": "海南易多量科技有限公司",
+        "change": "稳定",
+        "changeValue": 0,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 90,
+        "name": "霸途",
+        "category": "其他",
+        "company": "杭州上趣网络科技有限公司",
+        "change": "↓30",
+        "changeValue": -30,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 91,
+        "name": "一路狂飙",
+        "category": "塔防",
+        "company": "世熠网络科技（上海）有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 92,
+        "name": "奇幻果园",
+        "category": "其他",
+        "company": "杭州锦泽文化创意有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 93,
+        "name": "董小姐的十段恋爱",
+        "category": "益智",
+        "company": "海南顺福科技有限公司",
+        "change": "↓16",
+        "changeValue": -16,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 94,
+        "name": "王者之弈",
+        "category": "卡牌RPG",
+        "company": "海南椰路信息科技有限公司",
+        "change": "↓51",
+        "changeValue": -51,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 95,
+        "name": "我要当城主",
+        "category": "其他",
+        "company": "广西天牛信息技术有限公司",
+        "change": "↓19",
+        "changeValue": -19,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 96,
+        "name": "战将传说",
+        "category": "其他",
+        "company": "杭州悦昭网络科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 97,
+        "name": "梦幻西游网页版",
+        "category": "放置RPG",
+        "company": "广州网易计算机系统有限公司",
+        "change": "↓14",
+        "changeValue": -14,
+        "isCrossPlatform": true
+      },
+      {
+        "rank": 98,
+        "name": "楚新钓",
+        "category": "放置RPG",
+        "company": "海南易多量科技有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 99,
+        "name": "梦仙灵",
+        "category": "ARPG",
+        "company": "广州信跃网络技术有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      },
+      {
+        "rank": 100,
+        "name": "最强斗王",
+        "category": "卡牌RPG",
+        "company": "广西天牛信息技术有限公司",
+        "change": "新进榜",
+        "changeValue": 999,
+        "isCrossPlatform": false
+      }
+    ]
+  },
+  "simulation": {
+    "wxCount": 20,
+    "dyCount": 11,
+    "wxTop10": 3,
+    "wxTop20": 6,
+    "dyTop10": 4,
+    "dyTop20": 7,
+    "wxReps": "浪漫餐厅、向往的生活",
+    "dyReps": "我在古代有座城、肥鹅美食街",
+    "games": [
+      {
+        "name": "我在古代有座城",
+        "company": "安徽盈趣网络科技有限公司",
+        "mergePlay": "模拟经营",
+        "theme": "生活模拟",
+        "wxRank": 23,
+        "dyRank": 2,
+        "diff": "抖音领先21位"
+      },
+      {
+        "name": "浪漫餐厅",
+        "company": "北京柠檬微趣科技股份有限公司",
+        "mergePlay": "合成+剧情经营",
+        "theme": "餐厅改造",
+        "wxRank": 3,
+        "dyRank": 6,
+        "diff": "微信领先3位"
+      },
+      {
+        "name": "肥鹅美食街",
+        "company": "北京豪腾创想科技有限公司",
+        "mergePlay": "二合+模拟经营",
+        "theme": "美食街",
+        "wxRank": 21,
+        "dyRank": 4,
+        "diff": "抖音领先17位"
+      },
+      {
+        "name": "向往的生活",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "mergePlay": "二合+田园综艺IP",
+        "theme": "田园综艺",
+        "wxRank": 5,
+        "dyRank": 5,
+        "diff": "排名接近"
+      },
+      {
+        "name": "向末日开炮",
+        "company": "海南易多量科技有限公司",
+        "mergePlay": "塔防+模拟经营",
+        "theme": "末日重建",
+        "wxRank": 8,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "花札物语",
+        "company": "深圳彩苻科技有限公司",
+        "mergePlay": "种植+插花+花店经营",
+        "theme": "花艺治愈",
+        "wxRank": 11,
+        "dyRank": 26,
+        "diff": "微信领先15位"
+      },
+      {
+        "name": "梦幻消除战",
+        "company": "广州喜势网络科技有限公司",
+        "mergePlay": "消除+茶楼经营",
+        "theme": "国风茶楼",
+        "wxRank": 16,
+        "dyRank": 14,
+        "diff": "抖音领先2位"
+      },
+      {
+        "name": "时尚百货城",
+        "company": "深圳市爱的番茄科技有限公司",
+        "mergePlay": "模拟经营+连锁",
+        "theme": "商场经营",
+        "wxRank": 64,
+        "dyRank": 15,
+        "diff": "抖音领先49位"
+      },
+      {
+        "name": "我的花园世界",
+        "company": "厦门麟贝互娱科技有限公司",
+        "mergePlay": "二合+模拟经营",
+        "theme": "花园种花",
+        "wxRank": 18,
+        "dyRank": 27,
+        "diff": "微信领先9位"
+      },
+      {
+        "name": "空格之境",
+        "company": "江西启游互动科技有限公司",
+        "mergePlay": "二合+纺织经营",
+        "theme": "江南纺织",
+        "wxRank": 24,
+        "dyRank": 19,
+        "diff": "抖音领先5位"
+      },
+      {
+        "name": "奇幻果园",
+        "company": "杭州锦泽文化创意有限公司",
+        "mergePlay": "种植+合成",
+        "theme": "奇幻果园",
+        "wxRank": 31,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "QQ经典农场",
+        "company": "深圳市腾讯计算机系统有限公司",
+        "mergePlay": "社交+偷菜",
+        "theme": "田园农场",
+        "wxRank": 42,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "秘密花园HD",
+        "company": "深圳天苻科技有限公司",
+        "mergePlay": "模拟经营",
+        "theme": "生活模拟",
+        "wxRank": 51,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "时光大爆炸",
+        "company": "安徽盈趣网络科技有限公司",
+        "mergePlay": "模拟经营+RPG",
+        "theme": "穿越经营",
+        "wxRank": "-",
+        "dyRank": 55,
+        "diff": "仅抖音"
+      },
+      {
+        "name": "海盗来了",
+        "company": "北京豪腾创想科技有限公司",
+        "mergePlay": "建造+掠夺",
+        "theme": "海盗冒险",
+        "wxRank": 58,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "肥鹅健身房",
+        "company": "北京豪腾创想科技有限公司",
+        "mergePlay": "二合+模拟经营",
+        "theme": "健身房",
+        "wxRank": 62,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "杜拉拉升职记",
+        "company": "苏州沁游网络科技有限公司",
+        "mergePlay": "模拟养成+剧情换装",
+        "theme": "都市职场",
+        "wxRank": "-",
+        "dyRank": 70,
+        "diff": "仅抖音"
+      },
+      {
+        "name": "改装大作战",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "mergePlay": "二合+改装经营",
+        "theme": "车辆改装",
+        "wxRank": 72,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "这城有良田",
+        "company": "上海益玩网络科技有限公司",
+        "mergePlay": "模拟经营+种田",
+        "theme": "古代种田",
+        "wxRank": 80,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "去有梦的小岛",
+        "company": "深圳市必凡娱乐科技有限公司",
+        "mergePlay": "岛屿建设+休闲",
+        "theme": "海岛经营",
+        "wxRank": 83,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "小岛有晴天",
+        "company": "武汉达友网络科技有限公司",
+        "mergePlay": "模拟经营",
+        "theme": "生活模拟",
+        "wxRank": 91,
+        "dyRank": "-",
+        "diff": "仅微信"
+      },
+      {
+        "name": "美职篮篮球世界",
+        "company": "深圳市柚游信息技术有限公司",
+        "mergePlay": "模拟经营",
+        "theme": "生活模拟",
+        "wxRank": 92,
+        "dyRank": "-",
+        "diff": "仅微信"
+      }
+    ]
+  },
+  "charts": {
+    "cats": [
+      "卡牌RPG",
+      "模拟经营",
+      "塔防",
+      "放置RPG",
+      "ARPG",
+      "益智",
+      "其他",
+      "SLG/策略",
+      "MMO",
+      "棋牌",
+      "消除",
+      "合成消除",
+      "射击"
+    ],
+    "wx": [
+      22,
+      20,
+      9,
+      9,
+      7,
+      5,
+      1,
+      6,
+      9,
+      7,
+      3,
+      1,
+      1
+    ],
+    "dy": [
+      15,
+      11,
+      14,
+      9,
+      10,
+      10,
+      14,
+      6,
+      2,
+      2,
+      5,
+      1,
+      1
+    ]
+  },
+  "movers": [
+    {
+      "name": "英雄没有闪",
+      "platform": "抖音",
+      "category": "ARPG",
+      "rise": 54,
+      "company": "广州盈心网络科技有限公司",
+      "insight": "ARPG（广州盈心），抖音 #32（单日 <b>↑54</b>、周环比 +12，44→32）／微信 81→69（+12）——<b>两端同向，日幅远大于周幅</b>"
+    },
+    {
+      "name": "我的防线",
+      "platform": "抖音",
+      "category": "塔防",
+      "rise": 45,
+      "company": "杭州烈酷科技有限公司",
+      "insight": "塔防（杭州烈酷），抖音 #54（单日 <b>↑45</b>、<b>周环比 −11</b>，43→54）——<b>典型日涨周跌</b>，当天回抽改不了整周回落"
+    },
+    {
+      "name": "保卫向日葵",
+      "platform": "抖音",
+      "category": "塔防",
+      "rise": 36,
+      "company": "深圳市一起梦游科技有限公司",
+      "insight": "塔防（深圳一起梦游），抖音 #51（单日 ↑36、周环比约 +23）——塔防端少见的日内放量"
+    },
+    {
+      "name": "俱乐大玩家",
+      "platform": "抖音",
+      "category": "益智",
+      "rise": 29,
+      "company": "海南临游科技有限公司",
+      "insight": "益智（海南临游），抖音 #9（单日 <b>↑29</b>、周环比 +21，30→9）——<b>刚进 Top10 的腰部黑马</b>"
+    },
+    {
+      "name": "塔塔冒险队",
+      "platform": "抖音",
+      "category": "塔防",
+      "rise": 25,
+      "company": "上海莉莉丝计算机技术有限公司",
+      "insight": "卡牌RPG（上海莉莉丝），微信 #54（单日 ↑19、周环比 +20，74→54）／抖音 #69（↑25、周 +23）——<b>两端同向，日／周同向</b>"
+    },
+    {
+      "name": "闯了一关",
+      "platform": "抖音",
+      "category": "益智",
+      "rise": 22,
+      "company": "武汉千勋科技有限公司",
+      "insight": "消除（武汉千勋），抖音 #23（单日 ↑22、本周新面孔无周环比基准）——新进百强即到 #23"
+    },
+    {
+      "name": "奇幻果园",
+      "platform": "微信",
+      "category": "模拟经营",
+      "rise": 19,
+      "company": "杭州锦泽文化创意有限公司",
+      "insight": "模拟经营（杭州锦泽），微信 #31（单日 <b>↑19</b>、周环比 +22，53→31）——日／周同向，腰部放量"
+    },
+    {
+      "name": "塔塔冒险队",
+      "platform": "微信",
+      "category": "卡牌RPG",
+      "rise": 19,
+      "company": "上海莉莉丝计算机技术有限公司",
+      "insight": "卡牌RPG（上海莉莉丝），微信 #54（单日 ↑19、周环比 +20，74→54）／抖音 #69（↑25、周 +23）——<b>两端同向，日／周同向</b>"
+    },
+    {
+      "name": "消除我最猛",
+      "platform": "抖音",
+      "category": "其他",
+      "rise": 19,
+      "company": "海南乐果互娱科技有限公司",
+      "insight": "其他（海南乐果互娱科技有限公司），本周 #71（↑19）"
+    },
+    {
+      "name": "斗罗大陆：传承",
+      "platform": "抖音",
+      "category": "ARPG",
+      "rise": 19,
+      "company": "广州盈心网络科技有限公司",
+      "insight": "放置RPG（广州盈心），抖音 #77（单日 ↑19）——榜尾回抽"
+    },
+    {
+      "name": "三国志幻想大陆",
+      "platform": "微信",
+      "category": "卡牌RPG",
+      "rise": 18,
+      "company": "广州龙畅网络科技有限公司",
+      "insight": "卡牌RPG（广州龙畅），微信 #30（单日 ↑18）——回到腰部中段"
+    },
+    {
+      "name": "秘密花园HD",
+      "platform": "微信",
+      "category": "模拟经营",
+      "rise": 17,
+      "company": "深圳天苻科技有限公司",
+      "insight": "模拟经营（深圳天苻），微信 #51（单日 ↑17）——腰部回抽"
+    },
+    {
+      "name": "动脑闯万关",
+      "platform": "抖音",
+      "category": "益智",
+      "rise": 13,
+      "company": "广州宝莉科技有限公司",
+      "insight": "益智（广州宝莉科技有限公司），本周 #65（↑13）"
+    }
+  ],
+  "policies": {
+    "_combinedHtml": "<div class=\"policy-box wx\" style=\"border-left-color:#1e3a8a;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#1e3a8a;\">微信小游戏平台</h4>\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#e3f2fd;color:#0d47a1;border:1px solid #90caf9;font-size:11px;font-weight:700;margin-right:8px;\">本期新增 · 12/16 生效</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">视频号短视频 CPS 创作者分成激励新方案</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">生效</b>官方文档 12/14 更新，<b>2026-12-16 起至 2027-06-30</b>；加热与直播 CPS 激励金政策维持 2026-01-01 至 2027-12-31</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">变化</b>仅调整「短视频 CPS（自然量）」通路；激励对象由\"开发者加热金\"改为<b>创作者现金分成</b>，开发者无需操作、平台自动生效</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">比例</b>IAA 新进分成 30%→55%（整体 55%~70%，<b>+25%</b>）、回流 0→25%；IAP 新进 30%→70%（整体 70%~85%，<b>+40%</b>）、回流 0→40%</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">门槛</b>新增\"新进流水／回流流水\"定义；回流分成<b>需开发者配置回流分成比例</b>才可享受</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>CPS 通路进入流水不再发放加热金（原 IAA 35%/40%、IAP 10%），也不再计入基础激励金与首发激励；靠达人挂链分发的产品要重算投放与分成结构</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/channels-operational.html\" target=\"_blank\">微信开放文档 · 视频号激励政策（最后编辑 2026-12-14）</a></div>\n  </div>\n\n  <div class=\"policy-box dy\" style=\"border-left-color:#f59e0b;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#e65100;\">抖音小游戏平台</h4>\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#fff3e0;color:#e65100;border:1px solid #ffcc80;font-size:11px;font-weight:700;margin-right:8px;\">暂无新增 · 在行</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">任务金 12/31 到期，剩 13 天</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">状态</b>官方规则页本周无修订，施行期仍为<b>2026-11-01 至 2026-12-31</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">条款</b>发行人／一口价：广告收入补 <b>20%</b>、符合减免版条件的内购结算基数补 <b>10%</b>；投广场景 IAA <b>5%</b>／IAP <b>5%</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">门槛</b>投广档需上一半月周期发行人＋一口价广告与内购（分成前）总收入 <b>≥1 万元</b></div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>12 月是政策最后一个完整月，投放排期与对账需在 12/31 前收口</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-task-reward-rules\" target=\"_blank\">抖音开放平台 · 小游戏任务金限时激励活动规则</a></div>\n  </div>\n\n  <div class=\"policy-box\" style=\"border-left-color:#9e9e9e;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#616161;\">版号批次</h4>\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#f5f5f5;color:#616161;border:1px solid #e0e0e0;font-size:11px;font-weight:700;margin-right:8px;\">暂无</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">12 月批次未发布</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">状态</b>本期无新增审批信息，本周官方渠道未见 12 月批次</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">现行</b>11 月批次已于 11/30 公布</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>12 月新品仍按已获批版号排期，无新增号源可用</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://www.nppa.gov.cn/bsfw/jggs/yxspjg/\" target=\"_blank\">国家新闻出版署 · 游戏审批结果</a></div>\n  </div>\n\n  <div class=\"policy-box\" style=\"border-left-color:#dc2626;\">\n    <h4 style=\"margin:0 0 4px;font-size:15px;color:#b71c1c;\">到期日历</h4>\n    <div style=\"margin:14px 0 4px;\">\n      <span style=\"display:inline-block;padding:1px 8px;border-radius:3px;background:#ffebee;color:#b71c1c;border:1px solid #ef9a9a;font-size:11px;font-weight:700;margin-right:8px;\">剩 13 天</span>\n      <span style=\"font-weight:700;font-size:14px;color:#212121;\">三项激励同于 12/31 截止</span>\n    </div>\n    <div style=\"font-size:13px;line-height:1.95;color:#37474f;\">\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">抖音</b>小游戏任务金：2026-11-01 至 12-31</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">微信①</b>小游戏 PC 激励：2026 年度政策，统计期至 12-31，PC 内购净流水 10% 配置为广告金额度</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">微信②</b>小游戏 iOS 限时激励：MAPP 计划内苹果内购流水，技术服务费限时减免，约 88%（以苹果结算为准），12-31 截止</div>\n      <div><b style=\"display:inline-block;width:66px;color:#546e7a;\">影响</b>12 月投放同时影响三笔额度的结算与考核；PC 激励按月考核，月度直投不能停</div>\n    </div>\n    <div style=\"font-size:11px;color:#78909c;margin-top:6px;\">来源：<a href=\"https://developers.weixin.qq.com/minigame/introduction/commercialization/guide/virtual-payment.html\" target=\"_blank\">微信小游戏虚拟支付激励政策</a>／<a href=\"https://developer.open-douyin.com/docs/resource/zh-CN/mini-game/guide/business-guide/revenue/sharingclause/game-task-reward-rules\" target=\"_blank\">抖音开放平台 · 任务金规则</a></div>\n  </div>"
+  },
+  "marketing": {},
+  "trends": [
+    {
+      "title": "老 IP 内容事件的退潮速度，和抬升速度一样快",
+      "content": "《三国杀》从上期双端 #1／#2 到本期微信 #26、抖音 #10，年终福利季结束后第一个完整周即回落。头部上量三种机制要分开看：内容事件（三国杀，退潮）、双端稳步上行（灵画师）、单端冲顶（疯狂水世界）。判断事件驱动产品的水位，要看活动结束后一周，不能把峰值周当常态。"
+    },
+    {
+      "title": "腰部稳住、头部继续收窄，是两个方向",
+      "content": "跨平台款数持平 48（未归一 47），但双端 Top20 共同款 10→8（−2）。同时在两端上榜的产品数没变，但同时挤进两端头部的更少了。一版通投对腰部产品更划算；头部产品要按端单独排期。"
+    },
+    {
+      "title": "模拟经营从缩底有头回到席位扩张＋头部回归",
+      "content": "席位 10→13、款数 28→31，是本期唯一两端同向加厚的品类，两端最高位回到微信 #3／抖音 #2。《我在古代有座城》《花札物语》贡献新增席位。席位回升不等于全面起势，要看下周两端前三能否守住。"
+    },
+    {
+      "title": "卡牌RPG 款数第一，但席位从 7 退到 4",
+      "content": "主因《三国杀》双端退潮、《咸鱼之王》《造化仙府》掉出微信 Top20。微信仍有 22 款居款数首位，说明中重度供给仍在，只是没能在头部兑现。判断品类要看席位，不只看款数。"
+    },
+    {
+      "title": "政策变量：视频号 CPS 从补开发者转向补创作者",
+      "content": "12/16 生效的新方案把短视频 CPS 激励改成创作者现金分成（IAA +25%、IAP +40%），开发者不再拿该通路加热金。靠达人挂链分发的产品要重算投放与分成结构；回流分成还需主动配置比例才生效。"
+    }
+  ],
+  "top20Insight": "双平台共同 Top20（8 款，上期 10 款，−2）：向僵尸开炮、三国：冰河时代、浪漫餐厅、灵画师、向往的生活、甄嬛传：归来、疯狂水世界、梦幻消除战。<b>微信 Top20</b>中模拟经营 6 席、塔防 4 席、SLG/策略 3 席、益智 2 席、卡牌RPG 1 席、放置RPG 1 席、ARPG 1 席、棋牌 1 席、MMO 1 席；<b>抖音 Top20</b>中模拟经营 7 席、SLG/策略 3 席、放置RPG 3 席、卡牌RPG 3 席、益智 2 席、ARPG 1 席、塔防 1 席——<b>40 席全部落到明确品类，「其他」归零</b>。<b>本期最该记的四件事</b>：①<b>三国杀双端退潮</b>（微信 2→26、抖音 1→10）；②<b>模拟经营 10→13、卡牌RPG 7→4</b>，前者靠《我在古代有座城》《花札物语》回补、后者主因三国杀退潮；③<b>腰部稳住、头部继续收窄</b>——跨平台 48→48、Top20 共同款 10→8；④<b>席位扩张＋头部回归</b>——模拟经营两端最高位回到 #3／#2。⚠️ 口径提示：双端「变化」列是<b>较昨日</b>，《我的防线》抖音日 ↑45／周 −11，日涨周跌，两种口径不可混用。",
+  "simConclusion": "模拟经营仍是<strong>双端 Top20 席位第一的品类，本期是席位扩张＋头部回归</strong>：微信 <strong>20 款</strong>、Top20 占 <strong>6 席</strong>（浪漫餐厅 #3、向往的生活 #5、向末日开炮 #8、花札物语 #11、梦幻消除战 #16、我的花园世界 #18）；抖音 <strong>11 款</strong>、Top20 占 <strong>7 席</strong>（我在古代有座城 #2、肥鹅美食街 #4、向往的生活 #5、浪漫餐厅 #6、梦幻消除战 #14、时尚百货城 #15、空格之境 #19）。<strong>两端合计 13 席居第一，领先第二名（SLG/策略 6 席）7 席</strong>。<br><strong>① 席位净增 3 席</strong>：《我在古代有座城》抖音 11→2、《花札物语》微信新进 #11、《我的花园世界》回到微信 #18；两端最高位回到微信 #3、抖音 #2，<strong>前三重新有产品站住</strong>。<br><strong>② 两端重合 3 款</strong>：向往的生活、浪漫餐厅、梦幻消除战；《空格之境》抖音 #19、微信端仍在边缘徘徊。<br><strong>③ 款数与席位同升</strong>：微信 20 款（+2）、抖音 11 款（+1），合计 31 款；同周《造化仙府》微信 9→25 很抢眼，但它归<strong>放置RPG</strong>，不计入本品类。<br><strong>组合策略</strong>：模拟经营本期是唯一两端同向加厚的品类，可作底仓且头部有支撑——判断能否延续要看下周两端前三是否守得住。<strong>⚠️ 归类敏感</strong>：《疯狂水世界》改归模拟经营则为 14 席（微信 6／抖音 8）、SLG 5 席，\"席位第一\"不变。",
+  "catDesc": "微信端：<span class=\"hl\">卡牌RPG（22 款）连续第三期第一</span>，模拟经营（20 款）第二，塔防（9 款）第三，MMO 9 款、放置RPG 9 款、ARPG 7 款、棋牌 7 款、SLG/策略 6 款、益智 5 款、消除 3 款、其他 1 款、合成消除 1 款、射击 1 款。抖音端：卡牌RPG 15 款居首，塔防 14 款、其他 14 款、模拟经营 11 款、ARPG 10 款、益智 10 款、放置RPG 9 款、SLG/策略 6 款、消除 5 款、MMO 2 款、棋牌 2 款、合成消除 1 款、射击 1 款。<span class=\"hl\">本期两端最本质的变化：模拟经营是唯一两端同向加厚的品类</span>——微信模拟经营 18→20（<b>+2</b>）、SLG/策略 5→6（+1）、ARPG 5→7（+2），塔防 11→9（−2）、消除 5→3（−2）、MMO 10→9（−1）；抖音模拟经营 10→11（<b>+1</b>）、卡牌RPG 13→15（+2）、放置RPG 8→9（+1），塔防 18→14（<b>−4</b>）、SLG/策略 8→6（−2）、MMO 3→2（−1）。<b>除模拟经营外，两端同向加厚的品类没有出现</b>——卡牌RPG 抖音 +2 但微信持平，塔防两端齐减。这与\"跨平台覆盖持平、头部重合收窄\"一致：腰部各自轮换。跨平台 48 款（未归一 47，上期 48）、双端 Top20 共同款 8 款（上期 10）。",
+  "surgeConclusion": "本期<b>双端平台「变化」列均正常生成</b>，口径为<b>较昨日</b>：微信 <b>↑21／↓58／稳定 8／新进榜 12／霸榜 1</b>，抖音 <b>↑41／↓43／稳定 4／新进榜 12</b>；波动 ≥10 位的 <b>微信升 4／降 9、抖音升 9／降 20</b>——两端都是下降端更重，抖音尤甚。<br><b>★ 升幅端</b>：微信《奇幻果园》↑19（#31）、《塔塔冒险队》↑19（#54）、《三国志幻想大陆》↑18（#30）；抖音《英雄没有闪》↑54（#32）、《我的防线》↑45（#54）、《保卫向日葵》↑36（#51）、《俱乐大玩家》↑29（#9）。<b>抖音日内升幅显著大于微信</b>，但多为腰部回抽。<br><b>★ 降幅端</b>：微信《指尖王国》↓19（#96）、《王者舰队》↓19（#97）、《心跳陷落》↓18（#98）；抖音《王者之弈》↓51（#94）、《妖怪金手指》↓30（#52）、《霸途》↓30（#90）。<br><b>★ 口径区分</b>：平台「新进榜」标签微信 12 款、抖音 12 款，但按两期名单逐款比对，<b>本周实际新出现在 Top100 的是微信 10 款、抖音 14 款</b>——不可把「新进榜 12 款」说成「本周新增 12 款」。<br><b>★ 周环比补充</b>：微信 <b>15 升／12 降</b>——武侠大明星 30→7（+23）、奇幻果园 53→31（+22）、塔塔冒险队 74→54（+20）；抖音 <b>16 升／12 降</b>——武侠大明星 56→22（+34）、道友来挖宝 80→48（+32）、百炼英雄 93→62（+31）。<b>日／周反向</b>：《我的防线》抖音日 ↑45／周 −11（43→54），《武侠大明星》抖音日 ↓15／周 +34（56→22）；两种口径不可混用。",
+  "gameAnalysis": [
+    {
+      "name": "灵画师",
+      "platform": "双端",
+      "rank": "微信 #4 / 抖音 #3",
+      "category": "ARPG",
+      "company": "广州光游网络科技有限公司",
+      "summary": "<b>本期唯一双端同周进前三的头部。</b>微信 15→4（<b>+11</b>）、抖音 13→3（<b>+10</b>），两端单日为「稳定／↓2」，上行发生在周内。",
+      "details": [
+        {
+          "label": "榜单表现",
+          "content": "微信畅销榜 <b>#4</b>（周环比 15→4，<b>+11</b>）；抖音畅销榜 <b>#3</b>（单日 ↓2、周环比 13→3，<b>+10</b>）。两端同向上行且幅度接近。"
+        },
+        {
+          "label": "核心融合玩法",
+          "content": "<b>ARPG</b>：平台描述称\"RPG 赛道头部产品，近期月均流水千万以上级别，有稳定玩家群体\"，以轻量化表达承接动作体验。"
+        },
+        {
+          "label": "核心题材",
+          "content": "<b>修仙／东方玄幻</b>，与本期的《造化仙府》（放置RPG）题材相近但玩法不同。"
+        },
+        {
+          "label": "对标竞品",
+          "content": "ARPG 双端 Top20 仅 <b>2 席</b>（微信 1 + 抖音 1），两席都是它——<b>单品扛品类</b>，一站住即为品类天花板。"
+        },
+        {
+          "label": "发行商背景",
+          "content": "广州光游网络科技有限公司，两端同一主体，投放与回收可统一核算。"
+        },
+        {
+          "label": "爆款原因",
+          "content": "①本期无新事件，属\"无事件周的自然上行\"；②与《三国杀》的事件退潮对照明显。<b>观察点</b>：下周能否守住前五，是判断它是趋势还是反弹的关键。"
+        }
+      ],
+      "charts": [
+        {
+          "chart": "微信畅销榜",
+          "rank": 4,
+          "change": "稳定"
+        },
+        {
+          "chart": "抖音畅销榜",
+          "rank": 3,
+          "change": "↓2"
+        }
+      ]
+    },
+    {
+      "name": "我在古代有座城",
+      "platform": "双端",
+      "rank": "抖音 #2 / 微信 #23",
+      "category": "模拟经营",
+      "company": "安徽盈趣网络科技有限公司",
+      "summary": "<b>抖音端本期最大头部跃升之一，微信端从掉出百强回到 #23。</b>抖音 11→2（<b>+9</b>），两端同向修复。",
+      "details": [
+        {
+          "label": "榜单表现",
+          "content": "抖音畅销榜 <b>#2</b>（单日 ↑2、周环比 11→2，<b>+9</b>）；微信畅销榜 <b>#23</b>（本周新面孔，无周环比基准）。"
+        },
+        {
+          "label": "核心融合玩法",
+          "content": "<b>模拟经营</b>：古风医馆经营外壳，底层为海外原版 Last Asylum: Plague（瘟疫医生题材）的国内本土化换皮。"
+        },
+        {
+          "label": "核心题材",
+          "content": "<b>古风／医馆</b>，与原版中世纪黑死病题材对应，做了国内受众适配。"
+        },
+        {
+          "label": "对标竞品",
+          "content": "模拟经营双端 Top20 席位由 10 回到 <b>13</b>，它一款贡献抖音端头部跃升，是席位回升的主要来源之一。"
+        },
+        {
+          "label": "发行商背景",
+          "content": "安徽盈趣网络科技有限公司；海外原版由 37GAMES GLOBAL 发行，国内版本为本土化改编（详见竞品关注模块产品渊源）。"
+        },
+        {
+          "label": "爆款原因",
+          "content": "①两端同向修复说明投放与回收同步；②古风经营题材本期在微信、抖音均有供给缺口。<b>观察点</b>：抖音 #2 能否守住，微信能否从 #23 继续上探。"
+        }
+      ],
+      "charts": [
+        {
+          "chart": "微信畅销榜",
+          "rank": 23,
+          "change": "新进"
+        },
+        {
+          "chart": "抖音畅销榜",
+          "rank": 2,
+          "change": "↑2"
+        }
+      ]
+    },
+    {
+      "name": "疯狂水世界",
+      "platform": "双端",
+      "rank": "抖音 #1 / 微信 #15",
+      "category": "SLG/策略",
+      "company": "益世界网络科技有限公司",
+      "summary": "<b>重回抖音 #1，但微信端原地踏步。</b>抖音 3→1（+2）、微信 14→15（−1），单端冲顶、另一端不动。",
+      "details": [
+        {
+          "label": "榜单表现",
+          "content": "抖音畅销榜 <b>#1</b>（单日 ↑2、周环比 3→1，<b>+2</b>）；微信畅销榜 <b>#15</b>（周环比 14→15，−1）。"
+        },
+        {
+          "label": "核心融合玩法",
+          "content": "<b>SLG/策略（模拟经营＋末日生存）</b>：平台描述称\"策略品类头部产品，日均流水百万量级，发行人短视频吸量，近 14 天 GMV 增幅 40%\"（平台描述，非第三方审计）。"
+        },
+        {
+          "label": "核心题材",
+          "content": "<b>末日／海洋生存</b>，与本期其他 SLG 题材差异明显。"
+        },
+        {
+          "label": "对标竞品",
+          "content": "SLG/策略双端 Top20 共 <b>6 席</b>（3+3）；它抖音 #1、微信 #15，是本期\"跨端背离\"最典型的样本。"
+        },
+        {
+          "label": "发行商背景",
+          "content": "益世界网络科技有限公司。"
+        },
+        {
+          "label": "爆款原因",
+          "content": "①单端冲顶的另一面是跨端背离——同一款两端一个 #1、一个 #15，跨端排期不能按同一张表走；②它是本期\"归类敏感\"核心样本：按 SLG 归则模拟经营 13 席、按平台标签归模拟经营则 14 席，席位第一都不变。"
+        }
+      ],
+      "charts": [
+        {
+          "chart": "微信畅销榜",
+          "rank": 15,
+          "change": "稳定"
+        },
+        {
+          "chart": "抖音畅销榜",
+          "rank": 1,
+          "change": "↑2"
+        }
+      ]
+    },
+    {
+      "name": "三国杀",
+      "platform": "双端",
+      "rank": "微信 #26 / 抖音 #10",
+      "category": "卡牌RPG",
+      "company": "杭州游卡网络技术有限公司",
+      "summary": "<b>上期双端登顶，本期双端同步退潮。</b>微信 2→26（<b>−24</b>）、抖音 1→10（<b>−9</b>），事件驱动退潮的最清晰样本。",
+      "details": [
+        {
+          "label": "榜单表现",
+          "content": "微信畅销榜 <b>#26</b>（周环比 2→26，<b>−24</b>）；抖音畅销榜 <b>#10</b>（周环比 1→10，<b>−9</b>）。两端均从第一梯队退回腰部。"
+        },
+        {
+          "label": "核心融合玩法",
+          "content": "<b>卡牌RPG</b>：身份局/国战卡牌对战，抖音端内容场景（线下面杀、赛事、直播）此前贡献显著流水占比。"
+        },
+        {
+          "label": "核心题材",
+          "content": "<b>三国历史题材</b>，长线 IP 存量用户是付费弹性的来源。"
+        },
+        {
+          "label": "对标竞品",
+          "content": "它一款的退潮直接让卡牌RPG 双端 Top20 席位从 <b>7 退到 4</b>，是本期席位结构变化的主因。"
+        },
+        {
+          "label": "发行商背景",
+          "content": "杭州游卡网络技术有限公司；12/05 年终福利季（魔曹植＋大话西游联动＋充值双倍）结束后首个完整周即回落。"
+        },
+        {
+          "label": "爆款原因",
+          "content": "①内容事件能快速抬升付费弹性，但活动结束后位次回落同样快；②<b>观察点</b>：判断真实水位要看活动结束后一周，而不是峰值周。"
+        }
+      ],
+      "charts": [
+        {
+          "chart": "微信畅销榜",
+          "rank": 26,
+          "change": "稳定"
+        },
+        {
+          "chart": "抖音畅销榜",
+          "rank": 10,
+          "change": "稳定"
+        }
+      ]
+    },
+    {
+      "name": "花札物语",
+      "platform": "双端",
+      "rank": "微信 #11 / 抖音 #26",
+      "category": "模拟经营",
+      "company": "微信：深圳彩苻 / 抖音：深圳市灵星（主体不同）",
+      "summary": "<b>本期两端同时新进百强的最高位产品，微信直接进 Top11。</b>两端发行主体不同，不作跨端合并。",
+      "details": [
+        {
+          "label": "榜单表现",
+          "content": "微信畅销榜 <b>#11</b>（本周新面孔，无周环比基准）；抖音畅销榜 <b>#26</b>（本周新面孔）。两端同时新进且微信进到 Top11。"
+        },
+        {
+          "label": "核心融合玩法",
+          "content": "<b>模拟经营</b>：种植＋插花＋花店经营，花艺治愈题材。"
+        },
+        {
+          "label": "核心题材",
+          "content": "<b>治愈系／花艺经营</b>，轻度经营向。"
+        },
+        {
+          "label": "对标竞品",
+          "content": "它一款贡献了模拟经营双端席位回升中的 1 席（微信 #11），是新增供给。"
+        },
+        {
+          "label": "发行商背景",
+          "content": "微信端深圳彩苻科技、抖音端深圳市灵星网络，<b>两端主体不同</b>，KPI 要分开核算，不能按\"同一款双端共振\"解读。"
+        },
+        {
+          "label": "爆款原因",
+          "content": "①治愈系轻度经营在两端同时起量；②两端都进到 #25 以内但都未进 Top20，属腰部放量。<b>观察点</b>：下周能否挤进 Top20。"
+        }
+      ],
+      "charts": [
+        {
+          "chart": "微信畅销榜",
+          "rank": 11,
+          "change": "新进"
+        },
+        {
+          "chart": "抖音畅销榜",
+          "rank": 26,
+          "change": "新进"
+        }
+      ]
+    },
+    {
+      "name": "武侠大明星",
+      "platform": "双端",
+      "rank": "微信 #7 / 抖音 #22",
+      "category": "塔防",
+      "company": "微信：海南盛昌 / 抖音：海南临游（主体不同）",
+      "summary": "<b>本期跨端腰部上行幅度最大的一款。</b>微信 30→7（+23）、抖音 56→22（+34），两端周环比都超 +20。",
+      "details": [
+        {
+          "label": "榜单表现",
+          "content": "微信畅销榜 <b>#7</b>（周环比 30→7，<b>+23</b>）；抖音畅销榜 <b>#22</b>（单日 ↓15、周环比 56→22，<b>+34</b>）——<b>典型日跌周涨</b>。"
+        },
+        {
+          "label": "核心融合玩法",
+          "content": "<b>塔防（平台标\"竞技·对战\"，按玩法归塔防）</b>：抖音平台描述为\"融合 Roguelike 元素的武侠割草手游\"。"
+        },
+        {
+          "label": "核心题材",
+          "content": "<b>武侠／割草</b>。"
+        },
+        {
+          "label": "对标竞品",
+          "content": "塔防抖音端本期整体 −4 席，它是少见的逆势上行样本，但两端都未进 Top5，属腰部放量。"
+        },
+        {
+          "label": "发行商背景",
+          "content": "微信端海南盛昌网络科技、抖音端海南临游科技，<b>两端发行主体不同</b>，不作跨端合并核算。"
+        },
+        {
+          "label": "爆款原因",
+          "content": "①割草＋武侠组合本期在两端同步起量；②抖音端\"日跌周涨\"说明周内上量、当日回抽。<b>观察点</b>：能否从腰部进一步冲进前五。"
+        }
+      ],
+      "charts": [
+        {
+          "chart": "微信畅销榜",
+          "rank": 7,
+          "change": "稳定"
+        },
+        {
+          "chart": "抖音畅销榜",
+          "rank": 22,
+          "change": "↓15"
+        }
+      ]
+    }
+  ]
+}
